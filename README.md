@@ -13,7 +13,7 @@ What it covers:
   without precomputation), AES-128/256, AES-CTR, AES-GCM and AES-CMAC baselines. No heap on the packet path, no exceptions, no `__int128`.
   Every FF1 configuration computes the NIST FF1 function.
 - **Correctness**: cross-checks against the authors' own C++ reference engines (`src/applications/model/`,
-  `bench/review_*`), the NIST/FIPS/RFC test vectors, OpenSSL (CTR/GCM/CMAC), and the third-party Go library
+  `bench/review_*`), the NIST/FIPS/RFC test vectors, OpenSSL (CMAC), and the third-party Go library
   capitalone/fpe v1.2.1 over the full 2^27 domain (empty tweak; for the C bit-packed path also a fixed 8-byte tweak
   and a second key). C decryption round trips: the bit-packed path over all 2^27 inputs (with inverse cycle-walking
   over the admissible ones) and the other fixed-width paths on random inputs.
@@ -33,8 +33,10 @@ Feistel halves as integers between rounds, as in the algorithm of the manuscript
 between digit arrays and integers in every round. The outputs did not change. All timing numbers of the revised
 manuscript come from the campaigns run with the new code: `results/ff1c_x86_intfix2_20261210` (x86),
 `results/ff1c_pi_intfix2_20261212` (Pi), `results_samv71/fw_bench/intfix_20261210` (board), `results_samv71/energy_20261212`,
-`results_samv71/code_size_intfix_20261210` and the board sweep `results_samv71/fw_bench/grid_20261215`. Every number is
-computed in one place, `results/ms_numbers_intfix_20261213/derive.py` (output `numbers.md`). The earlier campaigns
+`results_samv71/code_size_intfix_20261210`, the board sweep `results_samv71/fw_bench/grid_20261215`, and the Yk runs of
+Section V-D (`results_samv71/fw_bench/yk_20261218`, `results/ff1c_x86_yk_20261218`). The derived numbers are computed
+in `results/ms_numbers_intfix_20261213/derive.py` (output `numbers.md`), those of the sweep and the Yk comparison in
+`grid_20261215/derive_grid.py` (`grid.md`) and `yk_20261218/derive_yk.py` (`yk.md`). The earlier campaigns
 (dated 2026-11-10 to 2026-12-06) are kept: the unchanged configurations, the comparison scripts and the build-to-build
 variation reported in the limitations read them.
 
@@ -88,7 +90,7 @@ is computed in `results/ms_numbers_intfix_20261213/derive.py` → `numbers.md`.
 ## Requirements
 
 - Linux with gcc/g++ (x86 results used gcc 11.4.0, Ubuntu 22.04 under WSL2), Python 3 (standard library; the figure
-  script also needs matplotlib), OpenSSL development headers (`libssl-dev`, for `xcheck`'s CMAC/CTR/GCM checks).
+  script also needs matplotlib), OpenSSL development headers (`libssl-dev`, for `xcheck`'s CMAC checks; CTR and GCM are checked against the C++ engines and the GCM test cases).
 - **GMP 6.3.0**, not included. Build it from the official tarball
   (`gmp-6.3.0.tar.xz`, sha256 `a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898`):
   - x86: `./configure --disable-shared --enable-static --prefix=$HOME/opt/gmp-6.3.0-x86_64 && make && make check && make install`
@@ -125,7 +127,8 @@ g++ -O2 -std=c++17 -Wall -I $GMP/include -I ../../../../src/applications/model -
 ```
 
 The logs of these checks for the code in this repository are in `results/ff1c_x86_intfix2_20261210/xcheck/` (`run_checks.sh`
-runs them) and `results_samv71/fw_bench/grid_20261215/xcheck/`.
+ran them in `bench/ff1c/build/x86`, next to `xcheck`; copy it there to rerun them, since it writes its logs into its own
+folder) and `results_samv71/fw_bench/grid_20261215/xcheck/`.
 
 Independent implementation over the full domain (C++ engine vs capitalone/fpe):
 
@@ -200,8 +203,8 @@ protection. `common/oled.c` only writes to the OLED addresses 0x3C/0x3D; keep su
 ### 4. Analyses and figures
 
 Each script reads the result files above and rewrites its own `summary.md`/CSV (no measurement); run them on a copy to
-compare. Rerun on this repository, the commands below reproduce every output file byte for byte and the figures pixel
-for pixel, except `results_samv71/energy_20261212/summary.md`, whose comparison with the earlier energy run and the
+compare. Rerun on this repository, the commands in the first block below reproduce every output file byte for byte and
+the figures pixel for pixel, except `results_samv71/energy_20261212/summary.md`, whose comparison with the earlier energy run and the
 voltage note were added by hand (its `summary.csv` and `per_rep.csv` are reproduced). The results used by the revised manuscript:
 
 ```bash
@@ -223,7 +226,11 @@ python3 results_samv71/fw_bench/intfix_20261210/compare.py && python3 results/ff
 FIG_FONT_EN=/path/to/times.ttf FIG_FONT_KO=/path/to/korean.ttf python3 figures/make_figures.py intfix   # → figures/out_intfix/ (Figures 2 and 3)
 ```
 
-Analyses that do not depend on the code change, and the scripts for the earlier campaigns:
+Analyses that do not depend on the code change, and the scripts for the earlier campaigns. Here four `summary.md` files
+differ from the rerun output: `results/cyclewalk_bound/` was written by an earlier version of its script (earlier
+configuration names, same values), and `results_samv71/energy_20261202/`, `results/label_attack_ctr/` and
+`results/label_attack_ctr_len/` contain text added by hand after the runs (the last two scripts also write the run time
+and the plan hash; `label_attack_ctr.py` appends its result section to the existing file):
 
 ```bash
 python3 results/cpu_util_120B/compute_cpu_util.py

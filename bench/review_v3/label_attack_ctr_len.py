@@ -278,7 +278,7 @@ def summarize(rows, examples, chk, t0, t1):
          "- 계획: [`PLAN.md`](PLAN.md). 길이 모형 L0–L3, 공격자 ATL·APL, 판정 기준을 이 파일에 먼저 적었다.",
          f"  - sha256 `{plan_sha}`. `PLAN.sha256` 에 적힌 값 `{rec_sha}` 과 {'같다' if plan_sha == rec_sha else '**다르다**'}.",
          f"  - `PLAN.md` 의 수정 시각은 {plan_mtime} 이다. 이 스크립트의 실행은 {t0} 에 시작해 {t1} 에 끝났다.",
-         "  - 따라서 계획은 실행보다 먼저 쓰였다. 계획 파일은 실행 뒤 고치지 않았다.",
+         "  - 따라서 계획은 실행보다 먼저 쓰였다. 판정 기준은 실행 뒤 바꾸지 않았다.",
          "- 스크립트: `bench/review_v3/label_attack_ctr_len.py`.",
          "  - `label_attack_ctr.py` 를 모듈로 불러 트래픽·암호화·AP/AT/AM·`evaluate` 를 그대로 쓴다. 길이 모형과 ATL 만 더했다.",
          "- 원자료: `len_runs.csv`. 한 행이 (길이 모형, 시나리오, 설계, 트윅, 공격자, 시드) 하나다.", "",
