@@ -1,0 +1,864 @@
+
+[boot] fw_bench 2026-12-18 -O2, reset clock RC 12 MHz
+ENV fw=fw_bench build=2026-12-18 opt=-O2 src=a3bf6b9a9ca2732f gcc=14.2.1 20241119 gmp=6.3.0
+ENV cidr=0xA1220E01 exid=0x00000002 cpuid=0x411FC271 chip=ATSAMV71Q21B_r1p1 pllar=0x20183F01 mckr=0x00000102 fmr=0x04000600 ccr=0x00070200
+ENV cps=299994330 ref=xtal32k N_warm=100000 N_cold=10000 warmup=10000 gmp_arena_bytes=896 gmp_ws_bits=256 sizeof_D=72 sizeof_D32=60 sizeof_Dbit=52 sizeof_mpsess=56 sizeof_mpws=88 sizeof_aes_sw=176 sizeof_aes_sw256=240
+OVH empty_call_min_cycles=10
+READY
+BEGIN run=0 divisor=50 ncfg=68 set=YK opt=-O2
+GATE aes_sw_fips197 PASS
+GATE aes_hw_fips197 PASS
+GATE ff1_nist_sample1_ABCDD32Y_swhw PASS
+GATE ff1_nist_sample2_ABCDD32Y_swhw PASS
+GATE ff1_nist_sample3_ABCDD32Y_swhw PASS
+GATE ff1_radix2_vectors_tw0_all_cfg PASS
+GATE ff1_radix2_vectors_tw8_all_cfg PASS
+GATE ctr_gcm_sw_vs_x86 PASS
+GATE ctr_gcm_hw_vs_x86 PASS
+GATE grid r2 n20 init PASS
+GATE grid Y_r2n20 sw PASS
+GATE grid Y_r2n20 hw PASS
+GATE grid Yk_r2n20 sw PASS
+GATE grid Yk_r2n20 hw PASS
+GATE grid D_r2n20 sw PASS
+GATE grid D_r2n20 hw PASS
+GATE grid r2 n27 init PASS
+GATE grid Y_r2n27 sw PASS
+GATE grid Y_r2n27 hw PASS
+GATE grid Yk_r2n27 sw PASS
+GATE grid Yk_r2n27 hw PASS
+GATE grid D_r2n27 sw PASS
+GATE grid D_r2n27 hw PASS
+GATE grid r2 n32 init PASS
+GATE grid Y_r2n32 sw PASS
+GATE grid Y_r2n32 hw PASS
+GATE grid Yk_r2n32 sw PASS
+GATE grid Yk_r2n32 hw PASS
+GATE grid D_r2n32 sw PASS
+GATE grid D_r2n32 hw PASS
+GATE grid r2 n48 init PASS
+GATE grid Y_r2n48 sw PASS
+GATE grid Y_r2n48 hw PASS
+GATE grid Yk_r2n48 sw PASS
+GATE grid Yk_r2n48 hw PASS
+GATE grid D_r2n48 sw PASS
+GATE grid D_r2n48 hw PASS
+GATE grid r2 n64 init PASS
+GATE grid Y_r2n64 sw PASS
+GATE grid Y_r2n64 hw PASS
+GATE grid Yk_r2n64 sw PASS
+GATE grid Yk_r2n64 hw PASS
+GATE grid D_r2n64 sw PASS
+GATE grid D_r2n64 hw PASS
+GATE grid r2 n80 init PASS
+GATE grid Y_r2n80 sw PASS
+GATE grid Y_r2n80 hw PASS
+GATE grid Yk_r2n80 sw PASS
+GATE grid Yk_r2n80 hw PASS
+GATE grid D_r2n80 sw PASS
+GATE grid D_r2n80 hw PASS
+GATE grid r2 n96 init PASS
+GATE grid Y_r2n96 sw PASS
+GATE grid Y_r2n96 hw PASS
+GATE grid Yk_r2n96 sw PASS
+GATE grid Yk_r2n96 hw PASS
+GATE grid D_r2n96 sw PASS
+GATE grid D_r2n96 hw PASS
+GATE grid r2 n112 init PASS
+GATE grid Y_r2n112 sw PASS
+GATE grid Y_r2n112 hw PASS
+GATE grid Yk_r2n112 sw PASS
+GATE grid Yk_r2n112 hw PASS
+GATE grid D_r2n112 sw PASS
+GATE grid D_r2n112 hw PASS
+GATE grid r2 n113 init PASS
+GATE grid Y_r2n113 sw PASS
+GATE grid Y_r2n113 hw PASS
+GATE grid Yk_r2n113 sw PASS
+GATE grid Yk_r2n113 hw PASS
+GATE grid r8 n7 init PASS
+GATE grid Y_r8n7 sw PASS
+GATE grid Y_r8n7 hw PASS
+GATE grid Yk_r8n7 sw PASS
+GATE grid Yk_r8n7 hw PASS
+GATE grid D_r8n7 sw PASS
+GATE grid D_r8n7 hw PASS
+GATE grid r8 n12 init PASS
+GATE grid Y_r8n12 sw PASS
+GATE grid Y_r8n12 hw PASS
+GATE grid Yk_r8n12 sw PASS
+GATE grid Yk_r8n12 hw PASS
+GATE grid D_r8n12 sw PASS
+GATE grid D_r8n12 hw PASS
+GATE grid r8 n18 init PASS
+GATE grid Y_r8n18 sw PASS
+GATE grid Y_r8n18 hw PASS
+GATE grid Yk_r8n18 sw PASS
+GATE grid Yk_r8n18 hw PASS
+GATE grid D_r8n18 sw PASS
+GATE grid D_r8n18 hw PASS
+GATE grid r8 n24 init PASS
+GATE grid Y_r8n24 sw PASS
+GATE grid Y_r8n24 hw PASS
+GATE grid Yk_r8n24 sw PASS
+GATE grid Yk_r8n24 hw PASS
+GATE grid D_r8n24 sw PASS
+GATE grid D_r8n24 hw PASS
+GATE grid r8 n30 init PASS
+GATE grid Y_r8n30 sw PASS
+GATE grid Y_r8n30 hw PASS
+GATE grid Yk_r8n30 sw PASS
+GATE grid Yk_r8n30 hw PASS
+GATE grid D_r8n30 sw PASS
+GATE grid D_r8n30 hw PASS
+GATE grid r8 n36 init PASS
+GATE grid Y_r8n36 sw PASS
+GATE grid Y_r8n36 hw PASS
+GATE grid Yk_r8n36 sw PASS
+GATE grid Yk_r8n36 hw PASS
+GATE grid D_r8n36 sw PASS
+GATE grid D_r8n36 hw PASS
+GATE grid r8 n37 init PASS
+GATE grid Y_r8n37 sw PASS
+GATE grid Y_r8n37 hw PASS
+GATE grid Yk_r8n37 sw PASS
+GATE grid Yk_r8n37 hw PASS
+GATE grid r10 n6 init PASS
+GATE grid Y_r10n6 sw PASS
+GATE grid Y_r10n6 hw PASS
+GATE grid Yk_r10n6 sw PASS
+GATE grid Yk_r10n6 hw PASS
+GATE grid D_r10n6 sw PASS
+GATE grid D_r10n6 hw PASS
+GATE grid r10 n10 init PASS
+GATE grid Y_r10n10 sw PASS
+GATE grid Y_r10n10 hw PASS
+GATE grid Yk_r10n10 sw PASS
+GATE grid Yk_r10n10 hw PASS
+GATE grid D_r10n10 sw PASS
+GATE grid D_r10n10 hw PASS
+GATE grid r10 n16 init PASS
+GATE grid Y_r10n16 sw PASS
+GATE grid Y_r10n16 hw PASS
+GATE grid Yk_r10n16 sw PASS
+GATE grid Yk_r10n16 hw PASS
+GATE grid D_r10n16 sw PASS
+GATE grid D_r10n16 hw PASS
+GATE grid r10 n20 init PASS
+GATE grid Y_r10n20 sw PASS
+GATE grid Y_r10n20 hw PASS
+GATE grid Yk_r10n20 sw PASS
+GATE grid Yk_r10n20 hw PASS
+GATE grid D_r10n20 sw PASS
+GATE grid D_r10n20 hw PASS
+GATE grid r10 n24 init PASS
+GATE grid Y_r10n24 sw PASS
+GATE grid Y_r10n24 hw PASS
+GATE grid Yk_r10n24 sw PASS
+GATE grid Yk_r10n24 hw PASS
+GATE grid D_r10n24 sw PASS
+GATE grid D_r10n24 hw PASS
+GATE grid r10 n28 init PASS
+GATE grid Y_r10n28 sw PASS
+GATE grid Y_r10n28 hw PASS
+GATE grid Yk_r10n28 sw PASS
+GATE grid Yk_r10n28 hw PASS
+GATE grid D_r10n28 sw PASS
+GATE grid D_r10n28 hw PASS
+GATE grid r10 n32 init PASS
+GATE grid Y_r10n32 sw PASS
+GATE grid Y_r10n32 hw PASS
+GATE grid Yk_r10n32 sw PASS
+GATE grid Yk_r10n32 hw PASS
+GATE grid D_r10n32 sw PASS
+GATE grid D_r10n32 hw PASS
+GATE grid r10 n33 init PASS
+GATE grid Y_r10n33 sw PASS
+GATE grid Y_r10n33 hw PASS
+GATE grid Yk_r10n33 sw PASS
+GATE grid Yk_r10n33 hw PASS
+GATE grid r16 n5 init PASS
+GATE grid Y_r16n5 sw PASS
+GATE grid Y_r16n5 hw PASS
+GATE grid Yk_r16n5 sw PASS
+GATE grid Yk_r16n5 hw PASS
+GATE grid D_r16n5 sw PASS
+GATE grid D_r16n5 hw PASS
+GATE grid r16 n8 init PASS
+GATE grid Y_r16n8 sw PASS
+GATE grid Y_r16n8 hw PASS
+GATE grid Yk_r16n8 sw PASS
+GATE grid Yk_r16n8 hw PASS
+GATE grid D_r16n8 sw PASS
+GATE grid D_r16n8 hw PASS
+GATE grid r16 n12 init PASS
+GATE grid Y_r16n12 sw PASS
+GATE grid Y_r16n12 hw PASS
+GATE grid Yk_r16n12 sw PASS
+GATE grid Yk_r16n12 hw PASS
+GATE grid D_r16n12 sw PASS
+GATE grid D_r16n12 hw PASS
+GATE grid r16 n16 init PASS
+GATE grid Y_r16n16 sw PASS
+GATE grid Y_r16n16 hw PASS
+GATE grid Yk_r16n16 sw PASS
+GATE grid Yk_r16n16 hw PASS
+GATE grid D_r16n16 sw PASS
+GATE grid D_r16n16 hw PASS
+GATE grid r16 n20 init PASS
+GATE grid Y_r16n20 sw PASS
+GATE grid Y_r16n20 hw PASS
+GATE grid Yk_r16n20 sw PASS
+GATE grid Yk_r16n20 hw PASS
+GATE grid D_r16n20 sw PASS
+GATE grid D_r16n20 hw PASS
+GATE grid r16 n24 init PASS
+GATE grid Y_r16n24 sw PASS
+GATE grid Y_r16n24 hw PASS
+GATE grid Yk_r16n24 sw PASS
+GATE grid Yk_r16n24 hw PASS
+GATE grid D_r16n24 sw PASS
+GATE grid D_r16n24 hw PASS
+GATE grid r16 n28 init PASS
+GATE grid Y_r16n28 sw PASS
+GATE grid Y_r16n28 hw PASS
+GATE grid Yk_r16n28 sw PASS
+GATE grid Yk_r16n28 hw PASS
+GATE grid D_r16n28 sw PASS
+GATE grid D_r16n28 hw PASS
+GATE grid r16 n29 init PASS
+GATE grid Y_r16n29 sw PASS
+GATE grid Y_r16n29 hw PASS
+GATE grid Yk_r16n29 sw PASS
+GATE grid Yk_r16n29 hw PASS
+GATE grid r26 n5 init PASS
+GATE grid Y_r26n5 sw PASS
+GATE grid Y_r26n5 hw PASS
+GATE grid Yk_r26n5 sw PASS
+GATE grid Yk_r26n5 hw PASS
+GATE grid D_r26n5 sw PASS
+GATE grid D_r26n5 hw PASS
+GATE grid r26 n8 init PASS
+GATE grid Y_r26n8 sw PASS
+GATE grid Y_r26n8 hw PASS
+GATE grid Yk_r26n8 sw PASS
+GATE grid Yk_r26n8 hw PASS
+GATE grid D_r26n8 sw PASS
+GATE grid D_r26n8 hw PASS
+GATE grid r26 n12 init PASS
+GATE grid Y_r26n12 sw PASS
+GATE grid Y_r26n12 hw PASS
+GATE grid Yk_r26n12 sw PASS
+GATE grid Yk_r26n12 hw PASS
+GATE grid D_r26n12 sw PASS
+GATE grid D_r26n12 hw PASS
+GATE grid r26 n16 init PASS
+GATE grid Y_r26n16 sw PASS
+GATE grid Y_r26n16 hw PASS
+GATE grid Yk_r26n16 sw PASS
+GATE grid Yk_r26n16 hw PASS
+GATE grid D_r26n16 sw PASS
+GATE grid D_r26n16 hw PASS
+GATE grid r26 n20 init PASS
+GATE grid Y_r26n20 sw PASS
+GATE grid Y_r26n20 hw PASS
+GATE grid Yk_r26n20 sw PASS
+GATE grid Yk_r26n20 hw PASS
+GATE grid D_r26n20 sw PASS
+GATE grid D_r26n20 hw PASS
+GATE grid r26 n22 init PASS
+GATE grid Y_r26n22 sw PASS
+GATE grid Y_r26n22 hw PASS
+GATE grid Yk_r26n22 sw PASS
+GATE grid Yk_r26n22 hw PASS
+GATE grid D_r26n22 sw PASS
+GATE grid D_r26n22 hw PASS
+GATE grid r26 n23 init PASS
+GATE grid Y_r26n23 sw PASS
+GATE grid Y_r26n23 hw PASS
+GATE grid Yk_r26n23 sw PASS
+GATE grid Yk_r26n23 hw PASS
+GATE grid r36 n4 init PASS
+GATE grid Y_r36n4 sw PASS
+GATE grid Y_r36n4 hw PASS
+GATE grid Yk_r36n4 sw PASS
+GATE grid Yk_r36n4 hw PASS
+GATE grid D_r36n4 sw PASS
+GATE grid D_r36n4 hw PASS
+GATE grid r36 n8 init PASS
+GATE grid Y_r36n8 sw PASS
+GATE grid Y_r36n8 hw PASS
+GATE grid Yk_r36n8 sw PASS
+GATE grid Yk_r36n8 hw PASS
+GATE grid D_r36n8 sw PASS
+GATE grid D_r36n8 hw PASS
+GATE grid r36 n12 init PASS
+GATE grid Y_r36n12 sw PASS
+GATE grid Y_r36n12 hw PASS
+GATE grid Yk_r36n12 sw PASS
+GATE grid Yk_r36n12 hw PASS
+GATE grid D_r36n12 sw PASS
+GATE grid D_r36n12 hw PASS
+GATE grid r36 n16 init PASS
+GATE grid Y_r36n16 sw PASS
+GATE grid Y_r36n16 hw PASS
+GATE grid Yk_r36n16 sw PASS
+GATE grid Yk_r36n16 hw PASS
+GATE grid D_r36n16 sw PASS
+GATE grid D_r36n16 hw PASS
+GATE grid r36 n20 init PASS
+GATE grid Y_r36n20 sw PASS
+GATE grid Y_r36n20 hw PASS
+GATE grid Yk_r36n20 sw PASS
+GATE grid Yk_r36n20 hw PASS
+GATE grid D_r36n20 sw PASS
+GATE grid D_r36n20 hw PASS
+GATE grid r36 n21 init PASS
+GATE grid Y_r36n21 sw PASS
+GATE grid Y_r36n21 hw PASS
+GATE grid Yk_r36n21 sw PASS
+GATE grid Yk_r36n21 hw PASS
+GATE grid r62 n4 init PASS
+GATE grid Y_r62n4 sw PASS
+GATE grid Y_r62n4 hw PASS
+GATE grid Yk_r62n4 sw PASS
+GATE grid Yk_r62n4 hw PASS
+GATE grid D_r62n4 sw PASS
+GATE grid D_r62n4 hw PASS
+GATE grid r62 n8 init PASS
+GATE grid Y_r62n8 sw PASS
+GATE grid Y_r62n8 hw PASS
+GATE grid Yk_r62n8 sw PASS
+GATE grid Yk_r62n8 hw PASS
+GATE grid D_r62n8 sw PASS
+GATE grid D_r62n8 hw PASS
+GATE grid r62 n12 init PASS
+GATE grid Y_r62n12 sw PASS
+GATE grid Y_r62n12 hw PASS
+GATE grid Yk_r62n12 sw PASS
+GATE grid Yk_r62n12 hw PASS
+GATE grid D_r62n12 sw PASS
+GATE grid D_r62n12 hw PASS
+GATE grid r62 n16 init PASS
+GATE grid Y_r62n16 sw PASS
+GATE grid Y_r62n16 hw PASS
+GATE grid Yk_r62n16 sw PASS
+GATE grid Yk_r62n16 hw PASS
+GATE grid D_r62n16 sw PASS
+GATE grid D_r62n16 hw PASS
+GATE grid r62 n18 init PASS
+GATE grid Y_r62n18 sw PASS
+GATE grid Y_r62n18 hw PASS
+GATE grid Yk_r62n18 sw PASS
+GATE grid Yk_r62n18 hw PASS
+GATE grid D_r62n18 sw PASS
+GATE grid D_r62n18 hw PASS
+GATE grid r62 n19 init PASS
+GATE grid Y_r62n19 sw PASS
+GATE grid Y_r62n19 hw PASS
+GATE grid Yk_r62n19 sw PASS
+GATE grid Yk_r62n19 hw PASS
+GATE grid r64 n4 init PASS
+GATE grid Y_r64n4 sw PASS
+GATE grid Y_r64n4 hw PASS
+GATE grid Yk_r64n4 sw PASS
+GATE grid Yk_r64n4 hw PASS
+GATE grid D_r64n4 sw PASS
+GATE grid D_r64n4 hw PASS
+GATE grid r64 n8 init PASS
+GATE grid Y_r64n8 sw PASS
+GATE grid Y_r64n8 hw PASS
+GATE grid Yk_r64n8 sw PASS
+GATE grid Yk_r64n8 hw PASS
+GATE grid D_r64n8 sw PASS
+GATE grid D_r64n8 hw PASS
+GATE grid r64 n12 init PASS
+GATE grid Y_r64n12 sw PASS
+GATE grid Y_r64n12 hw PASS
+GATE grid Yk_r64n12 sw PASS
+GATE grid Yk_r64n12 hw PASS
+GATE grid D_r64n12 sw PASS
+GATE grid D_r64n12 hw PASS
+GATE grid r64 n16 init PASS
+GATE grid Y_r64n16 sw PASS
+GATE grid Y_r64n16 hw PASS
+GATE grid Yk_r64n16 sw PASS
+GATE grid Yk_r64n16 hw PASS
+GATE grid D_r64n16 sw PASS
+GATE grid D_r64n16 hw PASS
+GATE grid r64 n18 init PASS
+GATE grid Y_r64n18 sw PASS
+GATE grid Y_r64n18 hw PASS
+GATE grid Yk_r64n18 sw PASS
+GATE grid Yk_r64n18 hw PASS
+GATE grid D_r64n18 sw PASS
+GATE grid D_r64n18 hw PASS
+GATE grid r64 n19 init PASS
+GATE grid Y_r64n19 sw PASS
+GATE grid Y_r64n19 hw PASS
+GATE grid Yk_r64n19 sw PASS
+GATE grid Yk_r64n19 hw PASS
+GATE grid r256 n3 init PASS
+GATE grid Y_r256n3 sw PASS
+GATE grid Y_r256n3 hw PASS
+GATE grid Yk_r256n3 sw PASS
+GATE grid Yk_r256n3 hw PASS
+GATE grid D_r256n3 sw PASS
+GATE grid D_r256n3 hw PASS
+GATE grid r256 n6 init PASS
+GATE grid Y_r256n6 sw PASS
+GATE grid Y_r256n6 hw PASS
+GATE grid Yk_r256n6 sw PASS
+GATE grid Yk_r256n6 hw PASS
+GATE grid D_r256n6 sw PASS
+GATE grid D_r256n6 hw PASS
+GATE grid r256 n10 init PASS
+GATE grid Y_r256n10 sw PASS
+GATE grid Y_r256n10 hw PASS
+GATE grid Yk_r256n10 sw PASS
+GATE grid Yk_r256n10 hw PASS
+GATE grid D_r256n10 sw PASS
+GATE grid D_r256n10 hw PASS
+GATE grid r256 n14 init PASS
+GATE grid Y_r256n14 sw PASS
+GATE grid Y_r256n14 hw PASS
+GATE grid Yk_r256n14 sw PASS
+GATE grid Yk_r256n14 hw PASS
+GATE grid D_r256n14 sw PASS
+GATE grid D_r256n14 hw PASS
+GATE grid r256 n15 init PASS
+GATE grid Y_r256n15 sw PASS
+GATE grid Y_r256n15 hw PASS
+GATE grid Yk_r256n15 sw PASS
+GATE grid Yk_r256n15 hw PASS
+GATE grid r65536 n2 init PASS
+GATE grid Y_r65536n2 sw PASS
+GATE grid Y_r65536n2 hw PASS
+GATE grid Yk_r65536n2 sw PASS
+GATE grid Yk_r65536n2 hw PASS
+GATE grid D_r65536n2 sw PASS
+GATE grid D_r65536n2 hw PASS
+GATE grid r65536 n4 init PASS
+GATE grid Y_r65536n4 sw PASS
+GATE grid Y_r65536n4 hw PASS
+GATE grid Yk_r65536n4 sw PASS
+GATE grid Yk_r65536n4 hw PASS
+GATE grid D_r65536n4 sw PASS
+GATE grid D_r65536n4 hw PASS
+GATE grid r65536 n6 init PASS
+GATE grid Y_r65536n6 sw PASS
+GATE grid Y_r65536n6 hw PASS
+GATE grid Yk_r65536n6 sw PASS
+GATE grid Yk_r65536n6 hw PASS
+GATE grid D_r65536n6 sw PASS
+GATE grid D_r65536n6 hw PASS
+GATE grid r65536 n7 init PASS
+GATE grid Y_r65536n7 sw PASS
+GATE grid Y_r65536n7 hw PASS
+GATE grid Yk_r65536n7 sw PASS
+GATE grid Yk_r65536n7 hw PASS
+GATE grid r2 n41 init PASS
+GATE grid Y_r2n41 sw PASS
+GATE grid Y_r2n41 hw PASS
+GATE grid Yk_r2n41 sw PASS
+GATE grid Yk_r2n41 hw PASS
+GATE grid D_r2n41 sw PASS
+GATE grid D_r2n41 hw PASS
+GATE grid r2 n57 init PASS
+GATE grid Y_r2n57 sw PASS
+GATE grid Y_r2n57 hw PASS
+GATE grid Yk_r2n57 sw PASS
+GATE grid Yk_r2n57 hw PASS
+GATE grid D_r2n57 sw PASS
+GATE grid D_r2n57 hw PASS
+OVH empty_call_min_cycles=10
+RES run=0 opt=-O2 cfg=Y_r2n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=100573262 sumsq=5057596487998 min=49523 p50=50282 p90=50593 p99=50795 p999=51011 p9999=51101 max=51101 ovf=0 lost=0 top=51101@886,51011@1039,51008@670,50988@201,50903@838,50863@378,50854@207,50853@891 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=32656854 sumsq=533296507286 min=15507 p50=16345 p90=16525 p99=16656 p999=16757 p9999=16758 max=16758 ovf=0 lost=0 top=16758@192,16757@976,16732@886,16729@864,16710@770,16703@169,16683@1710,16683@1981 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=33988927 sumsq=577658447381 min=16444 p50=17002 p90=17159 p99=17287 p999=17367 p9999=17425 max=17425 ovf=0 lost=0 top=17425@192,17367@770,17367@886,17351@169,17343@976,17329@41,17329@402,17327@1710 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=87484139 sumsq=3826762299741 min=43573 p50=43719 p90=43837 p99=44171 p999=44452 p9999=44820 max=44820 ovf=0 lost=0 top=44820@1512,44452@1004,44279@266,44272@1063,44261@362,44242@1002,44241@1035,44216@1311 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=98283316 sumsq=4829941970160 min=48172 p50=49145 p90=49477 p99=49749 p999=49953 p9999=49967 max=49968 ovf=0 lost=0 top=49968@192,49954@151,49931@1843,49860@942,49856@41,49834@1180,49826@439,49822@1740 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=21643665 sumsq=234227816805 min=10633 p50=10828 p90=10858 p99=10873 p999=10882 p9999=10883 max=10883 ovf=0 lost=0 top=10883@1599,10882@1283,10882@1629,10878@63,10877@11,10877@173,10877@909,10876@581 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n27 aes=hw tw=8 cache=warm n=2000 w=2 sum=32390780 sumsq=524621901376 min=15787 p50=16181 p90=16387 p99=16539 p999=16643 p9999=16643 max=16643 ovf=0 lost=0 top=16643@538,16643@826,16635@1805,16633@1056,16629@455,16629@910,16629@1999,16628@1785 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n27 aes=sw tw=8 cache=warm n=2000 w=1 sum=100813931 sumsq=5081818400547 min=49770 p50=50408 p90=50687 p99=50906 p999=51087 p9999=51101 max=51101 ovf=0 lost=0 top=51101@1868,51087@826,51041@179,51028@283,51023@71,50984@190,50978@614,50954@18 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n27 aes=sw tw=8 cache=warm n=2000 w=1 sum=98590303 sumsq=4860153910427 min=48380 p50=49292 p90=49616 p99=49923 p999=50167 p9999=50186 max=50186 ovf=0 lost=0 top=50186@219,50167@238,50133@1818,50119@1785,50113@826,50054@1852,50023@236,50018@53 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n27 aes=sw tw=8 cache=warm n=2000 w=1 sum=88635726 sumsq=3928182598310 min=44053 p50=44294 p90=44449 p99=44797 p999=45124 p9999=45482 max=45482 ovf=0 lost=0 top=45482@118,45124@1776,45087@1575,45045@295,44997@699,44966@564,44939@568,44880@1781 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n27 aes=hw tw=8 cache=warm n=2000 w=1 sum=22674640 sumsq=257072693198 min=11152 p50=11344 p90=11371 p99=11385 p999=11399 p9999=11400 max=11400 ovf=0 lost=0 top=11400@973,11399@1641,11397@535,11397@1549,11394@281,11393@1895,11391@137,11391@1803 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n27 aes=hw tw=8 cache=warm n=2000 w=2 sum=34507921 sumsq=595426276079 min=16736 p50=17253 p90=17413 p99=17531 p999=17657 p9999=17661 max=17662 ovf=0 lost=0 top=17662@144,17657@457,17642@53,17637@219,17630@1818,17614@236,17585@1590,17582@1805 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n32 aes=sw tw=8 cache=warm n=2000 w=2 sum=101155292 sumsq=5116296052382 min=49856 p50=50573 p90=50865 p99=51101 p999=51239 p9999=51313 max=51313 ovf=0 lost=0 top=51313@194,51239@1809,51234@1001,51200@1228,51182@515,51178@1268,51164@1140,51156@513 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n32 aes=hw tw=8 cache=warm n=2000 w=1 sum=34648449 sumsq=600285454729 min=16949 p50=17330 p90=17456 p99=17590 p999=17658 p9999=17662 max=17662 ovf=0 lost=0 top=17662@1228,17658@1290,17656@1464,17655@186,17639@766,17634@17,17634@1828,17628@1254 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n32 aes=hw tw=8 cache=warm n=2000 w=1 sum=23420561 sumsq=274264980677 min=11504 p50=11716 p90=11750 p99=11763 p999=11769 p9999=11771 max=11771 ovf=0 lost=0 top=11771@1347,11769@693,11769@841,11768@1025,11768@1455,11768@1849,11767@809,11767@1035 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n32 aes=sw tw=8 cache=warm n=2000 w=1 sum=99079423 sumsq=4908502155981 min=48751 p50=49539 p90=49879 p99=50147 p999=50374 p9999=50420 max=50420 ovf=0 lost=0 top=50420@1464,50374@655,50328@1290,50262@1191,50234@1583,50221@252,50221@766,50216@1481 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n32 aes=sw tw=8 cache=warm n=2000 w=1 sum=89261828 sumsq=3983853747292 min=44445 p50=44617 p90=44717 p99=45004 p999=45164 p9999=45426 max=45426 ovf=0 lost=0 top=45426@910,45164@1007,45157@899,45081@895,45067@244,45056@358,45054@289,45054@1096 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n32 aes=hw tw=8 cache=warm n=2000 w=2 sum=32866452 sumsq=540143214338 min=16011 p50=16427 p90=16617 p99=16785 p999=16961 p9999=17003 max=17003 ovf=0 lost=0 top=17003@449,16961@1298,16960@674,16919@788,16910@186,16892@470,16882@1940,16867@1393 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n48 aes=sw tw=8 cache=warm n=2000 w=1 sum=101277062 sumsq=5128717796962 min=49675 p50=50631 p90=51058 p99=51352 p999=51597 p9999=51821 max=51821 ovf=0 lost=0 top=51821@1336,51597@585,51572@461,51515@1608,51456@1299,51442@362,51431@1206,51428@385 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n48 aes=hw tw=8 cache=warm n=2000 w=1 sum=35928325 sumsq=645449222043 min=17595 p50=17963 p90=18115 p99=18226 p999=18317 p9999=18356 max=18356 ovf=0 lost=0 top=18356@1336,18317@1453,18315@643,18310@1623,18293@1608,18291@1674,18289@585,18285@557 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n48 aes=sw tw=8 cache=warm n=2000 w=1 sum=91789089 sumsq=4212625837321 min=45699 p50=45894 p90=45970 p99=46060 p999=46122 p9999=46160 max=46160 ovf=0 lost=0 top=46160@1896,46122@616,46111@1998,46093@595,46092@1436,46088@118,46079@1888,46076@1342 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n48 aes=hw tw=8 cache=warm n=2000 w=1 sum=25951826 sumsq=336752946230 min=12785 p50=12990 p90=13013 p99=13028 p999=13038 p9999=13039 max=13039 ovf=0 lost=0 top=13039@402,13038@217,13034@619,13032@533,13032@779,13032@808,13032@1868,13031@475 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n48 aes=sw tw=8 cache=warm n=2000 w=2 sum=102562809 sumsq=5259659491053 min=50465 p50=51278 p90=51566 p99=51788 p999=51924 p9999=51950 max=51951 ovf=0 lost=0 top=51951@557,51924@867,51909@91,51909@1931,51907@1157,51897@1485,51887@944,51885@1913 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n48 aes=hw tw=8 cache=warm n=2000 w=1 sum=34082828 sumsq=580846771578 min=16687 p50=17047 p90=17181 p99=17327 p999=17597 p9999=17623 max=17623 ovf=0 lost=0 top=17623@44,17597@1,17562@454,17420@3,17403@1623,17395@1336,17393@18,17374@1608 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n64 aes=hw tw=8 cache=warm n=2000 w=1 sum=36252576 sumsq=657219686728 min=17459 p50=18123 p90=18410 p99=18662 p999=18885 p9999=18898 max=18898 ovf=0 lost=0 top=18898@1680,18885@692,18842@28,18801@347,18801@1946,18778@260,18765@433,18764@1170 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n64 aes=hw tw=8 cache=warm n=2000 w=1 sum=38171442 sumsq=728621320212 min=18485 p50=19082 p90=19360 p99=19623 p999=19828 p9999=19838 max=19838 ovf=0 lost=0 top=19838@347,19828@715,19826@1172,19770@1897,19748@1126,19705@957,19699@740,19677@1973 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n64 aes=sw tw=8 cache=warm n=2000 w=1 sum=93768620 sumsq=4396293810940 min=46601 p50=46868 p90=47021 p99=47141 p999=47227 p9999=47231 max=47231 ovf=0 lost=0 top=47231@1113,47227@1526,47204@489,47196@1749,47184@156,47176@1631,47164@163,47164@1377 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n64 aes=hw tw=8 cache=warm n=2000 w=1 sum=27880236 sumsq=388658286940 min=13709 p50=13952 p90=13985 p99=14003 p999=14015 p9999=14023 max=14023 ovf=0 lost=0 top=14023@305,14015@1852,14013@968,14009@1840,14007@95,14007@1236,14007@1707,14006@665 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n64 aes=sw tw=8 cache=warm n=2000 w=2 sum=103166121 sumsq=5321938939999 min=50383 p50=51579 p90=52101 p99=52551 p999=52807 p9999=52937 max=52937 ovf=0 lost=0 top=52937@1861,52808@1522,52732@1170,52701@661,52677@1897,52675@811,52660@1471,52656@60 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n64 aes=sw tw=8 cache=warm n=2000 w=2 sum=104828121 sumsq=5494607495669 min=51662 p50=52415 p90=52757 p99=53039 p999=53243 p9999=53287 max=53287 ovf=0 lost=0 top=53287@1946,53244@845,53238@730,53201@439,53174@680,53167@1273,53155@1761,53129@1307 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n80 aes=hw tw=8 cache=warm n=2000 w=2 sum=42279726 sumsq=893822813420 min=20726 p50=21137 p90=21311 p99=21451 p999=21545 p9999=21551 max=21551 ovf=0 lost=0 top=21551@180,21546@1978,21537@1863,21536@1299,21535@1045,21524@1258,21522@1843,21499@1685 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n80 aes=sw tw=8 cache=warm n=2000 w=1 sum=103489516 sumsq=5355065897294 min=51266 p50=51763 p90=51871 p99=51950 p999=51992 p9999=51996 max=51996 ovf=0 lost=0 top=51996@1078,51992@641,51992@984,51988@1878,51986@1270,51985@94,51985@1617,51981@756 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n80 aes=hw tw=8 cache=warm n=2000 w=1 sum=37619279 sumsq=707626285587 min=18283 p50=18834 p90=18922 p99=18946 p999=18967 p9999=18972 max=18972 ovf=0 lost=0 top=18972@0,18967@284,18963@441,18961@951,18961@1444,18959@1557,18957@331,18956@381 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n80 aes=hw tw=8 cache=warm n=2000 w=2 sum=40226071 sumsq=809127434589 min=19598 p50=20101 p90=20323 p99=20601 p999=20931 p9999=21077 max=21077 ovf=0 lost=0 top=21077@516,20932@57,20901@1045,20852@747,20836@293,20776@1814,20765@17,20734@849 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n80 aes=sw tw=8 cache=warm n=2000 w=2 sum=106675910 sumsq=5690043005426 min=52434 p50=53329 p90=53721 p99=54029 p999=54313 p9999=54347 max=54348 ovf=0 lost=0 top=54348@1703,54313@464,54222@259,54160@57,54147@907,54133@1421,54128@1321,54123@293 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n80 aes=sw tw=8 cache=warm n=2000 w=2 sum=108793704 sumsq=5918141341726 min=53503 p50=54395 p90=54689 p99=54933 p999=55093 p9999=55107 max=55108 ovf=0 lost=0 top=55108@180,55093@1299,55076@213,55047@386,55046@673,55021@1616,55014@313,55011@1258 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n96 aes=hw tw=8 cache=warm n=2000 w=1 sum=43506064 sumsq=946419481938 min=21290 p50=21748 p90=21914 p99=22039 p999=22149 p9999=22220 max=22220 ovf=0 lost=0 top=22220@33,22149@478,22131@1632,22129@317,22112@673,22111@331,22101@359,22101@1820 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n96 aes=sw tw=8 cache=warm n=2000 w=1 sum=106415379 sumsq=5662154326985 min=52700 p50=53206 p90=53372 p99=53567 p999=53639 p9999=53641 max=53641 ovf=0 lost=0 top=53641@1668,53639@821,53632@838,53626@1559,53622@781,53620@1879,53610@1039,53601@1108 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n96 aes=hw tw=8 cache=warm n=2000 w=1 sum=41350416 sumsq=854971924320 min=20193 p50=20672 p90=20863 p99=21057 p999=21247 p9999=21281 max=21281 ovf=0 lost=0 top=21281@801,21247@1162,21244@331,21226@1385,21175@493,21157@673,21134@1097,21128@321 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n96 aes=sw tw=8 cache=warm n=2000 w=2 sum=110046590 sumsq=6055228391114 min=54213 p50=55024 p90=55314 p99=55548 p999=55840 p9999=55842 max=55842 ovf=0 lost=0 top=55842@771,55841@281,55747@59,55706@1869,55661@1581,55625@467,55617@1377,55612@658 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n96 aes=hw tw=8 cache=warm n=2000 w=1 sum=40652816 sumsq=826349092006 min=19820 p50=20351 p90=20442 p99=20474 p999=20490 p9999=20501 max=20501 ovf=0 lost=0 top=20501@0,20490@419,20488@1525,20484@369,20483@747,20483@1149,20482@1972,20482@1981 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n96 aes=sw tw=8 cache=warm n=2000 w=2 sum=107762942 sumsq=5806578177086 min=52938 p50=53880 p90=54240 p99=54510 p999=54784 p9999=54802 max=54802 ovf=0 lost=0 top=54802@623,54784@1244,54776@673,54728@33,54701@1162,54695@239,54661@478,54652@1013 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n112 aes=sw tw=8 cache=warm n=2000 w=2 sum=111371819 sumsq=6201936599893 min=55024 p50=55685 p90=55975 p99=56207 p999=56367 p9999=56371 max=56372 ovf=0 lost=0 top=56372@255,56367@605,56318@1190,56311@1534,56311@1868,56305@1055,56279@1822,56275@1062 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n112 aes=hw tw=8 cache=warm n=2000 w=1 sum=42675975 sumsq=910677600879 min=20765 p50=21326 p90=21561 p99=21791 p999=21941 p9999=21972 max=21972 ovf=0 lost=0 top=21972@1527,21941@188,21934@1900,21924@1568,21922@29,21916@101,21888@1347,21868@912 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n112 aes=sw tw=8 cache=warm n=2000 w=1 sum=109454849 sumsq=5990210019047 min=54063 p50=54748 p90=54857 p99=54914 p999=54958 p9999=55043 max=55043 ovf=0 lost=0 top=55043@1571,54958@783,54954@637,54952@759,54952@915,54946@1448,54936@482,54936@1158 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n112 aes=sw tw=8 cache=warm n=2000 w=2 sum=109685906 sumsq=6015693178324 min=53717 p50=54838 p90=55246 p99=55560 p999=55758 p9999=55844 max=55845 ovf=0 lost=0 top=55845@1395,55759@400,55728@1357,55720@465,55719@1898,55672@1018,55671@1692,55641@1986 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n112 aes=hw tw=8 cache=warm n=2000 w=1 sum=44914967 sumsq=1008710530989 min=21944 p50=22459 p90=22626 p99=22747 p999=22809 p9999=22868 max=22868 ovf=0 lost=0 top=22868@109,22809@1813,22793@89,22788@255,22785@1532,22784@1395,22782@12,22777@1545 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n112 aes=hw tw=8 cache=warm n=2000 w=1 sum=43760429 sumsq=957514024759 min=21246 p50=21904 p90=22004 p99=22037 p999=22048 p9999=22056 max=22056 ovf=0 lost=0 top=22056@493,22048@554,22045@991,22044@393,22043@1562,22042@4,22042@470,22042@1025 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n113 aes=sw tw=8 cache=warm n=2000 w=2 sum=180210560 sumsq=16238029720632 min=89343 p50=90107 p90=90405 p99=90655 p999=90907 p9999=90975 max=90976 ovf=0 lost=0 top=90976@636,90907@322,90871@4,90842@175,90837@430,90754@11,90744@281,90734@168 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n113 aes=hw tw=8 cache=warm n=2000 w=1 sum=49246108 sumsq=1212627300860 min=24185 p50=24622 p90=24799 p99=24935 p999=25079 p9999=25088 max=25088 ovf=0 lost=0 top=25088@325,25079@490,25022@280,24983@414,24980@553,24979@654,24975@1654,24969@1876 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n113 aes=sw tw=8 cache=warm n=2000 w=2 sum=178498529 sumsq=15931048688295 min=88265 p50=89255 p90=89643 p99=89957 p999=90171 p9999=90173 max=90173 ovf=0 lost=0 top=90173@1371,90172@4,90154@308,90115@1394,90077@863,90062@1170,90054@490,90051@1574 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n113 aes=hw tw=8 cache=warm n=2000 w=1 sum=47011306 sumsq=1105069425720 min=23108 p50=23502 p90=23684 p99=23820 p999=23946 p9999=23952 max=23952 ovf=0 lost=0 top=23952@1134,23946@1371,23887@111,23885@325,23884@1160,23881@938,23869@1443,23866@1404 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n7 aes=sw tw=8 cache=warm n=2000 w=1 sum=99211662 sumsq=4921566170372 min=49015 p50=49606 p90=49868 p99=50092 p999=50217 p9999=50263 max=50263 ovf=0 lost=0 top=50263@1514,50217@1536,50215@155,50195@793,50193@1621,50143@1232,50128@1408,50128@1671 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n7 aes=sw tw=8 cache=warm n=2000 w=1 sum=97838452 sumsq=4786306262696 min=48027 p50=48920 p90=49246 p99=49511 p999=49706 p9999=49708 max=49708 ovf=0 lost=0 top=49708@1073,49706@1042,49698@1378,49674@1408,49648@1625,49627@1091,49621@93,49603@800 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n7 aes=sw tw=8 cache=warm n=2000 w=1 sum=85537606 sumsq=3658349047892 min=42599 p50=42767 p90=42850 p99=42935 p999=43008 p9999=43009 max=43009 ovf=0 lost=0 top=43009@494,43008@39,42975@698,42966@1316,42961@1852,42955@101,42953@263,42953@1008 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n7 aes=hw tw=8 cache=warm n=2000 w=1 sum=32617079 sumsq=531965650183 min=15847 p50=16311 p90=16466 p99=16576 p999=16651 p9999=16654 max=16654 ovf=0 lost=0 top=16654@1073,16651@93,16650@1042,16632@9,16628@1259,16626@793,16618@245,16602@495 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n7 aes=hw tw=8 cache=warm n=2000 w=1 sum=31579308 sumsq=498660966458 min=15280 p50=15790 p90=15950 p99=16109 p999=16372 p9999=16402 max=16402 ovf=0 lost=0 top=16402@32,16372@1893,16240@1225,16211@533,16204@1668,16180@1408,16154@27,16152@1659 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n7 aes=hw tw=8 cache=warm n=2000 w=1 sum=19687036 sumsq=193792287598 min=9685 p50=9852 p90=9865 p99=9874 p999=9880 p9999=9880 max=9880 ovf=0 lost=0 top=9880@1,9880@1214,9880@1682,9879@774,9877@822,9877@1853,9876@151,9876@218 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=33670124 sumsq=566869209522 min=16423 p50=16834 p90=16995 p99=17125 p999=17220 p9999=17232 max=17232 ovf=0 lost=0 top=17232@367,17220@1347,17201@1065,17188@444,17188@1364,17176@832,17169@788,17162@1938 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=86307704 sumsq=3724515071430 min=43012 p50=43153 p90=43217 p99=43290 p999=43355 p9999=43374 max=43374 ovf=0 lost=0 top=43374@441,43355@916,43348@1113,43347@703,43341@114,43326@1712,43323@1885,43322@130 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=100034169 sumsq=5003525876895 min=49247 p50=50022 p90=50312 p99=50558 p999=50678 p9999=50694 max=50694 ovf=0 lost=0 top=50694@1364,50678@978,50678@1839,50666@1997,50657@871,50652@977,50652@1464,50645@1669 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=99417694 sumsq=4942138227580 min=48727 p50=49699 p90=50127 p99=50421 p999=50645 p9999=50917 max=50917 ovf=0 lost=0 top=50917@444,50645@192,50613@942,50595@1895,50590@1938,50574@1697,50548@1590,50547@367 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=32495850 sumsq=528058382926 min=15786 p50=16220 p90=16523 p99=16736 p999=16887 p9999=16926 max=16926 ovf=0 lost=0 top=16926@1327,16887@1563,16850@615,16841@1164,16828@1740,16811@1562,16797@1231,16783@370 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=20481665 sumsq=209751876411 min=10075 p50=10249 p90=10263 p99=10273 p999=10283 p9999=10285 max=10285 ovf=0 lost=0 top=10285@782,10283@1111,10283@1447,10281@1453,10280@1335,10279@983,10278@1,10278@218 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n18 aes=sw tw=8 cache=warm n=2000 w=2 sum=101082018 sumsq=5108876114306 min=49889 p50=50539 p90=50811 p99=51053 p999=51177 p9999=51181 max=51181 ovf=0 lost=0 top=51181@480,51177@1010,51171@1515,51159@122,51145@1580,51140@958,51129@57,51124@1186 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=21419299 sumsq=229396196973 min=10542 p50=10719 p90=10734 p99=10745 p999=10751 p9999=10752 max=10752 ovf=0 lost=0 top=10752@1644,10751@1,10751@622,10751@764,10751@1051,10750@940,10750@1067,10749@476 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n18 aes=sw tw=8 cache=warm n=2000 w=2 sum=100319756 sumsq=5032221121050 min=48977 p50=50164 p90=50556 p99=50912 p999=51128 p9999=51140 max=51140 ovf=0 lost=0 top=51140@1503,51128@1011,51088@1592,51085@744,51083@442,51033@1936,51029@680,51029@1010 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n18 aes=sw tw=8 cache=warm n=2000 w=1 sum=87328904 sumsq=3813179447884 min=43484 p50=43660 p90=43761 p99=43847 p999=43923 p9999=43935 max=43935 ovf=0 lost=0 top=43935@1312,43923@906,43907@77,43901@1656,43896@1206,43894@523,43893@1465,43885@922 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=34629481 sumsq=599630325181 min=16808 p50=17320 p90=17466 p99=17600 p999=17692 p9999=17695 max=17695 ovf=0 lost=0 top=17695@744,17692@724,17684@1503,17661@1731,17657@573,17657@1006,17641@1936,17635@1144 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=33253820 sumsq=552941085602 min=16157 p50=16627 p90=16791 p99=16929 p999=17002 p9999=17010 max=17010 ovf=0 lost=0 top=17010@726,17002@724,16995@573,16973@1207,16973@1731,16967@1636,16965@1569,16961@1503 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n24 aes=sw tw=8 cache=warm n=2000 w=1 sum=104105969 sumsq=5419186321559 min=51149 p50=52049 p90=52410 p99=52733 p999=53036 p9999=53084 max=53084 ovf=0 lost=0 top=53084@404,53036@39,52923@1512,52920@1200,52891@1477,52870@1105,52814@107,52802@27 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n24 aes=sw tw=8 cache=warm n=2000 w=1 sum=105461193 sumsq=5561140309623 min=52032 p50=52726 p90=53032 p99=53321 p999=53609 p9999=53619 max=53619 ovf=0 lost=0 top=53619@347,53609@1486,53507@1547,53446@1444,53441@937,53435@1059,53415@107,53399@1631 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n24 aes=hw tw=8 cache=warm n=2000 w=1 sum=37630532 sumsq=708073986142 min=18376 p50=18814 p90=19003 p99=19213 p999=19438 p9999=19471 max=19471 ovf=0 lost=0 top=19471@417,19438@1512,19375@162,19367@404,19341@1395,19340@1551,19330@136,19324@1200 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n24 aes=hw tw=8 cache=warm n=2000 w=1 sum=38839249 sumsq=754275462527 min=19044 p50=19420 p90=19584 p99=19720 p999=19841 p9999=19855 max=19855 ovf=0 lost=0 top=19855@1512,19841@417,19784@1058,19782@1091,19779@763,19773@404,19763@1035,19750@1341 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n24 aes=sw tw=8 cache=warm n=2000 w=1 sum=94369997 sumsq=4452860787951 min=46951 p50=47190 p90=47284 p99=47348 p999=47375 p9999=47397 max=47397 ovf=0 lost=0 top=47397@547,47375@116,47372@567,47368@199,47368@1669,47367@635,47366@1169,47364@1741 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n24 aes=hw tw=8 cache=warm n=2000 w=1 sum=28654211 sumsq=410542355901 min=13981 p50=14341 p90=14408 p99=14443 p999=14455 p9999=14456 max=14456 ovf=0 lost=0 top=14456@1313,14455@1416,14454@935,14453@1922,14452@384,14452@729,14451@1912,14450@309 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n30 aes=hw tw=8 cache=warm n=2000 w=1 sum=39483082 sumsq=779490050002 min=19271 p50=19741 p90=19904 p99=20040 p999=20118 p9999=20157 max=20157 ovf=0 lost=0 top=20157@1925,20118@716,20106@433,20102@1598,20085@721,20084@1340,20082@115,20077@1502 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n30 aes=hw tw=8 cache=warm n=2000 w=1 sum=38366548 sumsq=736050665194 min=18678 p50=19171 p90=19398 p99=19608 p999=19794 p9999=19816 max=19816 ovf=0 lost=0 top=19816@556,19794@716,19711@1284,19709@1624,19663@260,19663@1370,19661@106,19654@1648 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n30 aes=hw tw=8 cache=warm n=2000 w=1 sum=29288727 sumsq=428926304449 min=14267 p50=14656 p90=14730 p99=14770 p999=14784 p9999=14799 max=14799 ovf=0 lost=0 top=14799@1381,14784@787,14784@1454,14782@943,14781@1940,14780@27,14780@208,14779@1060 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n30 aes=sw tw=8 cache=warm n=2000 w=1 sum=94961677 sumsq=4508873078317 min=47173 p50=47481 p90=47579 p99=47710 p999=47844 p9999=47853 max=47853 ovf=0 lost=0 top=47853@1195,47844@787,47803@1639,47781@1675,47774@1243,47765@1327,47763@480,47755@225 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n30 aes=sw tw=8 cache=warm n=2000 w=2 sum=104686098 sumsq=5479747472944 min=51450 p50=52340 p90=52696 p99=52980 p999=53324 p9999=53368 max=53368 ovf=0 lost=0 top=53368@1550,53324@260,53252@1449,53250@1502,53228@1957,53211@721,53209@431,53189@1670 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n30 aes=sw tw=8 cache=warm n=2000 w=2 sum=106170898 sumsq=5636239386096 min=51985 p50=53082 p90=53388 p99=53636 p999=53784 p9999=53888 max=53888 ovf=0 lost=0 top=53888@463,53784@1648,53774@689,53747@877,53733@783,53725@1644,53700@1619,53699@1289 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n36 aes=hw tw=8 cache=warm n=2000 w=1 sum=39079940 sumsq=763665110504 min=19033 p50=19539 p90=19733 p99=19879 p999=20024 p9999=20029 max=20029 ovf=0 lost=0 top=20029@666,20024@413,20024@1842,20004@1892,20003@1907,19992@1280,19950@1078,19943@661 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n36 aes=sw tw=8 cache=warm n=2000 w=2 sum=106122721 sumsq=5631224096979 min=52011 p50=53064 p90=53484 p99=53824 p999=54156 p9999=54170 max=54171 ovf=0 lost=0 top=54171@1824,54157@1842,54083@120,54059@1907,53993@413,53984@1450,53954@711,53906@360 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n36 aes=hw tw=8 cache=warm n=2000 w=1 sum=40276044 sumsq=811114189210 min=19704 p50=20141 p90=20306 p99=20432 p999=20521 p9999=20600 max=20600 ovf=0 lost=0 top=20600@1842,20521@777,20516@1907,20507@723,20502@434,20490@971,20489@691,20476@1680 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n36 aes=hw tw=8 cache=warm n=2000 w=1 sum=29825717 sumsq=444800517393 min=14480 p50=14921 p90=15011 p99=15074 p999=15098 p9999=15101 max=15101 ovf=0 lost=0 top=15101@1815,15098@49,15098@159,15096@19,15095@1597,15094@1043,15091@1048,15090@1622 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n36 aes=sw tw=8 cache=warm n=2000 w=2 sum=106921053 sumsq=5716152977369 min=52720 p50=53454 p90=53744 p99=53986 p999=54162 p9999=54178 max=54178 ovf=0 lost=0 top=54178@1581,54163@613,54138@793,54087@1813,54075@1892,54074@69,54065@1268,54060@1752 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r8n36 aes=sw tw=8 cache=warm n=2000 w=1 sum=95483024 sumsq=4558517669686 min=47401 p50=47746 p90=47843 p99=47929 p999=47973 p9999=47978 max=47978 ovf=0 lost=0 top=47978@1559,47973@1815,47971@957,47968@1030,47964@1700,47957@1346,47949@19,47948@1043 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n37 aes=hw tw=8 cache=warm n=2000 w=2 sum=43504409 sumsq=946355460473 min=21365 p50=21749 p90=21935 p99=22067 p999=22179 p9999=22211 max=22211 ovf=0 lost=0 top=22211@1108,22179@886,22164@169,22164@1219,22152@553,22152@1468,22150@334,22122@1536 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n37 aes=hw tw=8 cache=warm n=2000 w=1 sum=44636753 sumsq=996262809537 min=21860 p50=22316 p90=22503 p99=22681 p999=22903 p9999=22953 max=22953 ovf=0 lost=0 top=22953@784,22903@235,22880@449,22862@1105,22827@377,22813@469,22791@278,22786@341 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r8n37 aes=sw tw=8 cache=warm n=2000 w=2 sum=174976487 sumsq=15308577619613 min=86468 p50=87499 p90=87889 p99=88151 p999=88443 p9999=88463 max=88463 ovf=0 lost=0 top=88463@1567,88444@1149,88416@937,88379@580,88324@1954,88315@1455,88293@1878,88287@179 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r8n37 aes=sw tw=8 cache=warm n=2000 w=2 sum=175627181 sumsq=15422567421921 min=87079 p50=87813 p90=88121 p99=88385 p999=88657 p9999=88681 max=88682 ovf=0 lost=0 top=88682@661,88657@496,88609@1969,88583@983,88524@498,88487@1544,88485@1925,88478@1253 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=32504188 sumsq=528292855306 min=15736 p50=16251 p90=16422 p99=16538 p999=16628 p9999=16675 max=16675 ovf=0 lost=0 top=16675@1445,16628@932,16610@3,16609@427,16605@716,16603@535,16591@467,16579@1943 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=31644910 sumsq=500734970090 min=15223 p50=15825 p90=15982 p99=16113 p999=16235 p9999=16507 max=16507 ovf=0 lost=0 top=16507@1195,16235@932,16202@467,16188@1757,16184@1943,16162@1905,16158@716,16153@1729 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n6 aes=sw tw=8 cache=warm n=2000 w=1 sum=85606773 sumsq=3664270230579 min=42638 p50=42795 p90=42905 p99=42989 p999=43035 p9999=43048 max=43048 ovf=0 lost=0 top=43048@1310,43035@1852,43025@1273,43022@343,43020@1405,43012@684,43010@1418,43008@1461 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=99698955 sumsq=4970049926429 min=49125 p50=49852 p90=50160 p99=50404 p999=50530 p9999=50550 max=50551 ovf=0 lost=0 top=50551@535,50531@1047,50522@168,50508@716,50494@1336,50469@488,50459@924,50459@1980 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=19711055 sumsq=194268586841 min=9672 p50=9851 p90=9904 p99=9999 p999=10177 p9999=10241 max=10241 ovf=0 lost=0 top=10241@1611,10177@1190,10144@1717,10143@655,10133@279,10125@128,10091@1308,10089@752 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=97897976 sumsq=4792133776280 min=47840 p50=48948 p90=49274 p99=49528 p999=49708 p9999=49748 max=49749 ovf=0 lost=0 top=49749@23,49709@1159,49681@1875,49667@932,49642@1065,49597@716,49595@608,49590@467 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=32370431 sumsq=523966459575 min=15662 p50=16175 p90=16382 p99=16559 p999=16679 p9999=16708 max=16708 ovf=0 lost=0 top=16708@1046,16679@273,16652@375,16650@807,16632@1599,16616@506,16614@1204,16611@1438 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n10 aes=sw tw=8 cache=warm n=2000 w=1 sum=86125937 sumsq=3708848919445 min=42861 p50=43061 p90=43151 p99=43258 p999=43378 p9999=43383 max=43383 ovf=0 lost=0 top=43383@126,43378@1349,43347@125,43342@199,43318@549,43297@487,43297@1729,43296@233 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n10 aes=sw tw=8 cache=warm n=2000 w=2 sum=100088154 sumsq=5008918171354 min=49292 p50=50049 p90=50321 p99=50521 p999=50741 p9999=50777 max=50778 ovf=0 lost=0 top=50778@1049,50742@1561,50622@1568,50622@1834,50620@852,50612@987,50590@1304,50588@823 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=33447454 sumsq=559393300850 min=16364 p50=16720 p90=16877 p99=16989 p999=17072 p9999=17087 max=17087 ovf=0 lost=0 top=17087@1747,17072@378,17046@1755,17042@988,17041@1256,17035@549,17034@1241,17031@1255 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n10 aes=sw tw=8 cache=warm n=2000 w=2 sum=98925170 sumsq=4893274267908 min=48572 p50=49449 p90=49847 p99=50221 p999=50513 p9999=50575 max=50575 ovf=0 lost=0 top=50575@1046,50514@378,50511@293,50396@1302,50394@1755,50376@149,50339@273,50338@1747 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=20290548 sumsq=205859690824 min=9977 p50=10153 p90=10201 p99=10214 p999=10232 p9999=10365 max=10365 ovf=0 lost=0 top=10365@0,10232@1014,10226@648,10225@32,10224@335,10224@390,10219@2,10219@918 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=21261045 sumsq=226018679455 min=10442 p50=10630 p90=10672 p99=10690 p999=10697 p9999=10799 max=10799 ovf=0 lost=0 top=10799@0,10697@1004,10696@797,10696@1811,10695@1104,10694@638,10694@824,10693@315 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=101194060 sumsq=5120213651550 min=49816 p50=50592 p90=50878 p99=51112 p999=51326 p9999=51332 max=51332 ovf=0 lost=0 top=51332@1067,51326@1696,51280@1828,51261@1096,51247@174,51226@1838,51223@537,51219@1445 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=34472935 sumsq=594221458131 min=16817 p50=17236 p90=17392 p99=17511 p999=17598 p9999=17614 max=17614 ovf=0 lost=0 top=17614@354,17598@1044,17594@850,17588@1985,17565@1014,17550@1198,17548@1746,17547@688 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=87124475 sumsq=3795349673653 min=43341 p50=43556 p90=43669 p99=43766 p999=43896 p9999=43926 max=43926 ovf=0 lost=0 top=43926@1231,43896@1678,43834@1863,43808@303,43806@646,43800@797,43795@179,43792@946 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=100255757 sumsq=5025786894375 min=49236 p50=50132 p90=50504 p99=50848 p999=51046 p9999=51078 max=51079 ovf=0 lost=0 top=51079@1746,51047@505,51026@449,51009@1677,51006@688,50970@1256,50970@1360,50944@484 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=33453774 sumsq=559638799880 min=16251 p50=16715 p90=16966 p99=17151 p999=17251 p9999=17280 max=17280 ovf=0 lost=0 top=17280@1014,17251@1821,17248@1204,17205@449,17205@1605,17202@636,17200@370,17197@1696 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=107984497 sumsq=5830527467101 min=52927 p50=53994 p90=54398 p99=54726 p999=54962 p9999=54966 max=54967 ovf=0 lost=0 top=54967@1445,54962@1942,54925@1658,54878@1255,54827@1103,54819@77,54798@299,54795@165 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=108784503 sumsq=5917164038771 min=53495 p50=54392 p90=54720 p99=54992 p999=55158 p9999=55176 max=55177 ovf=0 lost=0 top=55177@1801,55159@1955,55149@1386,55130@1478,55126@909,55089@742,55083@61,55079@165 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=28040238 sumsq=393137562986 min=13745 p50=14013 p90=14108 p99=14175 p999=14214 p9999=14224 max=14224 ovf=0 lost=0 top=14224@1169,14214@1198,14206@746,14204@393,14199@715,14197@1431,14196@376,14194@1019 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n20 aes=hw tw=8 cache=warm n=2000 w=2 sum=50277561 sumsq=1264118822435 min=23929 p50=25131 p90=25557 p99=25865 p999=26259 p9999=26285 max=26286 ovf=0 lost=0 top=26286@1123,26259@1659,26250@1562,26104@373,26059@1124,26032@1790,26016@441,26008@1912 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=93799686 sumsq=4399207443426 min=46683 p50=46888 p90=47022 p99=47167 p999=47311 p9999=47318 max=47318 ovf=0 lost=0 top=47318@1417,47311@30,47289@1815,47285@484,47252@227,47243@1793,47222@1,47209@1703 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n20 aes=hw tw=8 cache=warm n=2000 w=2 sum=40998104 sumsq=840495656672 min=19919 p50=20496 p90=20740 p99=20988 p999=21358 p9999=21460 max=21461 ovf=0 lost=0 top=21461@345,21359@1615,21313@832,21309@1361,21199@984,21119@1825,21115@1332,21071@1644 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n24 aes=sw tw=8 cache=warm n=2000 w=2 sum=108809882 sumsq=5919912402022 min=53488 p50=54404 p90=54708 p99=55004 p999=55222 p9999=55226 max=55226 ovf=0 lost=0 top=55226@1757,55222@389,55210@228,55162@1840,55157@82,55136@121,55111@1953,55109@943 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n24 aes=sw tw=8 cache=warm n=2000 w=1 sum=94058999 sumsq=4423571459763 min=46737 p50=47018 p90=47178 p99=47323 p999=47449 p9999=47561 max=47561 ovf=0 lost=0 top=47561@1597,47449@25,47418@1424,47398@1609,47397@528,47392@614,47389@1268,47372@1086 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n24 aes=sw tw=8 cache=warm n=2000 w=2 sum=107575381 sumsq=5786389032355 min=52908 p50=53785 p90=54151 p99=54471 p999=54695 p9999=54697 max=54698 ovf=0 lost=0 top=54698@434,54695@1751,54628@1948,54600@1347,54574@342,54565@1515,54548@1953,54540@1620 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n24 aes=hw tw=8 cache=warm n=2000 w=2 sum=50008672 sumsq=1250615724460 min=23844 p50=24996 p90=25388 p99=25708 p999=25934 p9999=25952 max=25953 ovf=0 lost=0 top=25953@1252,25935@1282,25913@1980,25902@82,25901@946,25883@1396,25855@1836,25842@1087 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n24 aes=hw tw=8 cache=warm n=2000 w=1 sum=28344331 sumsq=401713711493 min=13854 p50=14173 p90=14271 p99=14347 p999=14433 p9999=14463 max=14463 ovf=0 lost=0 top=14463@677,14433@489,14397@1462,14386@107,14383@300,14380@1096,14378@598,14376@1300 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n24 aes=hw tw=8 cache=warm n=2000 w=2 sum=40999104 sumsq=840508650294 min=20061 p50=20494 p90=20696 p99=20896 p999=21018 p9999=21074 max=21074 ovf=0 lost=0 top=21074@1750,21018@443,20963@973,20959@1777,20958@938,20942@1612,20930@1948,20926@1021 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=50547252 sumsq=1277691477550 min=24442 p50=25263 p90=25660 p99=26023 p999=26354 p9999=26454 max=26454 ovf=0 lost=0 top=26454@585,26354@1719,26199@143,26193@619,26171@1854,26146@1011,26111@1597,26102@1828 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=28944869 sumsq=418918481395 min=14116 p50=14474 p90=14586 p99=14672 p999=14732 p9999=14749 max=14749 ovf=0 lost=0 top=14749@475,14732@958,14715@1680,14707@1995,14705@1743,14701@880,14698@276,14689@180 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n28 aes=sw tw=8 cache=warm n=2000 w=2 sum=109463208 sumsq=5991199896864 min=53992 p50=54736 p90=55028 p99=55254 p999=55434 p9999=55452 max=55453 ovf=0 lost=0 top=55453@810,55435@1101,55392@1311,55348@931,55335@660,55335@1006,55329@1998,55323@876 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n28 aes=sw tw=8 cache=warm n=2000 w=1 sum=94657275 sumsq=4480026222959 min=46994 p50=47323 p90=47478 p99=47615 p999=47715 p9999=47720 max=47720 ovf=0 lost=0 top=47720@683,47715@1566,47711@1595,47687@169,47684@27,47669@1930,47667@245,47666@1192 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n28 aes=sw tw=8 cache=warm n=2000 w=2 sum=108134571 sumsq=5846703749535 min=53193 p50=54068 p90=54426 p99=54746 p999=55046 p9999=55104 max=55104 ovf=0 lost=0 top=55104@813,55047@181,55025@402,55020@110,54996@144,54969@1631,54968@810,54942@1119 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=41670590 sumsq=868265721338 min=20384 p50=20834 p90=21023 p99=21241 p999=21508 p9999=21661 max=21661 ovf=0 lost=0 top=21661@680,21508@1186,21478@119,21432@379,21370@1143,21362@21,21356@1750,21351@110 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n32 aes=hw tw=8 cache=warm n=2000 w=2 sum=51610632 sumsq=1332016836410 min=24776 p50=25800 p90=26204 p99=26602 p999=26946 p9999=26952 max=26952 ovf=0 lost=0 top=26952@1857,26946@678,26828@1264,26766@125,26742@519,26711@844,26701@1191,26686@679 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n32 aes=sw tw=8 cache=warm n=2000 w=2 sum=109558088 sumsq=6001687084552 min=53798 p50=54772 p90=55190 p99=55530 p999=55888 p9999=55926 max=55926 ovf=0 lost=0 top=55926@1276,55888@1645,55806@1568,55803@1521,55747@519,55714@230,55684@533,55674@1844 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n32 aes=sw tw=8 cache=warm n=2000 w=1 sum=94976407 sumsq=4510283730113 min=47069 p50=47481 p90=47629 p99=47779 p999=47977 p9999=48001 max=48001 ovf=0 lost=0 top=48001@1966,47977@1384,47973@1450,47961@899,47924@470,47874@1389,47856@702,47845@738 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n32 aes=hw tw=8 cache=warm n=2000 w=2 sum=42312788 sumsq=895241190742 min=20658 p50=21146 p90=21374 p99=21582 p999=21772 p9999=21816 max=21816 ovf=0 lost=0 top=21816@67,21773@472,21749@1521,21716@1746,21707@607,21691@1854,21684@653,21684@1537 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n32 aes=sw tw=8 cache=warm n=2000 w=2 sum=110141891 sumsq=6065720759053 min=54345 p50=55067 p90=55365 p99=55599 p999=55791 p9999=55833 max=55833 ovf=0 lost=0 top=55833@1611,55792@1531,55747@1310,55732@436,55699@269,55673@1179,55670@656,55670@1844 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r10n32 aes=hw tw=8 cache=warm n=2000 w=1 sum=29260331 sumsq=428096954849 min=14283 p50=14634 p90=14729 p99=14804 p999=14858 p9999=14862 max=14862 ovf=0 lost=0 top=14862@794,14858@1027,14843@857,14838@1205,14837@1191,14834@1949,14827@572,14823@715 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n33 aes=sw tw=8 cache=warm n=2000 w=2 sum=178883778 sumsq=15999807318290 min=88619 p50=89438 p90=89734 p99=90000 p999=90214 p9999=90236 max=90236 ovf=0 lost=0 top=90236@98,90214@146,90205@66,90165@1325,90119@998,90097@991,90092@495,90089@1991 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r10n33 aes=hw tw=8 cache=warm n=2000 w=1 sum=55829434 sumsq=1558643849268 min=27077 p50=27900 p90=28318 p99=28699 p999=29090 p9999=29117 max=29117 ovf=0 lost=0 top=29117@1311,29090@752,29087@832,28896@720,28884@1309,28862@1762,28847@1173,28797@1288 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n33 aes=hw tw=8 cache=warm n=2000 w=2 sum=46575115 sumsq=1084659059711 min=22812 p50=23286 p90=23466 p99=23594 p999=23746 p9999=23772 max=23773 ovf=0 lost=0 top=23773@427,23746@31,23745@1999,23711@1533,23690@991,23689@1326,23671@1797,23666@1979 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r10n33 aes=sw tw=8 cache=warm n=2000 w=2 sum=179698050 sumsq=16145951189208 min=88670 p50=89847 p90=90305 p99=90669 p999=90987 p9999=90997 max=90997 ovf=0 lost=0 top=90997@1945,90988@1750,90976@589,90967@1256,90920@1979,90843@990,90834@1737,90824@1230 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n5 aes=sw tw=8 cache=warm n=2000 w=2 sum=98983858 sumsq=4899004749628 min=48669 p50=49493 p90=49783 p99=50001 p999=50161 p9999=50181 max=50181 ovf=0 lost=0 top=50181@508,50161@1990,50153@1569,50149@1928,50146@679,50145@43,50124@1299,50121@513 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n5 aes=hw tw=8 cache=warm n=2000 w=1 sum=32502108 sumsq=528229622960 min=15369 p50=16261 p90=16399 p99=16531 p999=16609 p9999=16678 max=16678 ovf=0 lost=0 top=16678@1691,16609@1133,16606@318,16605@508,16602@162,16601@971,16589@80,16576@131 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n5 aes=hw tw=8 cache=warm n=2000 w=1 sum=31345430 sumsq=491313569544 min=14843 p50=15665 p90=15869 p99=16027 p999=16119 p9999=16125 max=16125 ovf=0 lost=0 top=16125@122,16119@822,16105@971,16089@206,16076@301,16076@1928,16062@1691,16059@513 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n5 aes=hw tw=8 cache=warm n=2000 w=1 sum=19378309 sumsq=187762692803 min=9530 p50=9700 p90=9712 p99=9722 p999=9734 p9999=9744 max=9744 ovf=0 lost=0 top=9744@1,9734@1151,9734@1838,9729@262,9728@336,9728@1230,9727@1574,9726@197 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n5 aes=sw tw=8 cache=warm n=2000 w=2 sum=97679809 sumsq=4770808049273 min=47870 p50=48838 p90=49176 p99=49468 p999=49692 p9999=49838 max=49838 ovf=0 lost=0 top=49838@1204,49693@760,49620@439,49602@670,49593@822,49562@971,49556@1691,49541@680 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n5 aes=sw tw=8 cache=warm n=2000 w=1 sum=85249013 sumsq=3633703717049 min=42482 p50=42616 p90=42707 p99=42780 p999=42830 p9999=42831 max=42831 ovf=0 lost=0 top=42831@1096,42830@1740,42828@1514,42815@1997,42812@925,42807@1866,42804@602,42803@346 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=19770047 sumsq=195430123989 min=9721 p50=9894 p90=9906 p99=9916 p999=9920 p9999=9921 max=9921 ovf=0 lost=0 top=9921@1594,9920@995,9920@1901,9919@450,9919@549,9918@961,9918@976,9918@1245 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n8 aes=hw tw=8 cache=warm n=2000 w=2 sum=33026758 sumsq=545408335308 min=15986 p50=16523 p90=16631 p99=16735 p999=16837 p9999=16839 max=16840 ovf=0 lost=0 top=16840@1768,16838@946,16837@145,16837@1115,16837@1168,16836@418,16836@734,16830@1647 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=31764433 sumsq=504523286729 min=15322 p50=15880 p90=16053 p99=16187 p999=16310 p9999=16341 max=16341 ovf=0 lost=0 top=16341@734,16310@1577,16298@946,16279@1084,16271@418,16258@145,16254@1252,16248@362 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99358377 sumsq=4936144844249 min=48623 p50=49678 p90=49960 p99=50202 p999=50388 p9999=50504 max=50504 ovf=0 lost=0 top=50504@1592,50388@70,50375@962,50354@1433,50342@585,50299@442,50293@1281,50280@1136 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=98071003 sumsq=4809093310697 min=48229 p50=49026 p90=49373 p99=49654 p999=49814 p9999=49871 max=49871 ovf=0 lost=0 top=49871@1168,49814@1878,49766@1186,49764@145,49754@1768,49727@91,49718@734,49713@26 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=85731445 sumsq=3674948043857 min=42686 p50=42860 p90=42949 p99=43029 p999=43085 p9999=43097 max=43097 ovf=0 lost=0 top=43097@286,43085@1713,43079@1093,43076@1082,43067@601,43057@1633,43053@1017,43051@1216 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=100137966 sumsq=5013916327688 min=49334 p50=50068 p90=50366 p99=50642 p999=50814 p9999=50828 max=50829 ovf=0 lost=0 top=50829@910,50815@16,50770@1806,50745@112,50727@968,50727@1784,50712@836,50696@1530 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=32482974 sumsq=527606894900 min=15833 p50=16242 p90=16385 p99=16664 p999=16893 p9999=16990 max=16990 ovf=0 lost=0 top=16990@1080,16893@25,16881@1512,16878@1,16877@65,16876@1518,16810@1997,16770@1219 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=33384678 sumsq=557295610022 min=16319 p50=16690 p90=16836 p99=16966 p999=17100 p9999=17127 max=17127 ovf=0 lost=0 top=17127@324,17100@1948,17043@1098,17040@1121,17039@111,17039@253,17019@65,17018@326 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=99663778 sumsq=4966635352976 min=48860 p50=49827 p90=50233 p99=50589 p999=50985 p9999=51085 max=51085 ovf=0 lost=0 top=51085@326,50985@324,50810@592,50805@253,50760@1199,50757@1834,50729@1797,50718@210 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=86304074 sumsq=3724202754978 min=43003 p50=43150 p90=43225 p99=43306 p999=43366 p9999=43369 max=43369 ovf=0 lost=0 top=43369@337,43366@46,43359@1188,43347@1375,43344@861,43344@1432,43341@1472,43329@1723 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=20427616 sumsq=208647264668 min=10049 p50=10225 p90=10239 p99=10250 p999=10257 p9999=10260 max=10260 ovf=0 lost=0 top=10260@1918,10257@613,10257@766,10255@140,10254@1486,10253@165,10252@686,10252@1342 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=100976164 sumsq=5098393818552 min=49154 p50=50484 p90=50984 p99=51422 p999=51754 p9999=51816 max=51816 ovf=0 lost=0 top=51816@996,51755@346,51747@1579,51731@1668,51663@1718,51600@964,51599@1484,51573@173 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=86132093 sumsq=3709380020211 min=42861 p50=43057 p90=43150 p99=43324 p999=43382 p9999=43388 max=43388 ovf=0 lost=0 top=43388@559,43382@1360,43379@1453,43370@701,43365@387,43359@447,43357@430,43357@618 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=35324029 sumsq=624000883637 min=16862 p50=17653 p90=17969 p99=18227 p999=18461 p9999=18475 max=18475 ovf=0 lost=0 top=18475@1144,18461@202,18451@1484,18451@1633,18435@1668,18429@603,18413@1970,18372@1911 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=101557760 sumsq=5157133701148 min=49916 p50=50779 p90=51127 p99=51403 p999=51591 p9999=51769 max=51770 ovf=0 lost=0 top=51770@964,51592@1484,51585@102,51572@90,51571@1317,51541@1306,51467@1144,51462@1699 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=20335396 sumsq=206766238870 min=9945 p50=10176 p90=10192 p99=10203 p999=10214 p9999=10218 max=10218 ovf=0 lost=0 top=10218@124,10214@263,10213@1636,10207@519,10207@536,10206@4,10206@261,10206@661 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=34010771 sumsq=578467975125 min=16154 p50=17006 p90=17284 p99=17562 p999=17900 p9999=17916 max=17916 ovf=0 lost=0 top=17916@673,17901@202,17757@13,17729@1756,17676@1668,17662@173,17660@1718,17657@5 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=38465448 sumsq=739831715058 min=18707 p50=19235 p90=19406 p99=19539 p999=19688 p9999=19739 max=19739 ovf=0 lost=0 top=19739@1200,19688@957,19664@1,19653@523,19615@792,19613@1941,19604@1267,19599@1243 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=37720205 sumsq=711594482319 min=18224 p50=18768 p90=19387 p99=19588 p999=19727 p9999=19822 max=19822 ovf=0 lost=0 top=19822@1073,19727@523,19726@1240,19708@671,19650@676,19646@1204,19630@727,19629@1309 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=103856368 sumsq=5393240413828 min=50877 p50=51930 p90=52284 p99=52636 p999=53064 p9999=53098 max=53099 ovf=0 lost=0 top=53099@1200,53065@1243,52861@1,52854@1145,52846@943,52840@1073,52770@65,52739@1267 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=105060127 sumsq=5518921422795 min=51834 p50=52522 p90=52820 p99=53091 p999=53340 p9999=53429 max=53429 ovf=0 lost=0 top=53429@1941,53340@1815,53291@1129,53291@1857,53290@1660,53259@984,53240@1978,53232@452 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=93035023 sumsq=4327763669857 min=46292 p50=46518 p90=46585 p99=46640 p999=46673 p9999=46682 max=46682 ovf=0 lost=0 top=46682@188,46673@544,46669@1051,46668@430,46664@1718,46663@480,46662@626,46656@1227 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=27383650 sumsq=374936386802 min=13488 p50=13710 p90=13728 p99=13740 p999=13748 p9999=13796 max=13796 ovf=0 lost=0 top=13796@0,13748@1762,13746@391,13746@729,13746@1557,13745@1743,13743@212,13743@807 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n24 aes=hw tw=8 cache=warm n=2000 w=2 sum=39075863 sumsq=763491841825 min=19129 p50=19537 p90=19691 p99=19809 p999=19891 p9999=19907 max=19908 ovf=0 lost=0 top=19908@750,19891@1750,19879@894,19874@888,19871@318,19861@540,19861@1337,19860@155 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n24 aes=hw tw=8 cache=warm n=2000 w=1 sum=27567066 sumsq=379975423496 min=13555 p50=13798 p90=13820 p99=13832 p999=13849 p9999=13855 max=13855 ovf=0 lost=0 top=13855@0,13849@783,13840@1417,13837@727,13836@1331,13835@656,13835@867,13835@1193 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n24 aes=sw tw=8 cache=warm n=2000 w=2 sum=104541075 sumsq=5464573803891 min=51312 p50=52267 p90=52627 p99=52927 p999=53147 p9999=53173 max=53174 ovf=0 lost=0 top=53174@888,53147@162,53146@894,53114@315,53107@1337,53065@398,53030@55,53023@423 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n24 aes=sw tw=8 cache=warm n=2000 w=2 sum=105724446 sumsq=5588935291928 min=52128 p50=52859 p90=53165 p99=53403 p999=53595 p9999=53795 max=53796 ovf=0 lost=0 top=53796@218,53595@1417,53580@160,53560@138,53498@8,53495@162,53490@423,53482@398 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n24 aes=sw tw=8 cache=warm n=2000 w=1 sum=93219519 sumsq=4344945930091 min=46344 p50=46608 p90=46672 p99=46802 p999=46914 p9999=46923 max=46923 ovf=0 lost=0 top=46923@1385,46914@179,46909@513,46901@803,46891@743,46875@1546,46873@384,46872@607 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n24 aes=hw tw=8 cache=warm n=2000 w=2 sum=38122612 sumsq=726717973818 min=18505 p50=19060 p90=19252 p99=19494 p999=19650 p9999=19702 max=19703 ovf=0 lost=0 top=19703@916,19650@607,19644@1519,19630@1213,19629@1645,19620@392,19607@1375,19597@1360 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n28 aes=sw tw=8 cache=warm n=2000 w=2 sum=105810127 sumsq=5598082109771 min=51747 p50=52898 p90=53304 p99=53608 p999=53840 p9999=53966 max=53966 ovf=0 lost=0 top=53966@483,53841@1511,53828@1413,53807@112,53786@1975,53734@182,53734@1717,53701@1878 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=38735725 sumsq=750273856773 min=18792 p50=19364 p90=19563 p99=19746 p999=19859 p9999=19873 max=19873 ovf=0 lost=0 top=19873@1975,19859@1995,19835@1982,19820@1536,19793@1226,19792@615,19788@189,19784@414 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=39767562 sumsq=790757039644 min=19395 p50=19880 p90=20028 p99=20167 p999=20296 p9999=20320 max=20320 ovf=0 lost=0 top=20320@1975,20296@483,20247@628,20243@1226,20240@1413,20232@678,20216@1931,20213@1740 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n28 aes=sw tw=8 cache=warm n=2000 w=1 sum=93452964 sumsq=4366735564446 min=46476 p50=46726 p90=46804 p99=46866 p999=46894 p9999=46896 max=46896 ovf=0 lost=0 top=46896@985,46894@627,46893@512,46887@1728,46885@1180,46882@1019,46881@1423,46878@1588 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n28 aes=sw tw=8 cache=warm n=2000 w=2 sum=106377120 sumsq=5658145995800 min=52393 p50=53191 p90=53477 p99=53695 p999=53939 p9999=54053 max=54054 ovf=0 lost=0 top=54054@622,53939@1874,53921@1876,53911@373,53835@778,53821@1531,53820@382,53816@1975 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r16n28 aes=hw tw=8 cache=warm n=2000 w=1 sum=27748338 sumsq=384987243906 min=13612 p50=13883 p90=13904 p99=13916 p999=13931 p9999=13931 max=13931 ovf=0 lost=0 top=13931@0,13931@113,13927@1695,13926@247,13923@1955,13920@139,13920@209,13920@501 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n29 aes=sw tw=8 cache=warm n=2000 w=1 sum=174982773 sumsq=15309689175797 min=86485 p50=87479 p90=87901 p99=88232 p999=88571 p9999=88684 max=88684 ovf=0 lost=0 top=88684@293,88571@1244,88532@1464,88493@698,88483@1155,88462@856,88444@1198,88423@218 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n29 aes=sw tw=8 cache=warm n=2000 w=2 sum=175653823 sumsq=15427239350065 min=87143 p50=87818 p90=88124 p99=88398 p999=88508 p9999=88730 max=88731 ovf=0 lost=0 top=88731@11,88509@207,88503@1155,88484@1123,88483@1425,88479@293,88457@1204,88450@1244 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r16n29 aes=hw tw=8 cache=warm n=2000 w=1 sum=43780073 sumsq=958392423993 min=21341 p50=21893 p90=22083 p99=22235 p999=22324 p9999=22360 max=22360 ovf=0 lost=0 top=22360@1986,22324@625,22307@1733,22304@293,22304@317,22300@1464,22287@806,22286@1942 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r16n29 aes=hw tw=8 cache=warm n=2000 w=1 sum=44742414 sumsq=1000985219936 min=21892 p50=22374 p90=22558 p99=22706 p999=22869 p9999=22926 max=22926 ovf=0 lost=0 top=22926@293,22869@1464,22852@1178,22800@134,22780@1169,22779@1072,22769@1155,22758@467 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n5 aes=hw tw=8 cache=warm n=2000 w=1 sum=19497310 sumsq=190077761192 min=9557 p50=9741 p90=9792 p99=9928 p999=10114 p9999=10115 max=10115 ovf=0 lost=0 top=10115@1786,10114@1275,10022@164,10017@237,9979@1044,9974@519,9973@825,9969@495 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n5 aes=sw tw=8 cache=warm n=2000 w=1 sum=85317918 sumsq=3639584144776 min=42482 p50=42650 p90=42756 p99=42852 p999=42909 p9999=42927 max=42927 ovf=0 lost=0 top=42927@1270,42909@1051,42909@1164,42906@1453,42897@1293,42895@1466,42894@1446,42883@1448 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n5 aes=hw tw=8 cache=warm n=2000 w=2 sum=32753433 sumsq=536421052389 min=15966 p50=16373 p90=16527 p99=16637 p999=16709 p9999=16709 max=16709 ovf=0 lost=0 top=16709@42,16709@644,16708@1254,16686@1030,16685@159,16683@514,16682@1452,16681@67 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n5 aes=sw tw=8 cache=warm n=2000 w=2 sum=97865405 sumsq=4788941733851 min=48116 p50=48926 p90=49254 p99=49512 p999=49670 p9999=49730 max=49730 ovf=0 lost=0 top=49730@219,49670@644,49606@67,49579@99,49573@514,49558@1807,49553@1452,49549@904 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n5 aes=sw tw=8 cache=warm n=2000 w=1 sum=99492232 sumsq=4949456668002 min=49056 p50=49743 p90=50042 p99=50277 p999=50417 p9999=50533 max=50533 ovf=0 lost=0 top=50533@732,50417@1068,50403@514,50381@1001,50371@1194,50367@952,50356@1383,50341@928 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n5 aes=hw tw=8 cache=warm n=2000 w=1 sum=31995742 sumsq=511940170172 min=15432 p50=16020 p90=16241 p99=16370 p999=16440 p9999=16445 max=16445 ovf=0 lost=0 top=16445@710,16440@219,16431@1410,16429@1353,16423@72,16404@356,16401@67,16398@117 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99998898 sumsq=4999985249940 min=49203 p50=49993 p90=50275 p99=50531 p999=50795 p9999=50847 max=50847 ovf=0 lost=0 top=50847@345,50796@1929,50748@641,50738@1567,50650@257,50649@1372,50616@1308,50615@1330 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=19967650 sumsq=199355573404 min=9800 p50=9978 p90=10024 p99=10041 p999=10049 p9999=10049 max=10049 ovf=0 lost=0 top=10049@220,10049@292,10048@933,10047@741,10047@1753,10046@116,10046@982,10046@1151 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=32480828 sumsq=527561339546 min=15732 p50=16227 p90=16481 p99=16643 p999=16744 p9999=16763 max=16763 ovf=0 lost=0 top=16763@1023,16744@1198,16738@1878,16737@196,16734@1708,16725@1473,16722@1404,16706@824 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99305522 sumsq=4930979773324 min=48703 p50=49652 p90=50054 p99=50398 p999=50692 p9999=50770 max=50770 ovf=0 lost=0 top=50770@1372,50693@1544,50675@1484,50623@1308,50549@1410,50541@308,50541@897,50502@579 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=33310725 sumsq=554835156941 min=16185 p50=16664 p90=16817 p99=16935 p999=17051 p9999=17056 max=17056 ovf=0 lost=0 top=17056@1484,17051@1410,17023@1372,17012@345,17012@443,17012@1544,16952@1799,16951@1499 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=85831480 sumsq=3683530723936 min=42757 p50=42910 p90=43005 p99=43105 p999=43166 p9999=43169 max=43169 ovf=0 lost=0 top=43169@561,43166@1424,43166@1600,43159@439,43157@305,43154@1917,43134@81,43123@129 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=100942534 sumsq=5094790819904 min=49827 p50=50468 p90=50748 p99=50986 p999=51096 p9999=51186 max=51187 ovf=0 lost=0 top=51187@1777,51096@1352,51087@552,51057@360,51055@102,51054@1266,51050@979,51044@1600 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=34129207 sumsq=582430593727 min=16667 p50=17066 p90=17217 p99=17346 p999=17456 p9999=17461 max=17461 ovf=0 lost=0 top=17461@979,17456@331,17412@1633,17408@1041,17401@1818,17397@157,17396@925,17378@282 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=33068963 sumsq=546809164659 min=16071 p50=16537 p90=16693 p99=16828 p999=16929 p9999=16936 max=16936 ovf=0 lost=0 top=16936@331,16929@532,16912@979,16908@501,16905@1818,16889@1654,16875@157,16867@1211 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=86548836 sumsq=3745362163536 min=43070 p50=43269 p90=43377 p99=43459 p999=43536 p9999=43592 max=43592 ovf=0 lost=0 top=43592@1162,43536@572,43510@344,43499@1039,43495@1552,43487@141,43486@888,43486@1820 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=20639408 sumsq=212995701480 min=10132 p50=10318 p90=10361 p99=10383 p999=10402 p9999=10429 max=10429 ovf=0 lost=0 top=10429@0,10402@705,10400@1860,10398@423,10395@1751,10392@383,10390@1658,10388@1239 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=100059122 sumsq=5006079936386 min=49131 p50=50034 p90=50400 p99=50724 p999=50946 p9999=50972 max=50972 ovf=0 lost=0 top=50972@394,50947@331,50911@860,50899@282,50843@909,50823@696,50820@1818,50814@501 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=27426217 sumsq=376113890849 min=13401 p50=13716 p90=13822 p99=13898 p999=13933 p9999=13946 max=13946 ovf=0 lost=0 top=13946@958,13933@625,13932@1977,13928@1166,13925@938,13924@255,13920@895,13919@1328 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=49449127 sumsq=1222807266367 min=23472 p50=24716 p90=25120 p99=25458 p999=26070 p9999=27270 max=27271 ovf=0 lost=0 top=27271@1287,26071@1650,25901@88,25797@65,25783@1256,25782@884,25708@1176,25707@1475 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=108255133 sumsq=5859704114571 min=53290 p50=54126 p90=54440 p99=54680 p999=54858 p9999=55104 max=55104 ovf=0 lost=0 top=55104@1675,54858@1752,54843@1325,54812@723,54790@1776,54781@1549,54776@1786,54758@192 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=40509940 sumsq=820567126768 min=19851 p50=20251 p90=20436 p99=20608 p999=20682 p9999=20713 max=20713 ovf=0 lost=0 top=20713@1173,20682@192,20675@189,20675@691,20673@1,20672@194,20667@1026,20664@107 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=93150088 sumsq=4338492635368 min=46231 p50=46570 p90=46709 p99=46858 p999=46971 p9999=46982 max=46982 ovf=0 lost=0 top=46982@403,46971@256,46965@442,46925@14,46922@1497,46904@1009,46900@681,46898@545 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=107147001 sumsq=5740404124761 min=52585 p50=53570 p90=53950 p99=54254 p999=54472 p9999=54484 max=54485 ovf=0 lost=0 top=54485@68,54473@545,54453@1799,54445@855,54439@833,54435@1783,54409@929,54396@1247 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n20 aes=hw tw=8 cache=warm n=2000 w=2 sum=41136269 sumsq=846163341197 min=20114 p50=20553 p90=20771 p99=21199 p999=21973 p9999=22087 max=22088 ovf=0 lost=0 top=22088@539,21974@834,21773@1740,21741@1481,21693@730,21553@915,21540@1805,21525@1224 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=108827672 sumsq=5921841137352 min=53551 p50=54409 p90=54721 p99=54947 p999=55151 p9999=55155 max=55155 ovf=0 lost=0 top=55155@1700,55151@296,55087@1925,55085@298,55069@819,55057@1179,55056@1546,55042@1994 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=107728604 sumsq=5802889595142 min=52985 p50=53871 p90=54229 p99=54541 p999=54813 p9999=54958 max=54958 ovf=0 lost=0 top=54958@1766,54813@108,54738@1772,54709@1546,54688@1179,54655@1956,54653@523,54647@834 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=93079192 sumsq=4331894360836 min=46162 p50=46535 p90=46697 p99=46815 p999=46888 p9999=46920 max=46920 ovf=0 lost=0 top=46920@1141,46888@618,46886@219,46876@1064,46872@232,46869@290,46865@336,46859@790 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=27330900 sumsq=373505594170 min=13325 p50=13669 p90=13778 p99=13872 p999=13925 p9999=13926 max=13926 ovf=0 lost=0 top=13926@921,13925@1922,13914@1078,13909@14,13895@1231,13893@1639,13887@718,13887@1059 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n20 aes=hw tw=8 cache=warm n=2000 w=2 sum=50132834 sumsq=1256836712914 min=24146 p50=25057 p90=25449 p99=25823 p999=26605 p9999=26719 max=26720 ovf=0 lost=0 top=26720@1148,26605@673,26275@897,26256@713,26235@1278,26155@1882,26144@1672,26124@1576 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n22 aes=sw tw=8 cache=warm n=2000 w=1 sum=93186372 sumsq=4341881694178 min=46258 p50=46573 p90=46772 p99=46926 p999=47035 p9999=47037 max=47037 ovf=0 lost=0 top=47037@504,47035@1027,46992@1213,46990@766,46979@1171,46979@1311,46977@490,46966@437 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n22 aes=sw tw=8 cache=warm n=2000 w=2 sum=109241958 sumsq=5967092008244 min=53682 p50=54620 p90=55018 p99=55352 p999=55580 p9999=55722 max=55723 ovf=0 lost=0 top=55723@524,55580@847,55580@1293,55524@903,55508@1168,55490@964,55474@515,55472@1727 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=D_r26n22 aes=hw tw=8 cache=warm n=2000 w=1 sum=27492501 sumsq=377930754731 min=13393 p50=13750 p90=13844 p99=13900 p999=13926 p9999=13936 max=13936 ovf=0 lost=0 top=13936@1048,13926@725,13918@460,13916@841,13915@1086,13915@1268,13913@1459,13907@85 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n22 aes=hw tw=8 cache=warm n=2000 w=2 sum=51025208 sumsq=1301983680460 min=24422 p50=25509 p90=25907 p99=26273 p999=26787 p9999=26803 max=26803 ovf=0 lost=0 top=26803@470,26788@450,26715@1796,26709@1618,26583@1907,26408@1478,26387@1012,26377@1770 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n22 aes=sw tw=8 cache=warm n=2000 w=2 sum=109776982 sumsq=6025599051756 min=54109 p50=54887 p90=55183 p99=55459 p999=55629 p9999=55679 max=55680 ovf=0 lost=0 top=55680@1619,55629@730,55604@1096,55582@1897,55577@64,55566@1278,55561@524,55552@180 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n22 aes=hw tw=8 cache=warm n=2000 w=1 sum=42054068 sumsq=884321942940 min=20555 p50=21025 p90=21237 p99=21392 p999=21537 p9999=21581 max=21581 ovf=0 lost=0 top=21581@524,21537@1377,21506@1604,21499@1096,21484@378,21453@1783,21447@202,21444@1515 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n23 aes=sw tw=8 cache=warm n=2000 w=1 sum=179352150 sumsq=16083822150896 min=88492 p50=89667 p90=90117 p99=90480 p999=90710 p9999=90724 max=90724 ovf=0 lost=0 top=90724@1988,90710@11,90641@1940,90637@146,90623@1041,90590@99,90569@542,90567@218 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n23 aes=sw tw=8 cache=warm n=2000 w=2 sum=178442428 sumsq=15920968895924 min=88377 p50=89217 p90=89531 p99=89785 p999=89999 p9999=90031 max=90031 ovf=0 lost=0 top=90031@1242,89999@253,89978@232,89975@1387,89960@1088,89938@822,89937@629,89933@1319 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r26n23 aes=hw tw=8 cache=warm n=2000 w=1 sum=46326826 sumsq=1073128227236 min=22717 p50=23158 p90=23351 p99=23493 p999=23627 p9999=23659 max=23659 ovf=0 lost=0 top=23659@11,23627@99,23586@589,23572@873,23571@1041,23554@125,23550@112,23544@1762 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r26n23 aes=hw tw=8 cache=warm n=2000 w=1 sum=55267183 sumsq=1527425015513 min=26547 p50=27641 p90=28035 p99=28343 p999=28625 p9999=28633 max=28633 ovf=0 lost=0 top=28633@1309,28625@1517,28582@1479,28566@259,28542@727,28518@1142,28508@1077,28469@164 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n4 aes=sw tw=8 cache=warm n=2000 w=1 sum=85245303 sumsq=3633391607333 min=42437 p50=42616 p90=42722 p99=42807 p999=42866 p9999=42893 max=42893 ovf=0 lost=0 top=42893@60,42866@1786,42856@225,42835@98,42835@1541,42834@694,42831@1973,42828@775 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=97897209 sumsq=4792063213211 min=48108 p50=48947 p90=49275 p99=49571 p999=49681 p9999=49797 max=49797 ovf=0 lost=0 top=49797@1010,49682@1495,49680@1376,49679@1720,49670@1187,49666@1199,49664@545,49659@1013 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=32543304 sumsq=529569755358 min=15760 p50=16279 p90=16445 p99=16589 p999=16665 p9999=16671 max=16671 ovf=0 lost=0 top=16671@545,16665@1199,16650@1039,16638@839,16636@568,16625@1524,16624@417,16624@1376 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=31597702 sumsq=499257116902 min=15204 p50=15785 p90=16009 p99=16217 p999=16358 p9999=16419 max=16419 ovf=0 lost=0 top=16419@1794,16358@880,16316@1034,16308@1803,16297@1376,16296@151,16282@776,16266@1199 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=99340406 sumsq=4934361634454 min=48688 p50=49670 p90=49952 p99=50232 p999=50420 p9999=50464 max=50464 ovf=0 lost=0 top=50464@1934,50420@1376,50393@839,50384@1613,50384@1766,50339@321,50301@1345,50299@1549 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=19349765 sumsq=187213425003 min=9493 p50=9667 p90=9725 p99=9880 p999=9952 p9999=9990 max=9990 ovf=0 lost=0 top=9990@1217,9952@1956,9937@1341,9905@913,9903@111,9903@658,9902@451,9901@316 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=32573119 sumsq=530587459265 min=15759 p50=16252 p90=16581 p99=16726 p999=16811 p9999=16866 max=16866 ovf=0 lost=0 top=16866@831,16811@929,16806@100,16793@949,16793@1731,16789@1484,16778@1362,16765@262 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=85777568 sumsq=3678903408178 min=42714 p50=42885 p90=42971 p99=43059 p999=43126 p9999=43129 max=43129 ovf=0 lost=0 top=43129@939,43126@1294,43109@235,43107@495,43093@1990,43092@1517,43091@868,43090@1553 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=19921487 sumsq=198437519829 min=9775 p50=9964 p90=10011 p99=10025 p999=10033 p9999=10034 max=10034 ovf=0 lost=0 top=10034@1559,10033@1494,10032@1391,10031@1575,10030@1346,10029@1425,10029@1704,10028@612 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99400079 sumsq=4940381895013 min=48671 p50=49690 p90=50096 p99=50434 p999=50576 p9999=50848 max=50849 ovf=0 lost=0 top=50849@1404,50577@1484,50564@513,50550@483,50538@649,50536@949,50488@1716,50487@101 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=99957250 sumsq=4995838639036 min=49118 p50=49977 p90=50280 p99=50546 p999=50898 p9999=50916 max=50916 ovf=0 lost=0 top=50916@1763,50898@118,50723@656,50672@523,50667@223,50653@12,50650@418,50611@546 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=33172882 sumsq=550251858332 min=16187 p50=16582 p90=16763 p99=16867 p999=16997 p9999=17006 max=17006 ovf=0 lost=0 top=17006@929,16997@949,16974@1260,16928@361,16925@1570,16901@164,16900@221,16900@1508 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=20136505 sumsq=202745199101 min=9880 p50=10074 p90=10120 p99=10137 p999=10158 p9999=10158 max=10158 ovf=0 lost=0 top=10158@653,10158@1426,10155@262,10153@1055,10152@886,10148@793,10147@1510,10146@1013 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=99105278 sumsq=4911107863308 min=48496 p50=49538 p90=49954 p99=50244 p999=50544 p9999=50612 max=50612 ovf=0 lost=0 top=50612@780,50545@1214,50434@931,50415@1339,50401@1890,50395@1073,50369@895,50361@774 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=33282330 sumsq=553883172044 min=16228 p50=16643 p90=16781 p99=16887 p999=16969 p9999=16983 max=16983 ovf=0 lost=0 top=16983@435,16969@477,16963@847,16954@563,16949@282,16948@931,16938@1020,16935@513 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=85990507 sumsq=3697195780245 min=42813 p50=42990 p90=43100 p99=43186 p999=43239 p9999=43239 max=43239 ovf=0 lost=0 top=43239@0,43239@972,43227@1550,43220@1499,43216@1285,43214@1136,43213@1807,43210@1485 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=100063023 sumsq=5006404219669 min=49350 p50=50026 p90=50320 p99=50574 p999=50856 p9999=50868 max=50869 ovf=0 lost=0 top=50869@300,50856@1602,50766@761,50725@1890,50716@1640,50707@1480,50687@477,50665@554 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=32657507 sumsq=533326027333 min=15705 p50=16362 p90=16539 p99=16666 p999=16728 p9999=16758 max=16758 ovf=0 lost=0 top=16758@847,16728@780,16728@931,16718@1502,16716@1339,16711@563,16707@388,16701@212 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=107376228 sumsq=5764985137296 min=52776 p50=53682 p90=54044 p99=54342 p999=54572 p9999=54694 max=54694 ovf=0 lost=0 top=54694@866,54573@304,54565@847,54551@127,54475@1926,54450@1865,54426@56,54424@388 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=49598019 sumsq=1230197844121 min=23565 p50=24789 p90=25211 p99=25673 p999=26179 p9999=26250 max=26250 ovf=0 lost=0 top=26250@1453,26179@638,26087@118,26007@904,25869@1318,25833@754,25816@1836,25801@1930 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=40750621 sumsq=830360461209 min=19814 p50=20367 p90=20589 p99=20790 p999=20953 p9999=21035 max=21035 ovf=0 lost=0 top=21035@1703,20953@217,20917@289,20905@632,20904@787,20863@866,20860@770,20842@271 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=26869610 sumsq=360996667172 min=13168 p50=13435 p90=13522 p99=13578 p999=13614 p9999=13617 max=13617 ovf=0 lost=0 top=13617@1327,13614@435,13607@1731,13606@227,13604@244,13603@137,13598@1219,13594@36 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=92614137 sumsq=4288705034383 min=46061 p50=46304 p90=46423 p99=46523 p999=46652 p9999=46665 max=46665 ovf=0 lost=0 top=46665@1269,46652@870,46603@1526,46598@947,46585@623,46570@1992,46565@564,46558@1626 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=108328030 sumsq=5867604992060 min=53263 p50=54165 p90=54483 p99=54757 p999=54897 p9999=54905 max=54905 ovf=0 lost=0 top=54905@1652,54898@3,54881@1023,54861@16,54861@219,54852@866,54851@838,54847@1891 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=27049950 sumsq=365857330904 min=13223 p50=13531 p90=13599 p99=13657 p999=13694 p9999=13706 max=13706 ovf=0 lost=0 top=13706@298,13694@749,13674@1830,13670@140,13668@1244,13666@1017,13664@1908,13663@10 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=109261633 sumsq=5969157706081 min=53937 p50=54628 p90=54926 p99=55172 p999=55322 p9999=55334 max=55334 ovf=0 lost=0 top=55334@710,55323@1552,55302@954,55297@801,55253@1346,55251@965,55244@160,55233@508 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n20 aes=hw tw=8 cache=warm n=2000 w=1 sum=41671774 sumsq=868326009482 min=20274 p50=20829 p90=21056 p99=21274 p999=21435 p9999=21493 max=21493 ovf=0 lost=0 top=21493@1434,21435@1964,21408@1787,21377@338,21364@1394,21355@29,21347@813,21345@453 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r36n20 aes=sw tw=8 cache=warm n=2000 w=1 sum=92782773 sumsq=4304337998749 min=46110 p50=46385 p90=46509 p99=46648 p999=46704 p9999=46734 max=46734 ovf=0 lost=0 top=46734@91,46704@1298,46701@1315,46692@1407,46691@1844,46684@1830,46672@972,46671@659 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n20 aes=hw tw=8 cache=warm n=2000 w=2 sum=50687087 sumsq=1284767935743 min=24501 p50=25321 p90=25737 p99=26071 p999=26345 p9999=26355 max=26356 ovf=0 lost=0 top=26356@1723,26346@587,26329@1477,26317@301,26316@930,26277@1290,26234@1964,26206@860 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n20 aes=sw tw=8 cache=warm n=2000 w=2 sum=108805640 sumsq=5919527205388 min=53397 p50=54399 p90=54807 p99=55131 p999=55347 p9999=55367 max=55367 ovf=0 lost=0 top=55367@1454,55348@1325,55340@1964,55333@478,55270@1975,55262@420,55248@160,55246@1240 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n21 aes=sw tw=8 cache=warm n=2000 w=2 sum=179039656 sumsq=16027840399204 min=88472 p50=89519 p90=89971 p99=90383 p999=90627 p9999=90643 max=90644 ovf=0 lost=0 top=90644@757,90628@225,90622@1037,90563@792,90524@1222,90518@646,90501@1129,90490@172 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n21 aes=hw tw=8 cache=warm n=2000 w=1 sum=54994722 sumsq=1512394608472 min=26494 p50=27491 p90=27884 p99=28233 p999=28699 p9999=28976 max=28976 ovf=0 lost=0 top=28976@894,28699@313,28591@1661,28532@1146,28493@372,28480@1782,28450@552,28424@1136 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r36n21 aes=hw tw=8 cache=warm n=2000 w=2 sum=45925139 sumsq=1054596222137 min=22460 p50=22961 p90=23135 p99=23267 p999=23411 p9999=23435 max=23436 ovf=0 lost=0 top=23436@792,23412@961,23387@849,23386@192,23366@375,23338@1222,23326@757,23324@1603 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r36n21 aes=sw tw=8 cache=warm n=2000 w=2 sum=178013124 sumsq=15844443554938 min=88300 p50=89003 p90=89315 p99=89531 p999=89775 p9999=89779 max=89779 ovf=0 lost=0 top=89779@1610,89775@227,89764@974,89748@141,89688@1295,89683@192,89680@1392,89671@998 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n4 aes=sw tw=8 cache=warm n=2000 w=1 sum=85218736 sumsq=3631127624160 min=42441 p50=42600 p90=42715 p99=42812 p999=42875 p9999=42877 max=42877 ovf=0 lost=0 top=42877@850,42875@200,42868@1163,42862@1659,42856@1350,42854@1501,42842@1826,42841@1236 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=97853300 sumsq=4787766855702 min=48139 p50=48931 p90=49249 p99=49531 p999=49775 p9999=49971 max=49971 ovf=0 lost=0 top=49971@1566,49776@624,49751@1377,49701@1197,49695@693,49687@889,49682@143,49670@171 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=19400390 sumsq=188192242946 min=9517 p50=9689 p90=9742 p99=9898 p999=10059 p9999=10060 max=10060 ovf=0 lost=0 top=10060@779,10059@1839,10052@163,10014@1374,9971@1959,9960@245,9960@737,9957@590 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=99477269 sumsq=4947969641809 min=48920 p50=49733 p90=50035 p99=50283 p999=50429 p9999=50497 max=50497 ovf=0 lost=0 top=50497@1016,50429@1650,50418@1695,50379@1649,50361@301,50350@201,50344@1524,50337@1778 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=31906842 sumsq=509102278876 min=15394 p50=15932 p90=16230 p99=16365 p999=16543 p9999=16568 max=16568 ovf=0 lost=0 top=16568@1566,16543@1473,16505@591,16493@1197,16464@444,16461@1198,16446@1125,16432@432 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=32434681 sumsq=526032162605 min=15821 p50=16223 p90=16366 p99=16473 p999=16649 p9999=16677 max=16677 ovf=0 lost=0 top=16677@1566,16649@1473,16575@624,16546@889,16545@432,16545@691,16545@1514,16544@1197 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=33382265 sumsq=557212160329 min=16368 p50=16692 p90=16829 p99=16935 p999=17009 p9999=17030 max=17030 ovf=0 lost=0 top=17030@1685,17009@234,17006@543,17003@324,17002@1362,17000@1191,16994@41,16992@1805 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99977665 sumsq=4997896146915 min=49257 p50=49991 p90=50317 p99=50593 p999=50835 p9999=50859 max=50859 ovf=0 lost=0 top=50859@1805,50835@1918,50823@1438,50739@668,50732@1635,50698@525,50667@1191,50654@952 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=32442529 sumsq=526287110749 min=15796 p50=16223 p90=16377 p99=16500 p999=16601 p9999=16622 max=16622 ovf=0 lost=0 top=16622@1805,16601@234,16579@1191,16576@1633,16555@1917,16526@1362,16514@1158,16512@1578 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=85804106 sumsq=3681181752662 min=42714 p50=42893 p90=42996 p99=43077 p999=43115 p9999=43173 max=43173 ovf=0 lost=0 top=43173@811,43115@1079,43111@1024,43108@633,43105@1428,43104@1935,43100@756,43096@345 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99603655 sumsq=4960650844567 min=48886 p50=49786 p90=50220 p99=50606 p999=50884 p9999=50888 max=50888 ovf=0 lost=0 top=50888@1633,50885@989,50878@589,50871@1790,50856@620,50784@957,50773@1362,50715@1844 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=19927664 sumsq=198561776080 min=9785 p50=9971 p90=10017 p99=10036 p999=10062 p9999=10150 max=10150 ovf=0 lost=0 top=10150@0,10062@1715,10057@175,10053@591,10043@1694,10040@98,10040@482,10039@275 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=92556115 sumsq=4283333107897 min=46044 p50=46270 p90=46395 p99=46515 p999=46692 p9999=46707 max=46707 ovf=0 lost=0 top=46707@370,46692@1570,46652@766,46638@1304,46598@258,46590@1624,46583@537,46557@1577 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=107998286 sumsq=5831930754658 min=53229 p50=53995 p90=54307 p99=54561 p999=54749 p9999=54801 max=54802 ovf=0 lost=0 top=54802@721,54749@1560,54746@775,54738@453,54715@945,54697@389,54683@872,54666@426 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=26804950 sumsq=359262269610 min=13123 p50=13400 p90=13493 p99=13562 p999=13613 p9999=13618 max=13618 ovf=0 lost=0 top=13618@1173,13613@1494,13605@1730,13602@816,13599@1371,13596@1363,13584@579,13582@614 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=107161512 sumsq=5741960957016 min=52673 p50=53584 p90=53950 p99=54270 p999=54470 p9999=54518 max=54519 ovf=0 lost=0 top=54519@1560,54471@1260,54460@288,54459@1929,54452@455,54443@1127,54441@721,54425@1337 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=40418078 sumsq=816858488714 min=19634 p50=20203 p90=20404 p99=20606 p999=20896 p9999=21022 max=21022 ovf=0 lost=0 top=21022@1402,20896@202,20834@1753,20770@1946,20760@1868,20713@1780,20674@1127,20671@1072 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n12 aes=hw tw=8 cache=warm n=2000 w=2 sum=49398684 sumsq=1220296853122 min=23468 p50=24700 p90=25098 p99=25374 p999=25724 p9999=26264 max=26265 ovf=0 lost=0 top=26265@1179,25724@680,25715@1609,25687@1612,25654@684,25521@1292,25514@911,25495@1643 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=50107969 sumsq=1255585637651 min=23888 p50=25051 p90=25437 p99=25785 p999=25919 p9999=25991 max=25992 ovf=0 lost=0 top=25992@153,25919@605,25903@1356,25895@965,25888@875,25879@347,25865@1621,25850@641 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=26460871 sumsq=350102140381 min=12942 p50=13229 p90=13336 p99=13427 p999=13504 p9999=13523 max=13523 ovf=0 lost=0 top=13523@559,13504@321,13489@1594,13479@1816,13478@347,13476@1130,13471@832,13446@750 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=92166822 sumsq=4247382088012 min=45795 p50=46078 p90=46215 p99=46340 p999=46461 p9999=46535 max=46535 ovf=0 lost=0 top=46535@1541,46461@448,46430@1509,46412@1760,46396@1077,46394@86,46390@650,46382@1473 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=41040346 sumsq=842204566846 min=20061 p50=20515 p90=20723 p99=20897 p999=21091 p9999=21103 max=21104 ovf=0 lost=0 top=21104@1493,21091@1861,21069@1834,21022@182,21003@738,21000@994,20980@1154,20976@1841 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=108680562 sumsq=5905841613664 min=53582 p50=54338 p90=54638 p99=54890 p999=55082 p9999=55198 max=55199 ovf=0 lost=0 top=55199@624,55082@1136,55041@254,55026@1140,55009@1629,55008@1285,55006@816,55000@1388 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=107602020 sumsq=5789256560196 min=52934 p50=53804 p90=54171 p99=54449 p999=54748 p9999=54864 max=54864 ovf=0 lost=0 top=54864@624,54748@408,54656@1487,54604@865,54586@1268,54572@816,54564@182,54553@1998 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n18 aes=sw tw=8 cache=warm n=2000 w=2 sum=109488741 sumsq=5993990741931 min=54104 p50=54744 p90=55026 p99=55272 p999=55508 p9999=55540 max=55540 ovf=0 lost=0 top=55540@1954,55508@885,55478@718,55412@58,55392@578,55383@1696,55367@1886,55353@872 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=50850907 sumsq=1293090162793 min=24400 p50=25409 p90=25818 p99=26237 p999=26675 p9999=26871 max=26871 ovf=0 lost=0 top=26871@1230,26675@1895,26487@1459,26384@493,26347@1987,26333@954,26320@1181,26314@199 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n18 aes=sw tw=8 cache=warm n=2000 w=1 sum=92261207 sumsq=4256085563229 min=45817 p50=46128 p90=46261 p99=46412 p999=46518 p9999=46550 max=46550 ovf=0 lost=0 top=46550@1056,46518@1238,46518@1328,46486@460,46483@1825,46482@273,46478@1552,46463@822 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n18 aes=hw tw=8 cache=warm n=2000 w=2 sum=41901387 sumsq=877923706639 min=20409 p50=20939 p90=21171 p99=21417 p999=21607 p9999=21717 max=21718 ovf=0 lost=0 top=21718@311,21608@1432,21580@1843,21578@943,21560@1738,21557@1213,21538@733,21530@352 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n18 aes=sw tw=8 cache=warm n=2000 w=2 sum=109101984 sumsq=5951820154922 min=53569 p50=54545 p90=54959 p99=55291 p999=55665 p9999=55717 max=55717 ovf=0 lost=0 top=55717@1953,55665@484,55577@1129,55512@896,55464@1332,55453@1597,55433@1400,55412@90 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=D_r62n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=26615933 sumsq=354215888345 min=12981 p50=13312 p90=13400 p99=13476 p999=13555 p9999=13564 max=13564 ovf=0 lost=0 top=13564@823,13555@24,13513@1783,13507@1232,13502@534,13502@793,13501@67,13501@1641 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n19 aes=hw tw=8 cache=warm n=2000 w=2 sum=55168630 sumsq=1521968636384 min=26682 p50=27576 p90=27970 p99=28276 p999=28688 p9999=28700 max=28701 ovf=0 lost=0 top=28701@136,28689@918,28591@381,28578@1533,28530@1602,28456@653,28438@312,28433@1378 allocs=0 stack=652 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n19 aes=sw tw=8 cache=warm n=2000 w=2 sum=178858878 sumsq=15995492882668 min=88212 p50=89432 p90=89876 p99=90242 p999=90396 p9999=90468 max=90468 ovf=0 lost=0 top=90468@1483,90397@1025,90353@918,90345@554,90340@1138,90334@1164,90328@1639,90326@125 allocs=0 stack=668 chk=ok
+RES run=0 opt=-O2 cfg=Y_r62n19 aes=sw tw=8 cache=warm n=2000 w=2 sum=178217925 sumsq=15880928320331 min=88206 p50=89108 p90=89410 p99=89674 p999=89882 p9999=89984 max=89985 ovf=0 lost=0 top=89985@1765,89882@939,89867@1312,89863@185,89856@1611,89783@956,89768@924,89760@976 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r62n19 aes=hw tw=8 cache=warm n=2000 w=1 sum=46086164 sumsq=1062009727392 min=22561 p50=23046 p90=23226 p99=23381 p999=23453 p9999=23460 max=23460 ovf=0 lost=0 top=23460@48,23453@289,23418@559,23407@1241,23407@1332,23406@158,23405@170,23404@918 allocs=0 stack=660 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n4 aes=sw tw=8 cache=warm n=2000 w=1 sum=97833247 sumsq=4785797692981 min=48026 p50=48924 p90=49231 p99=49482 p999=49643 p9999=49702 max=49702 ovf=0 lost=0 top=49702@1948,49643@874,49638@1556,49631@1499,49599@488,49583@449,49582@47,49581@1774 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n4 aes=sw tw=8 cache=warm n=2000 w=1 sum=85065390 sumsq=3618067979638 min=42385 p50=42526 p90=42619 p99=42695 p999=42739 p9999=42750 max=42750 ovf=0 lost=0 top=42750@1350,42739@56,42733@925,42732@681,42731@703,42728@844,42723@1349,42722@363 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n4 aes=hw tw=8 cache=warm n=2000 w=2 sum=31551768 sumsq=497799407478 min=15314 p50=15772 p90=15968 p99=16114 p999=16258 p9999=16402 max=16403 ovf=0 lost=0 top=16403@705,16258@265,16254@458,16251@271,16246@1411,16229@738,16172@118,16163@397 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=32682179 sumsq=534090217363 min=15860 p50=16337 p90=16465 p99=16570 p999=16673 p9999=16673 max=16673 ovf=0 lost=0 top=16673@317,16673@397,16671@283,16671@1269,16671@1352,16671@1948,16670@1499,16670@1556 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=99034515 sumsq=4904020620445 min=48893 p50=49519 p90=49811 p99=50057 p999=50219 p9999=50229 max=50230 ovf=0 lost=0 top=50230@1583,50220@72,50180@449,50158@590,50143@283,50129@1476,50119@1849,50113@75 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=19195666 sumsq=184240688376 min=9439 p50=9611 p90=9624 p99=9633 p999=9643 p9999=9643 max=9643 ovf=0 lost=0 top=9643@470,9643@1611,9639@1,9639@299,9638@546,9638@1770,9637@273,9637@293 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=33341186 sumsq=555843797334 min=16337 p50=16675 p90=16814 p99=16919 p999=17020 p9999=17023 max=17023 ovf=0 lost=0 top=17023@169,17020@957,17019@1079,17016@1418,17011@1609,17010@1090,16991@1706,16990@395 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99525869 sumsq=4952800108213 min=49057 p50=49758 p90=50054 p99=50298 p999=50472 p9999=50664 max=50664 ovf=0 lost=0 top=50664@1957,50472@843,50368@681,50368@1851,50364@1642,50361@1687,50351@924,50337@215 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=19780504 sumsq=195637891778 min=9733 p50=9903 p90=9916 p99=9927 p999=9940 p9999=9941 max=9941 ovf=0 lost=0 top=9941@1046,9940@1,9935@54,9933@998,9932@38,9931@246,9931@491,9931@630 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n8 aes=hw tw=8 cache=warm n=2000 w=1 sum=32559130 sumsq=530175332864 min=15737 p50=16212 p90=16633 p99=16807 p999=16899 p9999=16904 max=16904 ovf=0 lost=0 top=16904@395,16899@1609,16884@169,16875@419,16868@1932,16849@1745,16843@1544,16832@1152 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n8 aes=sw tw=8 cache=warm n=2000 w=1 sum=85601216 sumsq=3663790329750 min=42644 p50=42795 p90=42878 p99=42951 p999=43008 p9999=43025 max=43025 ovf=0 lost=0 top=43025@366,43008@1174,43003@519,43000@789,42997@862,42997@880,42986@603,42984@247 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n8 aes=sw tw=8 cache=warm n=2000 w=2 sum=99393208 sumsq=4939699383192 min=48820 p50=49705 p90=50101 p99=50421 p999=50621 p9999=50715 max=50716 ovf=0 lost=0 top=50716@395,50621@1928,50617@419,50599@1020,50583@957,50583@1209,50515@126,50509@1706 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n12 aes=hw tw=8 cache=warm n=2000 w=2 sum=37126403 sumsq=689234485373 min=18138 p50=18549 p90=18757 p99=19015 p999=19263 p9999=19335 max=19336 ovf=0 lost=0 top=19336@1557,19263@1032,19201@1058,19177@1535,19168@1008,19146@916,19128@1782,19115@557 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=26612396 sumsq=354115845230 min=13046 p50=13318 p90=13362 p99=13375 p999=13381 p9999=13383 max=13383 ovf=0 lost=0 top=13383@1574,13381@689,13381@1265,13380@1432,13380@1653,13379@249,13379@1095,13379@1337 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=104592022 sumsq=5469861241494 min=51515 p50=52295 p90=52601 p99=52855 p999=53213 p9999=53233 max=53234 ovf=0 lost=0 top=53234@764,53214@173,53123@533,53084@296,53083@406,53076@1782,53058@1599,52962@828 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n12 aes=hw tw=8 cache=warm n=2000 w=1 sum=38048394 sumsq=723875841660 min=18530 p50=19018 p90=19190 p99=19401 p999=19554 p9999=19657 max=19657 ovf=0 lost=0 top=19657@414,19554@1560,19547@61,19544@728,19534@963,19528@1879,19517@1663,19488@1823 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n12 aes=sw tw=8 cache=warm n=2000 w=2 sum=103585169 sumsq=5365109168765 min=50701 p50=51781 p90=52171 p99=52517 p999=52755 p9999=52829 max=52829 ovf=0 lost=0 top=52829@1805,52756@173,52727@287,52676@1599,52627@1940,52597@1494,52593@465,52570@1898 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n12 aes=sw tw=8 cache=warm n=2000 w=1 sum=92292057 sumsq=4258920798325 min=45932 p50=46145 p90=46233 p99=46299 p999=46335 p9999=46348 max=46348 ovf=0 lost=0 top=46348@1671,46335@310,46333@1452,46332@746,46328@965,46321@652,46319@1484,46313@228 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=105266870 sumsq=5540650337158 min=51784 p50=52628 p90=52916 p99=53114 p999=53298 p9999=53356 max=53356 ovf=0 lost=0 top=53356@519,53299@251,53275@1262,53233@690,53220@347,53187@281,53181@1499,53172@568 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=38709624 sumsq=749252984346 min=18877 p50=19352 p90=19527 p99=19661 p999=19765 p9999=19821 max=19821 ovf=0 lost=0 top=19821@1212,19765@205,19749@1873,19735@1488,19728@645,19724@1141,19723@144,19721@220 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n16 aes=sw tw=8 cache=warm n=2000 w=1 sum=91828316 sumsq=4216226556390 min=45677 p50=45912 p90=45984 p99=46096 p999=46195 p9999=46196 max=46196 ovf=0 lost=0 top=46196@1472,46195@597,46182@481,46171@763,46167@269,46167@1183,46166@1411,46162@1778 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n16 aes=hw tw=8 cache=warm n=2000 w=1 sum=26149414 sumsq=341898607482 min=12876 p50=13088 p90=13105 p99=13117 p999=13123 p9999=13183 max=13183 ovf=0 lost=0 top=13183@1,13123@1964,13122@0,13122@17,13121@519,13121@1968,13120@586,13120@644 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n16 aes=hw tw=8 cache=warm n=2000 w=2 sum=37728221 sumsq=711753437725 min=18418 p50=18860 p90=19060 p99=19230 p999=19372 p9999=19382 max=19382 ovf=0 lost=0 top=19382@1204,19372@220,19320@638,19314@866,19312@168,19312@1375,19309@1212,19304@882 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n16 aes=sw tw=8 cache=warm n=2000 w=2 sum=104133494 sumsq=5422048250152 min=51190 p50=52059 p90=52421 p99=52767 p999=53091 p9999=53167 max=53167 ovf=0 lost=0 top=53167@1873,53092@1212,53033@1488,52881@375,52878@738,52868@144,52843@297,52834@989 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n18 aes=sw tw=8 cache=warm n=2000 w=1 sum=105286781 sumsq=5542841794309 min=51633 p50=52639 p90=53036 p99=53381 p999=53560 p9999=53580 max=53580 ovf=0 lost=0 top=53580@43,53560@1364,53532@1258,53518@287,53517@1878,53498@61,53492@760,53483@1072 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n18 aes=sw tw=8 cache=warm n=2000 w=2 sum=105843470 sumsq=5601521855978 min=52229 p50=52919 p90=53213 p99=53453 p999=53677 p9999=53683 max=53684 ovf=0 lost=0 top=53684@367,53678@1407,53644@978,53611@370,53546@273,53541@27,53540@276,53528@1980 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n18 aes=sw tw=8 cache=warm n=2000 w=1 sum=92085680 sumsq=4239900159398 min=45750 p50=46043 p90=46151 p99=46235 p999=46285 p9999=46317 max=46317 ovf=0 lost=0 top=46317@26,46285@163,46271@634,46269@304,46258@1084,46256@994,46253@392,46252@1961 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=39201922 sumsq=768429161702 min=19195 p50=19600 p90=19777 p99=19899 p999=19966 p9999=19970 max=19970 ovf=0 lost=0 top=19970@319,19966@1756,19953@1445,19943@1258,19940@652,19936@61,19934@393,19934@1878 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=38258931 sumsq=731916726533 min=18662 p50=19125 p90=19317 p99=19497 p999=19618 p9999=19660 max=19660 ovf=0 lost=0 top=19660@149,19618@26,19606@329,19603@275,19593@1850,19572@1445,19568@284,19561@1792 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r64n18 aes=hw tw=8 cache=warm n=2000 w=1 sum=26429153 sumsq=349260440915 min=12935 p50=13221 p90=13301 p99=13348 p999=13363 p9999=13365 max=13365 ovf=0 lost=0 top=13365@510,13363@326,13362@1773,13359@1264,13359@1675,13358@843,13356@1927,13355@1267 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n19 aes=hw tw=8 cache=warm n=2000 w=2 sum=42667398 sumsq=910296145566 min=20864 p50=21333 p90=21521 p99=21711 p999=21875 p9999=21903 max=21903 ovf=0 lost=0 top=21903@304,21875@1310,21868@1837,21860@846,21814@1639,21805@584,21795@606,21795@645 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r64n19 aes=sw tw=8 cache=warm n=2000 w=1 sum=174061645 sumsq=15148922734777 min=86064 p50=87038 p90=87426 p99=87762 p999=88183 p9999=88193 max=88193 ovf=0 lost=0 top=88193@645,88183@1639,87998@30,87947@1868,87923@562,87899@225,87889@421,87884@1637 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n19 aes=sw tw=8 cache=warm n=2000 w=2 sum=174617877 sumsq=15245811489419 min=86456 p50=87304 p90=87622 p99=87868 p999=88056 p9999=88220 max=88220 ovf=0 lost=0 top=88220@1517,88056@1984,87997@1479,87987@311,87960@1721,87940@568,87927@1696,87926@1396 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r64n19 aes=hw tw=8 cache=warm n=2000 w=1 sum=43544848 sumsq=948114163138 min=21370 p50=21768 p90=21951 p99=22098 p999=22204 p9999=22229 max=22229 ovf=0 lost=0 top=22229@1639,22204@284,22200@562,22183@1917,22168@645,22138@30,22134@1868,22129@1340 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n3 aes=sw tw=8 cache=warm n=2000 w=2 sum=98638981 sumsq=4864914426711 min=48487 p50=49325 p90=49581 p99=49829 p999=49989 p9999=50015 max=50015 ovf=0 lost=0 top=50015@1044,49989@937,49972@1602,49964@332,49947@1852,49901@1700,49880@1331,49877@556 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n3 aes=sw tw=8 cache=warm n=2000 w=1 sum=97542927 sumsq=4757442185249 min=47854 p50=48775 p90=49092 p99=49363 p999=49620 p9999=49685 max=49685 ovf=0 lost=0 top=49685@1479,49620@306,49550@429,49515@153,49500@697,49482@1743,49466@1339,49452@40 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n3 aes=hw tw=8 cache=warm n=2000 w=1 sum=32254399 sumsq=520204191019 min=15362 p50=16130 p90=16272 p99=16382 p999=16483 p9999=16541 max=16541 ovf=0 lost=0 top=16541@1359,16483@697,16481@1637,16472@306,16471@1352,16469@1784,16468@1743,16467@429 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n3 aes=sw tw=8 cache=warm n=2000 w=1 sum=84949244 sumsq=3608197408870 min=42298 p50=42476 p90=42570 p99=42644 p999=42701 p9999=42704 max=42704 ovf=0 lost=0 top=42704@690,42701@7,42691@1601,42688@917,42688@1449,42684@1098,42682@1279,42680@659 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n3 aes=hw tw=8 cache=warm n=2000 w=2 sum=31264139 sumsq=488771326601 min=14828 p50=15626 p90=15834 p99=16034 p999=16202 p9999=16260 max=16260 ovf=0 lost=0 top=16260@697,16202@1352,16181@1359,16175@551,16167@1140,16147@1775,16121@1339,16098@309 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n3 aes=hw tw=8 cache=warm n=2000 w=1 sum=19034716 sumsq=181164140490 min=9351 p50=9530 p90=9543 p99=9553 p999=9560 p9999=9561 max=9561 ovf=0 lost=0 top=9561@1094,9560@178,9560@282,9559@1248,9558@230,9557@240,9557@579,9556@1 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=33215008 sumsq=551644056132 min=16270 p50=16610 p90=16750 p99=16864 p999=16956 p9999=16966 max=16966 ovf=0 lost=0 top=16966@1195,16956@1134,16941@1740,16939@417,16939@1480,16926@1292,16924@661,16922@575 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=99441238 sumsq=4944383383926 min=48998 p50=49721 p90=50017 p99=50247 p999=50383 p9999=50455 max=50455 ovf=0 lost=0 top=50455@1916,50384@1287,50358@945,50334@1635,50322@1901,50318@319,50307@1515,50275@1292 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=32232698 sumsq=519546394192 min=15701 p50=16090 p90=16400 p99=16680 p999=16795 p9999=16800 max=16800 ovf=0 lost=0 top=16800@1686,16795@1480,16770@1175,16746@624,16734@127,16722@534,16706@1171,16704@926 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n6 aes=sw tw=8 cache=warm n=2000 w=1 sum=85404863 sumsq=3647001281779 min=42557 p50=42698 p90=42777 p99=42848 p999=42903 p9999=42909 max=42909 ovf=0 lost=0 top=42909@106,42903@532,42897@1972,42881@699,42879@197,42876@602,42866@246,42865@1094 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=99442715 sumsq=4944617359517 min=48770 p50=49721 p90=50129 p99=50441 p999=50679 p9999=50781 max=50782 ovf=0 lost=0 top=50782@661,50680@762,50643@1686,50590@1740,50582@280,50572@1550,50571@1134,50561@306 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=19503688 sumsq=190198018878 min=9574 p50=9755 p90=9767 p99=9777 p999=9785 p9999=9786 max=9786 ovf=0 lost=0 top=9786@248,9785@769,9783@593,9782@1,9782@641,9782@698,9782@1249,9781@1233 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=37753324 sumsq=712689108064 min=18355 p50=18877 p90=19037 p99=19180 p999=19273 p9999=19274 max=19274 ovf=0 lost=0 top=19274@1658,19273@1715,19269@761,19266@1773,19260@268,19247@945,19226@1798,19221@321 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n10 aes=sw tw=8 cache=warm n=2000 w=2 sum=103379559 sumsq=5343826467405 min=50792 p50=51678 p90=52064 p99=52316 p999=52612 p9999=52620 max=52620 ovf=0 lost=0 top=52620@822,52613@1798,52510@526,52493@859,52473@1658,52446@1064,52437@945,52429@444 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n10 aes=sw tw=8 cache=warm n=2000 w=1 sum=91238633 sumsq=4162251323199 min=45369 p50=45616 p90=45700 p99=45764 p999=45793 p9999=45851 max=45851 ovf=0 lost=0 top=45851@15,45793@1002,45793@1302,45790@425,45790@839,45783@355,45782@348,45782@977 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n10 aes=sw tw=8 cache=warm n=2000 w=2 sum=104391761 sumsq=5448923713585 min=51416 p50=52199 p90=52501 p99=52733 p999=52815 p9999=52853 max=52853 ovf=0 lost=0 top=52853@967,52816@1528,52813@255,52809@905,52796@550,52794@1715,52790@1907,52787@1084 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=25567099 sumsq=326839975249 min=12601 p50=12792 p90=12808 p99=12818 p999=12828 p9999=12834 max=12834 ovf=0 lost=0 top=12834@218,12828@1355,12827@544,12825@1359,12824@746,12822@794,12822@836,12822@866 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n10 aes=hw tw=8 cache=warm n=2000 w=1 sum=36933800 sumsq=682111663386 min=18013 p50=18459 p90=18672 p99=18961 p999=19143 p9999=19276 max=19276 ovf=0 lost=0 top=19276@1552,19143@773,19123@1164,19102@1915,19093@1144,19088@1081,19088@1196,19084@983 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n14 aes=sw tw=8 cache=warm n=2000 w=1 sum=90748297 sumsq=4117634988049 min=45176 p50=45376 p90=45455 p99=45513 p999=45535 p9999=45541 max=45541 ovf=0 lost=0 top=45541@1949,45535@2,45534@192,45534@680,45533@616,45532@631,45532@1025,45531@1442 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n14 aes=sw tw=8 cache=warm n=2000 w=2 sum=106703416 sumsq=5692912199838 min=52598 p50=53352 p90=53630 p99=53918 p999=54206 p9999=54218 max=54219 ovf=0 lost=0 top=54219@178,54207@926,54090@810,54079@1724,54048@1222,54042@1038,54031@340,54021@436 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r256n14 aes=hw tw=8 cache=warm n=2000 w=1 sum=25029415 sumsq=313242253215 min=12300 p50=12538 p90=12557 p99=12570 p999=12577 p9999=12583 max=12583 ovf=0 lost=0 top=12583@1927,12577@113,12575@1991,12574@246,12574@789,12574@1871,12573@345,12573@398 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n14 aes=hw tw=8 cache=warm n=2000 w=1 sum=40222149 sumsq=808956233951 min=19592 p50=20110 p90=20300 p99=20471 p999=20587 p9999=20660 max=20660 ovf=0 lost=0 top=20660@565,20587@417,20584@1423,20566@1689,20565@810,20552@1038,20544@1688,20542@1714 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n14 aes=sw tw=8 cache=warm n=2000 w=2 sum=106269984 sumsq=5646858309592 min=51987 p50=53130 p90=53540 p99=53880 p999=54128 p9999=54412 max=54412 ovf=0 lost=0 top=54412@1510,54129@1689,54088@417,54075@1222,54032@551,54026@810,54013@1784,54009@343 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n14 aes=hw tw=8 cache=warm n=2000 w=1 sum=39284788 sumsq=771696489226 min=19176 p50=19636 p90=19854 p99=20025 p999=20135 p9999=20149 max=20149 ovf=0 lost=0 top=20149@1222,20135@926,20107@1689,20099@669,20069@1370,20067@296,20061@1746,20060@120 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n15 aes=sw tw=8 cache=warm n=2000 w=2 sum=175295299 sumsq=15364355536559 min=86619 p50=87647 p90=87979 p99=88267 p999=88507 p9999=88615 max=88615 ovf=0 lost=0 top=88615@363,88507@247,88459@194,88406@184,88399@670,88393@1397,88382@1412,88381@144 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n15 aes=hw tw=8 cache=warm n=2000 w=2 sum=43558548 sumsq=948744012628 min=21110 p50=21781 p90=22017 p99=22219 p999=22365 p9999=22377 max=22377 ovf=0 lost=0 top=22377@252,22365@922,22325@810,22323@982,22298@1444,22287@403,22283@184,22281@1382 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r256n15 aes=hw tw=8 cache=warm n=2000 w=1 sum=44537798 sumsq=991882096700 min=21669 p50=22272 p90=22519 p99=22727 p999=22899 p9999=22908 max=22908 ovf=0 lost=0 top=22908@1073,22899@922,22845@138,22845@194,22837@1793,22824@252,22811@810,22787@1100 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r256n15 aes=sw tw=8 cache=warm n=2000 w=2 sum=174959358 sumsq=15305663353456 min=86209 p50=87475 p90=87961 p99=88363 p999=88779 p9999=88795 max=88795 ovf=0 lost=0 top=88795@1524,88780@709,88750@810,88714@75,88702@184,88597@1793,88507@983,88491@1074 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n2 aes=sw tw=8 cache=warm n=2000 w=1 sum=84670665 sumsq=3584573073181 min=42151 p50=42337 p90=42435 p99=42523 p999=42571 p9999=42593 max=42593 ovf=0 lost=0 top=42593@66,42571@1904,42554@1476,42551@996,42543@713,42543@1893,42542@1201,42541@1121 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n2 aes=sw tw=8 cache=warm n=2000 w=2 sum=98701797 sumsq=4871126534093 min=48542 p50=49349 p90=49643 p99=49875 p999=50093 p9999=50171 max=50172 ovf=0 lost=0 top=50172@285,50093@919,49984@213,49977@1897,49976@930,49953@1114,49946@664,49945@1580 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n2 aes=hw tw=8 cache=warm n=2000 w=1 sum=31441508 sumsq=494317926940 min=15292 p50=15720 p90=15887 p99=16050 p999=16117 p9999=16147 max=16147 ovf=0 lost=0 top=16147@289,16117@1241,16091@422,16091@1446,16076@794,16076@857,16068@1580,16068@1936 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n2 aes=hw tw=8 cache=warm n=2000 w=1 sum=32162581 sumsq=517252252253 min=15611 p50=16097 p90=16245 p99=16355 p999=16479 p9999=16481 max=16481 ovf=0 lost=0 top=16481@242,16479@1394,16453@455,16453@794,16453@857,16453@1515,16450@930,16425@1771 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n2 aes=hw tw=8 cache=warm n=2000 w=1 sum=18870762 sumsq=178054388842 min=9277 p50=9440 p90=9452 p99=9460 p999=9470 p9999=9475 max=9475 ovf=0 lost=0 top=9475@1,9470@1668,9467@1268,9466@622,9465@1420,9464@69,9464@308,9463@1471 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n2 aes=sw tw=8 cache=warm n=2000 w=2 sum=97834877 sumsq=4785970322523 min=48118 p50=48918 p90=49264 p99=49536 p999=49676 p9999=49676 max=49676 ovf=0 lost=0 top=49676@123,49676@1376,49662@930,49637@1103,49628@1771,49621@857,49617@858,49611@13 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=100695869 sumsq=5069987504837 min=49409 p50=50351 p90=50705 p99=51001 p999=51193 p9999=51261 max=51262 ovf=0 lost=0 top=51262@1077,51194@904,51185@528,51182@815,51182@879,51166@1572,51144@67,51140@1342 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=33507519 sumsq=561523464907 min=15976 p50=16733 p90=17114 p99=17404 p999=17547 p9999=17567 max=17567 ovf=0 lost=0 top=17567@839,17547@21,17528@242,17514@610,17506@1623,17503@760,17502@641,17494@1448 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=34164185 sumsq=583692919855 min=16398 p50=17093 p90=17354 p99=17575 p999=17782 p9999=17810 max=17810 ovf=0 lost=0 top=17810@21,17782@434,17738@1587,17718@815,17706@1445,17663@158,17643@1250,17607@528 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n4 aes=hw tw=8 cache=warm n=2000 w=1 sum=18401242 sumsq=169307988796 min=8982 p50=9221 p90=9236 p99=9244 p999=9251 p9999=9256 max=9256 ovf=0 lost=0 top=9256@8,9251@74,9251@789,9251@1805,9250@165,9250@1797,9249@49,9249@680 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n4 aes=sw tw=8 cache=warm n=2000 w=2 sum=100430333 sumsq=5043459166865 min=48938 p50=50205 p90=50741 p99=51177 p999=51481 p9999=51517 max=51517 ovf=0 lost=0 top=51517@52,51482@1455,51450@528,51419@1551,51382@839,51350@21,51334@158,51327@760 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n4 aes=sw tw=8 cache=warm n=2000 w=1 sum=84170111 sumsq=3542314631121 min=41908 p50=42073 p90=42169 p99=42335 p999=42394 p9999=42411 max=42411 ovf=0 lost=0 top=42411@504,42394@23,42389@526,42379@315,42369@191,42369@884,42365@1268,42364@237 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=24115882 sumsq=290792288192 min=11861 p50=12076 p90=12092 p99=12101 p999=12112 p9999=12115 max=12115 ovf=0 lost=0 top=12115@911,12112@1182,12112@1501,12108@895,12108@996,12108@1543,12105@610,12105@1133 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n6 aes=hw tw=8 cache=warm n=2000 w=2 sum=38886487 sumsq=756120674631 min=18954 p50=19443 p90=19623 p99=19793 p999=19931 p9999=19959 max=19960 ovf=0 lost=0 top=19960@1580,19931@790,19908@45,19869@1358,19860@862,19858@178,19848@112,19839@1922 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n6 aes=hw tw=8 cache=warm n=2000 w=1 sum=38449187 sumsq=739367799473 min=18586 p50=19128 p90=19762 p99=19975 p999=20154 p9999=20158 max=20158 ovf=0 lost=0 top=20158@926,20154@1580,20120@1197,20083@1582,20053@1174,20046@282,20018@98,20010@80 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r65536n6 aes=sw tw=8 cache=warm n=2000 w=1 sum=89766987 sumsq=4029062665623 min=44710 p50=44882 p90=44946 p99=45080 p999=45198 p9999=45218 max=45218 ovf=0 lost=0 top=45218@240,45198@1936,45186@738,45172@29,45172@889,45170@341,45164@117,45162@896 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=105334019 sumsq=5547730245369 min=51918 p50=52664 p90=52952 p99=53244 p999=53502 p9999=53766 max=53767 ovf=0 lost=0 top=53767@573,53502@260,53467@1480,53375@550,53356@563,53292@926,53289@341,53285@945 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n6 aes=sw tw=8 cache=warm n=2000 w=2 sum=104645799 sumsq=5475541037979 min=51435 p50=52321 p90=52705 p99=53041 p999=53183 p9999=53239 max=53239 ovf=0 lost=0 top=53239@1319,53184@926,53164@1580,53143@1729,53126@790,53106@735,53091@45,53085@71 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n7 aes=sw tw=8 cache=warm n=2000 w=1 sum=174439555 sumsq=15214827206567 min=86102 p50=87222 p90=87661 p99=88039 p999=88333 p9999=88363 max=88363 ovf=0 lost=0 top=88363@828,88333@145,88315@155,88236@988,88208@774,88176@125,88154@1679,88141@1066 allocs=0 stack=644 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n7 aes=hw tw=8 cache=warm n=2000 w=2 sum=44074949 sumsq=971370186585 min=21482 p50=22042 p90=22268 p99=22466 p999=22672 p9999=22736 max=22736 ovf=0 lost=0 top=22736@1423,22672@828,22617@1003,22583@1718,22576@145,22551@857,22535@1142,22534@155 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r65536n7 aes=sw tw=8 cache=warm n=2000 w=2 sum=174655097 sumsq=15252329916687 min=86605 p50=87321 p90=87655 p99=87937 p999=88203 p9999=88331 max=88332 ovf=0 lost=0 top=88332@315,88204@1855,88184@27,88171@155,88149@957,88142@224,88105@857,88094@988 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r65536n7 aes=hw tw=8 cache=warm n=2000 w=1 sum=43331032 sumsq=938865201266 min=21035 p50=21669 p90=21915 p99=22114 p999=22187 p9999=22206 max=22206 ovf=0 lost=0 top=22206@1173,22187@1142,22185@280,22183@1003,22178@764,22161@1855,22160@428,22155@1514 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n41 aes=hw tw=8 cache=warm n=2000 w=1 sum=35857705 sumsq=642914343717 min=17430 p50=17935 p90=18065 p99=18200 p999=18279 p9999=18298 max=18298 ovf=0 lost=0 top=18298@1796,18279@115,18271@1222,18258@229,18256@1667,18254@466,18247@1252,18244@1573 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n41 aes=hw tw=8 cache=warm n=2000 w=1 sum=33837447 sumsq=572527306037 min=16475 p50=16915 p90=17095 p99=17272 p999=17797 p9999=17812 max=17812 ovf=0 lost=0 top=17812@1476,17797@77,17790@34,17734@80,17678@882,17617@259,17521@423,17343@46 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n41 aes=sw tw=8 cache=warm n=2000 w=2 sum=102226949 sumsq=5225292551433 min=50233 p50=51123 p90=51423 p99=51669 p999=51769 p9999=51839 max=51840 ovf=0 lost=0 top=51840@1082,51770@55,51766@358,51748@1087,51743@558,51742@1759,51736@1646,51732@203 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n41 aes=sw tw=8 cache=warm n=2000 w=1 sum=90696981 sumsq=4112977913843 min=45163 p50=45346 p90=45422 p99=45502 p999=45546 p9999=45566 max=45566 ovf=0 lost=0 top=45566@1196,45546@1350,45535@195,45533@1033,45531@679,45529@1962,45526@1966,45525@74 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n41 aes=sw tw=8 cache=warm n=2000 w=2 sum=100969619 sumsq=5097650192187 min=49173 p50=50476 p90=50920 p99=51298 p999=51620 p9999=51718 max=51719 ovf=0 lost=0 top=51719@177,51621@1393,51526@1222,51492@719,51469@192,51467@1354,51435@1761,51429@528 allocs=0 stack=636 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n41 aes=hw tw=8 cache=warm n=2000 w=1 sum=24869774 sumsq=309255787838 min=12238 p50=12445 p90=12465 p99=12479 p999=12490 p9999=12492 max=12492 ovf=0 lost=0 top=12492@1596,12490@1733,12488@190,12488@1884,12486@846,12485@1350,12483@288,12483@541 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n57 aes=hw tw=8 cache=warm n=2000 w=1 sum=37028301 sumsq=685581827381 min=18139 p50=18513 p90=18679 p99=18824 p999=18941 p9999=18955 max=18955 ovf=0 lost=0 top=18955@1828,18941@1593,18939@916,18921@1898,18889@1699,18880@1083,18877@961,18876@1541 allocs=0 stack=620 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n57 aes=hw tw=8 cache=warm n=2000 w=1 sum=27485596 sumsq=377732566004 min=13549 p50=13754 p90=13780 p99=13797 p999=13803 p9999=13805 max=13805 ovf=0 lost=0 top=13805@955,13803@465,13803@551,13802@153,13802@365,13802@1617,13801@187,13801@1283 allocs=0 stack=272 chk=ok
+RES run=0 opt=-O2 cfg=D_r2n57 aes=sw tw=8 cache=warm n=2000 w=1 sum=93468559 sumsq=4368194662481 min=46508 p50=46730 p90=46820 p99=46906 p999=46985 p9999=46992 max=46992 ovf=0 lost=0 top=46992@503,46985@1231,46978@1850,46969@1222,46952@200,46947@1860,46945@189,46944@246 allocs=0 stack=284 chk=ok
+RES run=0 opt=-O2 cfg=Y_r2n57 aes=sw tw=8 cache=warm n=2000 w=2 sum=103737059 sumsq=5380782133769 min=51092 p50=51865 p90=52153 p99=52363 p999=52627 p9999=52635 max=52635 ovf=0 lost=0 top=52635@1205,52628@1175,52546@751,52473@1751,52470@1758,52433@1649,52429@1914,52419@1025 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n57 aes=hw tw=8 cache=warm n=2000 w=1 sum=35170331 sumsq=618562973371 min=17174 p50=17553 p90=17751 p99=18414 p999=18598 p9999=18637 max=18637 ovf=0 lost=0 top=18637@1678,18598@1536,18580@1418,18570@1581,18549@64,18529@445,18500@698,18494@1705 allocs=0 stack=628 chk=ok
+RES run=0 opt=-O2 cfg=Yk_r2n57 aes=sw tw=8 cache=warm n=2000 w=1 sum=102080155 sumsq=5210360148945 min=50148 p50=51032 p90=51433 p99=51747 p999=52012 p9999=52295 max=52295 ovf=0 lost=0 top=52295@1898,52012@1670,51993@711,51980@1655,51957@1699,51936@1517,51910@580,51896@630 allocs=0 stack=636 chk=ok
+END run=0 mismatch=0 elapsed_s=142
+READY

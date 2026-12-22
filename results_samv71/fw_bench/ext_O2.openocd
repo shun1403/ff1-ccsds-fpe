@@ -1,0 +1,630 @@
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked
+Open On-Chip Debugger 0.12.0+dev-snapshot (2026-02-16-16:07)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : flash bank command
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: FW Version = 03.25.01B6
+Info : CMSIS-DAP: Serial# = ATML****************
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 1800 kHz
+Info : SWD DPIDR 0x0bd11477 DPv1
+Info : [samv71.cpu] Cortex-M7 r1p1 processor detected
+Warn : [samv71.cpu] Erratum 3092511: Cortex-M7 can halt in an incorrect address when breakpoint and exception occurs simultaneously
+Info : [samv71.cpu] The erratum 3092511 workaround will resume after an incorrect halt
+Info : [samv71.cpu] target has 8 breakpoints, 4 watchpoints
+Info : [samv71.cpu] Examination succeed
+Info : [samv71.cpu] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+shutdown command invoked

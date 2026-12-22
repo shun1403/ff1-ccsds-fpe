@@ -1,0 +1,61 @@
+scenario,seed,rule,cls,packets,true_streams,pred_clusters,ari_subset,exact_streams,split_streams
+S1_5APID,1,A3 (code: no timeout),housekeeping,3000,5,5,1.0,5,0
+S1_5APID,1,hypothetical A3 + 30 s timeout,housekeeping,3000,5,5,1.0,5,0
+S1_5APID,1,A3 (code: no timeout),event,20,7,7,1.0,7,0
+S1_5APID,1,hypothetical A3 + 30 s timeout,event,20,7,16,0.28055077452667815,3,4
+S1_5APID,1,A3 (code: no timeout),verification,217,10,10,1.0,10,0
+S1_5APID,1,hypothetical A3 + 30 s timeout,verification,217,10,76,0.281159812671469,0,10
+S1_5APID,2,A3 (code: no timeout),housekeeping,3000,5,5,1.0,5,0
+S1_5APID,2,hypothetical A3 + 30 s timeout,housekeeping,3000,5,5,1.0,5,0
+S1_5APID,2,A3 (code: no timeout),event,17,9,9,1.0,9,0
+S1_5APID,2,hypothetical A3 + 30 s timeout,event,17,9,15,0.15111695137976347,7,2
+S1_5APID,2,A3 (code: no timeout),verification,190,10,10,1.0,10,0
+S1_5APID,2,hypothetical A3 + 30 s timeout,verification,190,10,79,0.23776634150938977,0,10
+S1_5APID,3,A3 (code: no timeout),housekeeping,3000,5,5,1.0,5,0
+S1_5APID,3,hypothetical A3 + 30 s timeout,housekeeping,3000,5,5,1.0,5,0
+S1_5APID,3,A3 (code: no timeout),event,19,8,8,1.0,8,0
+S1_5APID,3,hypothetical A3 + 30 s timeout,event,19,8,16,0.2061281337047354,3,5
+S1_5APID,3,A3 (code: no timeout),verification,196,10,10,1.0,10,0
+S1_5APID,3,hypothetical A3 + 30 s timeout,verification,196,10,68,0.2885450660906722,0,10
+S1_5APID,4,A3 (code: no timeout),housekeeping,3000,5,5,1.0,5,0
+S1_5APID,4,hypothetical A3 + 30 s timeout,housekeeping,3000,5,5,1.0,5,0
+S1_5APID,4,A3 (code: no timeout),event,25,7,7,1.0,7,0
+S1_5APID,4,hypothetical A3 + 30 s timeout,event,25,7,22,0.1031390134529148,2,5
+S1_5APID,4,A3 (code: no timeout),verification,174,10,10,1.0,10,0
+S1_5APID,4,hypothetical A3 + 30 s timeout,verification,174,10,83,0.1672574957049558,0,10
+S1_5APID,5,A3 (code: no timeout),housekeeping,3000,5,5,1.0,5,0
+S1_5APID,5,hypothetical A3 + 30 s timeout,housekeeping,3000,5,5,1.0,5,0
+S1_5APID,5,A3 (code: no timeout),event,28,10,10,1.0,10,0
+S1_5APID,5,hypothetical A3 + 30 s timeout,event,28,10,27,0.045073793378540096,2,8
+S1_5APID,5,A3 (code: no timeout),verification,220,10,10,1.0,10,0
+S1_5APID,5,hypothetical A3 + 30 s timeout,verification,220,10,72,0.2918137998630486,0,10
+S2_20APID,1,A3 (code: no timeout),housekeeping,12000,20,20,1.0,20,0
+S2_20APID,1,hypothetical A3 + 30 s timeout,housekeeping,12000,20,20,1.0,20,0
+S2_20APID,1,A3 (code: no timeout),event,104,38,38,1.0,38,0
+S2_20APID,1,hypothetical A3 + 30 s timeout,event,104,38,89,0.2108362726749208,16,22
+S2_20APID,1,A3 (code: no timeout),verification,767,40,40,1.0,40,0
+S2_20APID,1,hypothetical A3 + 30 s timeout,verification,767,40,302,0.26058902402508705,0,40
+S2_20APID,2,A3 (code: no timeout),housekeeping,12000,20,20,1.0,20,0
+S2_20APID,2,hypothetical A3 + 30 s timeout,housekeeping,12000,20,20,1.0,20,0
+S2_20APID,2,A3 (code: no timeout),event,91,42,42,1.0,42,0
+S2_20APID,2,hypothetical A3 + 30 s timeout,event,91,42,84,0.13184711275269598,19,23
+S2_20APID,2,A3 (code: no timeout),verification,732,40,40,1.0,40,0
+S2_20APID,2,hypothetical A3 + 30 s timeout,verification,732,40,280,0.2769599899902164,0,40
+S2_20APID,3,A3 (code: no timeout),housekeeping,12000,20,20,1.0,20,0
+S2_20APID,3,hypothetical A3 + 30 s timeout,housekeeping,12000,20,20,1.0,20,0
+S2_20APID,3,A3 (code: no timeout),event,83,41,41,1.0,41,0
+S2_20APID,3,hypothetical A3 + 30 s timeout,event,83,41,74,0.21091484313208542,23,18
+S2_20APID,3,A3 (code: no timeout),verification,761,40,40,1.0,40,0
+S2_20APID,3,hypothetical A3 + 30 s timeout,verification,761,40,290,0.2609290775346111,0,40
+S2_20APID,4,A3 (code: no timeout),housekeeping,12000,20,20,1.0,20,0
+S2_20APID,4,hypothetical A3 + 30 s timeout,housekeeping,12000,20,20,1.0,20,0
+S2_20APID,4,A3 (code: no timeout),event,99,42,42,1.0,42,0
+S2_20APID,4,hypothetical A3 + 30 s timeout,event,99,42,87,0.17400142290883222,24,18
+S2_20APID,4,A3 (code: no timeout),verification,755,40,40,1.0,40,0
+S2_20APID,4,hypothetical A3 + 30 s timeout,verification,755,40,287,0.2564893580051808,0,40
+S2_20APID,5,A3 (code: no timeout),housekeeping,12000,20,20,1.0,20,0
+S2_20APID,5,hypothetical A3 + 30 s timeout,housekeeping,12000,20,20,1.0,20,0
+S2_20APID,5,A3 (code: no timeout),event,103,38,38,1.0,38,0
+S2_20APID,5,hypothetical A3 + 30 s timeout,event,103,38,95,0.13075002971591584,10,28
+S2_20APID,5,A3 (code: no timeout),verification,827,40,40,1.0,40,0
+S2_20APID,5,hypothetical A3 + 30 s timeout,verification,827,40,306,0.2776412682901034,0,40

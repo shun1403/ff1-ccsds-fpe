@@ -1,0 +1,4 @@
+goroutines=20  domain=2^27=134217728  elapsed=25.9s
+capitalone/fpe vs ours (Accelerated FF1 0할당) 불일치: 0 / 134217728
+capitalone 출력 순열성: 중복 0, 서로 다른 출력 134217728 / 134217728
+28.07 s wall, 3196472 KB

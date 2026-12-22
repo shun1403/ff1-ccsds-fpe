@@ -1,0 +1,23 @@
+=== kat 16:55:56
+rc=0 .019173936 s
+=== kat256 16:55:56
+rc=0 .012812073 s
+=== random 100000 16:55:56
+rc=0 11.263938187 s
+=== random256 100000 16:56:08
+rc=0 13.779011199 s
+=== grid 2000 ../../host/sweep_grid.txt 16:56:21
+rc=0 13.014139518 s
+=== dbit64 10000 16:56:34
+rc=0 139.375404590 s
+=== full 12 16:58:54
+rc=0 358.468999408 s
+=== fullmp 12 17:04:52
+rc=0 345.496706443 s
+=== fulldbit64 12 17:10:38
+rc=0 146.471180241 s
+SAME ff1c_vectors.h
+SAME ff1c_vectors_wide.h
+SAME ff1c_vectors_grid.h
+pycmp rc=0
+ALLDONE 17:14:07

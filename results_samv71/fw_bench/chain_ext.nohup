@@ -1,0 +1,128 @@
+[chain_ext] 2026-11-20 09:26:38 start
+[chain_ext] 2026-11-20 09:26:38 program ext_O2.elf sha256 6c7498cd8a4baf82
+[pi] 2026-11-20 09:26:47 throttled=0x0 temp=49.4'C start campaign
+[pi] 2026-11-20 09:26:47 throttled=0x0 temp=49.4'C before run 1
+[pi] 2026-11-20 09:26:50 send 'EXT 1'
+[pi] 2026-11-20 09:41:56 done 'EXT 1'
+[pi] 2026-11-20 09:41:56 throttled=0x0 temp=54.8'C before run 2
+[pi] 2026-11-20 09:41:59 send 'EXT 2'
+[pi] 2026-11-20 09:57:05 done 'EXT 2'
+[pi] 2026-11-20 09:57:05 throttled=0x0 temp=52.6'C before run 3
+[pi] 2026-11-20 09:57:08 send 'EXT 3'
+[pi] 2026-11-20 10:12:14 done 'EXT 3'
+[pi] 2026-11-20 10:12:14 throttled=0x0 temp=49.4'C before run 4
+[pi] 2026-11-20 10:12:16 send 'EXT 4'
+[pi] 2026-11-20 10:27:22 done 'EXT 4'
+[pi] 2026-11-20 10:27:22 throttled=0x0 temp=50.5'C before run 5
+[pi] 2026-11-20 10:27:25 send 'EXT 5'
+[pi] 2026-11-20 10:42:31 done 'EXT 5'
+[pi] 2026-11-20 10:42:31 throttled=0x0 temp=49.9'C before run 6
+[pi] 2026-11-20 10:42:33 send 'EXT 6'
+[pi] 2026-11-20 10:57:39 done 'EXT 6'
+[pi] 2026-11-20 10:57:40 throttled=0x0 temp=50.5'C before run 7
+[pi] 2026-11-20 10:57:42 send 'EXT 7'
+[pi] 2026-11-20 11:12:48 done 'EXT 7'
+[pi] 2026-11-20 11:12:48 throttled=0x0 temp=50.5'C before run 8
+[pi] 2026-11-20 11:12:50 send 'EXT 8'
+[pi] 2026-11-20 11:27:57 done 'EXT 8'
+[pi] 2026-11-20 11:27:57 throttled=0x0 temp=49.9'C before run 9
+[pi] 2026-11-20 11:27:59 send 'EXT 9'
+[pi] 2026-11-20 11:43:05 done 'EXT 9'
+[pi] 2026-11-20 11:43:05 throttled=0x0 temp=50.5'C before run 10
+[pi] 2026-11-20 11:43:07 send 'EXT 10'
+[pi] 2026-11-20 11:58:14 done 'EXT 10'
+[pi] 2026-11-20 11:58:14 throttled=0x0 temp=49.9'C before run 11
+[pi] 2026-11-20 11:58:16 send 'EXT 11'
+[pi] 2026-11-20 12:13:22 done 'EXT 11'
+[pi] 2026-11-20 12:13:22 throttled=0x0 temp=49.9'C before run 12
+[pi] 2026-11-20 12:13:25 send 'EXT 12'
+[pi] 2026-11-20 12:28:31 done 'EXT 12'
+[pi] 2026-11-20 12:28:31 throttled=0x0 temp=48.9'C before run 13
+[pi] 2026-11-20 12:28:33 send 'EXT 13'
+[pi] 2026-11-20 12:43:39 done 'EXT 13'
+[pi] 2026-11-20 12:43:39 throttled=0x0 temp=49.4'C before run 14
+[pi] 2026-11-20 12:43:42 send 'EXT 14'
+[pi] 2026-11-20 12:58:48 done 'EXT 14'
+[pi] 2026-11-20 12:58:48 throttled=0x0 temp=49.4'C before run 15
+[pi] 2026-11-20 12:58:50 send 'EXT 15'
+[pi] 2026-11-20 13:13:56 done 'EXT 15'
+[pi] 2026-11-20 13:13:56 throttled=0x0 temp=49.4'C before run 16
+[pi] 2026-11-20 13:13:59 send 'EXT 16'
+[pi] 2026-11-20 13:29:05 done 'EXT 16'
+[pi] 2026-11-20 13:29:05 throttled=0x0 temp=49.9'C before run 17
+[pi] 2026-11-20 13:29:07 send 'EXT 17'
+[pi] 2026-11-20 13:44:13 done 'EXT 17'
+[pi] 2026-11-20 13:44:13 throttled=0x0 temp=49.9'C before run 18
+[pi] 2026-11-20 13:44:16 send 'EXT 18'
+[pi] 2026-11-20 13:59:22 done 'EXT 18'
+[pi] 2026-11-20 13:59:22 throttled=0x0 temp=49.4'C before run 19
+[pi] 2026-11-20 13:59:24 send 'EXT 19'
+[pi] 2026-11-20 14:14:30 done 'EXT 19'
+[pi] 2026-11-20 14:14:30 throttled=0x0 temp=50.5'C before run 20
+[pi] 2026-11-20 14:14:33 send 'EXT 20'
+[pi] 2026-11-20 14:29:39 done 'EXT 20'
+[pi] 2026-11-20 14:29:39 throttled=0x0 temp=49.9'C before run 21
+[pi] 2026-11-20 14:29:41 send 'EXT 21'
+[pi] 2026-11-20 14:44:47 done 'EXT 21'
+[pi] 2026-11-20 14:44:47 throttled=0x0 temp=51.5'C before run 22
+[pi] 2026-11-20 14:44:50 send 'EXT 22'
+[pi] 2026-11-20 14:59:56 done 'EXT 22'
+[pi] 2026-11-20 14:59:56 throttled=0x0 temp=51.0'C before run 23
+[pi] 2026-11-20 14:59:58 send 'EXT 23'
+[pi] 2026-11-20 15:15:04 done 'EXT 23'
+[pi] 2026-11-20 15:15:05 throttled=0x0 temp=51.0'C before run 24
+[pi] 2026-11-20 15:15:07 send 'EXT 24'
+[pi] 2026-11-20 15:30:13 done 'EXT 24'
+[pi] 2026-11-20 15:30:13 throttled=0x0 temp=50.5'C before run 25
+[pi] 2026-11-20 15:30:16 send 'EXT 25'
+[pi] 2026-11-20 15:45:22 done 'EXT 25'
+[pi] 2026-11-20 15:45:22 throttled=0x0 temp=49.4'C before run 26
+[pi] 2026-11-20 15:45:24 send 'EXT 26'
+[pi] 2026-11-20 16:00:30 done 'EXT 26'
+[pi] 2026-11-20 16:00:30 throttled=0x0 temp=49.4'C before run 27
+[pi] 2026-11-20 16:00:33 send 'EXT 27'
+[pi] 2026-11-20 16:15:39 done 'EXT 27'
+[pi] 2026-11-20 16:15:39 throttled=0x0 temp=50.5'C before run 28
+[pi] 2026-11-20 16:15:41 send 'EXT 28'
+[pi] 2026-11-20 16:30:47 done 'EXT 28'
+[pi] 2026-11-20 16:30:47 throttled=0x0 temp=51.5'C before run 29
+[pi] 2026-11-20 16:30:50 send 'EXT 29'
+[pi] 2026-11-20 16:45:56 done 'EXT 29'
+[pi] 2026-11-20 16:45:56 throttled=0x0 temp=51.5'C before run 30
+[pi] 2026-11-20 16:45:58 send 'EXT 30'
+[pi] 2026-11-20 17:01:04 done 'EXT 30'
+[pi] 2026-11-20 17:01:04 throttled=0x0 temp=50.5'C end campaign
+[chain_ext] 2026-11-20 17:01:04 program ext_Os.elf sha256 67130bc6da503637
+[pi] 2026-11-20 17:01:12 throttled=0x0 temp=50.5'C start campaign
+[pi] 2026-11-20 17:01:12 throttled=0x0 temp=51.5'C before run 1
+[pi] 2026-11-20 17:01:14 send 'EXT 1'
+[pi] 2026-11-20 17:19:09 done 'EXT 1'
+[pi] 2026-11-20 17:19:09 throttled=0x0 temp=50.5'C before run 2
+[pi] 2026-11-20 17:19:11 send 'EXT 2'
+[pi] 2026-11-20 17:37:06 done 'EXT 2'
+[pi] 2026-11-20 17:37:06 throttled=0x0 temp=50.5'C before run 3
+[pi] 2026-11-20 17:37:08 send 'EXT 3'
+[pi] 2026-11-20 17:55:03 done 'EXT 3'
+[pi] 2026-11-20 17:55:03 throttled=0x0 temp=51.0'C before run 4
+[pi] 2026-11-20 17:55:06 send 'EXT 4'
+[pi] 2026-11-20 18:13:00 done 'EXT 4'
+[pi] 2026-11-20 18:13:00 throttled=0x0 temp=50.5'C before run 5
+[pi] 2026-11-20 18:13:03 send 'EXT 5'
+[pi] 2026-11-20 18:30:58 done 'EXT 5'
+[pi] 2026-11-20 18:30:58 throttled=0x0 temp=50.5'C before run 6
+[pi] 2026-11-20 18:31:00 send 'EXT 6'
+[pi] 2026-11-20 18:48:55 done 'EXT 6'
+[pi] 2026-11-20 18:48:55 throttled=0x0 temp=50.5'C before run 7
+[pi] 2026-11-20 18:48:57 send 'EXT 7'
+[pi] 2026-11-20 19:06:52 done 'EXT 7'
+[pi] 2026-11-20 19:06:52 throttled=0x0 temp=50.5'C before run 8
+[pi] 2026-11-20 19:06:54 send 'EXT 8'
+[pi] 2026-11-20 19:24:49 done 'EXT 8'
+[pi] 2026-11-20 19:24:49 throttled=0x0 temp=50.5'C before run 9
+[pi] 2026-11-20 19:24:52 send 'EXT 9'
+[pi] 2026-11-20 19:42:46 done 'EXT 9'
+[pi] 2026-11-20 19:42:46 throttled=0x0 temp=50.5'C before run 10
+[pi] 2026-11-20 19:42:49 send 'EXT 10'
+[pi] 2026-11-20 20:00:44 done 'EXT 10'
+[pi] 2026-11-20 20:00:44 throttled=0x0 temp=49.9'C end campaign
+[chain_ext] 2026-11-20 20:00:44 done

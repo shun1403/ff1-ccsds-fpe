@@ -1,0 +1,6 @@
+rep=1 order=0 LOOP_DONE cfg=D aes=hw tw=8 secs=6 iters=155316 cycles=1799793596 rtt_ticks=6144 us_per_call=38.6272 chk=ok
+rep=1 order=1 LOOP_DONE cfg=Dbit aes=hw tw=8 secs=6 iters=641424 cycles=1801021274 rtt_ticks=6147 us_per_call=9.3597 chk=ok
+rep=1 order=2 LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=6 iters=1029384 cycles=1801430106 rtt_ticks=6149 us_per_call=5.8335 chk=ok
+rep=2 order=0 LOOP_DONE cfg=D aes=hw tw=8 secs=6 iters=155400 cycles=1800760010 rtt_ticks=6147 us_per_call=38.6271 chk=ok
+rep=2 order=1 LOOP_DONE cfg=Dbit aes=hw tw=8 secs=6 iters=602580 cycles=1800417943 rtt_ticks=6146 us_per_call=9.9597 chk=ok
+rep=2 order=2 LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=6 iters=1029344 cycles=1801414099 rtt_ticks=6150 us_per_call=5.8336 chk=ok

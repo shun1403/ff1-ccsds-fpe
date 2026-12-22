@@ -1,0 +1,10 @@
+build/
+bin/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.map
+*.su
+figures/out/
+figures/out_intfix/

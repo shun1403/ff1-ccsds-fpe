@@ -1,0 +1,8 @@
+[chain_intfix] 2026-12-10 08:42:00 start (steps: ab runO2 wide ext runOs sweep)
+[chain_intfix] 2026-12-10 08:42:00 program wide_O2.elf sha256 28a397523667f592
+[chain_intfix] 2026-12-10 09:18:24 program intfix_O2.elf sha256 8fd37c0e6f6189c9
+[chain_intfix] 2026-12-10 14:56:10 program intfix_O2.elf sha256 8fd37c0e6f6189c9
+[chain_intfix] 2026-12-10 18:29:11 program intfix_O2.elf sha256 8fd37c0e6f6189c9
+[chain_intfix] 2026-12-10 21:01:36 program intfix_Os.elf sha256 5748e840a0ff5c60
+[chain_intfix] 2026-12-11 03:44:23 program intfix_O2.elf sha256 8fd37c0e6f6189c9
+[chain_intfix] 2026-12-11 09:54:33 done

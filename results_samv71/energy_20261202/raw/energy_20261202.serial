@@ -1,0 +1,151 @@
+
+[boot] fw_bench 2026-12-02 -O2, reset clock RC 12 MHz
+ENV fw=fw_bench build=2026-12-02 opt=-O2 src=7f4e08f6930aa3f2 gcc=14.2.1 20241119 gmp=6.3.0
+ENV cidr=0xA1220E01 exid=0x00000002 cpuid=0x411FC271 chip=ATSAMV71Q21B_r1p1 pllar=0x20183F01 mckr=0x00000102 fmr=0x04000600 ccr=0x00070200
+ENV cps=299994468 ref=xtal32k N_warm=100000 N_cold=10000 warmup=10000 gmp_arena_bytes=448 gmp_ws_bits=256 sizeof_D=72 sizeof_D32=60 sizeof_Dbit=52 sizeof_mpsess=56 sizeof_mpws=88 sizeof_aes_sw=176 sizeof_aes_sw256=240
+OVH empty_call_min_cycles=3
+READY
+LOOP_BEGIN cfg=Y aes=sw tw=8 secs=30 batch=59 cycles_per_call_est=50488 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=sw tw=8 secs=30 iters=180009 cycles=9000107461 rtt_ticks=30722 us_per_call=166.6634 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=30 batch=1706 cycles_per_call_est=1758 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=30 iters=5196476 cycles=9000386146 rtt_ticks=30722 us_per_call=5.7735 chk=ok
+READY
+LOOP_BEGIN cfg=A aes=sw tw=8 secs=30 batch=23 cycles_per_call_est=125607 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=sw tw=8 secs=30 iters=71921 cycles=9002138475 rtt_ticks=30729 us_per_call=417.2311 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=spin tw=0 secs=30 batch=103446 cycles_per_call_est=29 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=spin tw=0 secs=30 iters=749983500 cycles=8999896281 rtt_ticks=30721 us_per_call=0.0400 chk=na
+READY
+LOOP_BEGIN cfg=D32 aes=sw tw=8 secs=30 batch=74 cycles_per_call_est=40158 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=sw tw=8 secs=30 iters=224294 cycles=9001902216 rtt_ticks=30727 us_per_call=133.7838 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=30 batch=133 cycles_per_call_est=22449 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=hw tw=8 secs=30 iters=400064 cycles=8999991932 rtt_ticks=30722 us_per_call=74.9893 chk=ok
+READY
+LOOP_BEGIN cfg=Y aes=hw tw=8 secs=30 batch=165 cycles_per_call_est=18102 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=hw tw=8 secs=30 iters=500940 cycles=9001060733 rtt_ticks=30725 us_per_call=59.8956 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=sw tw=8 secs=30 batch=83 cycles_per_call_est=36005 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=sw tw=8 secs=30 iters=250079 cycles=9000707129 rtt_ticks=30724 us_per_call=119.9737 chk=ok
+READY
+LOOP_BEGIN cfg=D32 aes=hw tw=8 secs=30 batch=357 cycles_per_call_est=8402 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=hw tw=8 secs=30 iters=1073856 cycles=8999399910 rtt_ticks=30720 us_per_call=27.9354 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=sw tw=0 secs=30 batch=17 cycles_per_call_est=171947 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=sw tw=0 secs=30 iters=52343 cycles=8999634519 rtt_ticks=30720 us_per_call=573.1298 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=wfi tw=0 secs=30 batch=1 cycles_per_call_est=1 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=wfi tw=0 secs=30 iters=29999 cycles=0 rtt_ticks=30720 us_per_call=na chk=na
+READY
+LOOP_BEGIN cfg=A aes=hw tw=8 secs=30 batch=47 cycles_per_call_est=63549 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=hw tw=8 secs=30 iters=141846 cycles=9001009650 rtt_ticks=30725 us_per_call=211.5246 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=sw tw=0 secs=30 batch=108 cycles_per_call_est=27751 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=sw tw=0 secs=30 iters=324324 cycles=9001897549 rtt_ticks=30727 us_per_call=92.5213 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=hw tw=0 secs=30 batch=1415 cycles_per_call_est=2120 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=hw tw=0 secs=30 iters=4291695 cycles=9001910645 rtt_ticks=30728 us_per_call=6.9919 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=30 batch=764 cycles_per_call_est=3926 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=30 iters=2290472 cycles=9001594302 rtt_ticks=30726 us_per_call=13.1003 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=sw tw=8 secs=30 batch=54 cycles_per_call_est=55178 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=sw tw=8 secs=30 iters=164052 cycles=9000821766 rtt_ticks=30724 us_per_call=182.8889 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=sw tw=0 secs=30 batch=108 cycles_per_call_est=27776 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=sw tw=0 secs=30 iters=324216 cycles=9000962568 rtt_ticks=30725 us_per_call=92.5425 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=sw tw=0 secs=30 batch=17 cycles_per_call_est=171929 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=sw tw=0 secs=30 iters=52360 cycles=9002323955 rtt_ticks=30729 us_per_call=573.1150 chk=ok
+READY
+LOOP_BEGIN cfg=D32 aes=hw tw=8 secs=30 batch=357 cycles_per_call_est=8390 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=hw tw=8 secs=30 iters=1073856 cycles=9001674022 rtt_ticks=30726 us_per_call=27.9424 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=hw tw=0 secs=30 batch=1415 cycles_per_call_est=2120 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=hw tw=0 secs=30 iters=4291695 cycles=9001910811 rtt_ticks=30728 us_per_call=6.9919 chk=ok
+READY
+LOOP_BEGIN cfg=D32 aes=sw tw=8 secs=30 batch=74 cycles_per_call_est=40165 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=sw tw=8 secs=30 iters=224220 cycles=9001549070 rtt_ticks=30727 us_per_call=133.8227 chk=ok
+READY
+LOOP_BEGIN cfg=A aes=sw tw=8 secs=30 batch=23 cycles_per_call_est=125598 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=sw tw=8 secs=30 iters=71898 cycles=9000469923 rtt_ticks=30723 us_per_call=417.2873 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=sw tw=8 secs=30 batch=83 cycles_per_call_est=35971 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=sw tw=8 secs=30 iters=250245 cycles=9001392772 rtt_ticks=30726 us_per_call=119.9033 chk=ok
+READY
+LOOP_BEGIN cfg=Y aes=hw tw=8 secs=30 batch=166 cycles_per_call_est=18044 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=hw tw=8 secs=30 iters=502150 cycles=9000176397 rtt_ticks=30722 us_per_call=59.7454 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=30 batch=765 cycles_per_call_est=3920 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=30 iters=2290410 cycles=9001335014 rtt_ticks=30726 us_per_call=13.1003 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=sw tw=8 secs=30 batch=54 cycles_per_call_est=55179 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=sw tw=8 secs=30 iters=163944 cycles=9000038393 rtt_ticks=30722 us_per_call=182.9935 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=30 batch=1709 cycles_per_call_est=1755 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=30 iters=5197069 cycles=9001413179 rtt_ticks=30726 us_per_call=5.7735 chk=ok
+READY
+LOOP_BEGIN cfg=Y aes=sw tw=8 secs=30 batch=59 cycles_per_call_est=50445 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=sw tw=8 secs=30 iters=180009 cycles=9001267561 rtt_ticks=30726 us_per_call=166.6849 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=30 batch=133 cycles_per_call_est=22454 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=hw tw=8 secs=30 iters=399798 cycles=9000692773 rtt_ticks=30724 us_per_call=75.0451 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=spin tw=0 secs=30 batch=214281 cycles_per_call_est=14 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=spin tw=0 secs=30 iters=749983500 cycles=8999847528 rtt_ticks=30721 us_per_call=0.0400 chk=na
+READY
+LOOP_BEGIN cfg=idle aes=wfi tw=0 secs=30 batch=1 cycles_per_call_est=1 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=wfi tw=0 secs=30 iters=30000 cycles=0 rtt_ticks=30720 us_per_call=na chk=na
+READY
+LOOP_BEGIN cfg=A aes=hw tw=8 secs=30 batch=47 cycles_per_call_est=63522 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=hw tw=8 secs=30 iters=141705 cycles=9000016019 rtt_ticks=30722 us_per_call=211.7117 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=sw tw=8 secs=30 batch=54 cycles_per_call_est=55173 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=sw tw=8 secs=30 iters=164052 cycles=9001259640 rtt_ticks=30726 us_per_call=182.8978 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=sw tw=0 secs=30 batch=17 cycles_per_call_est=171944 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=sw tw=0 secs=30 iters=52360 cycles=9002290751 rtt_ticks=30729 us_per_call=573.1129 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=30 batch=1714 cycles_per_call_est=1750 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=30 iters=5196848 cycles=9000989338 rtt_ticks=30725 us_per_call=5.7735 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=hw tw=0 secs=30 batch=1414 cycles_per_call_est=2121 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=hw tw=0 secs=30 iters=4291490 cycles=9001453974 rtt_ticks=30726 us_per_call=6.9918 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=sw tw=0 secs=30 batch=107 cycles_per_call_est=27782 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=ctr aes=sw tw=0 secs=30 iters=324210 cycles=9000207708 rtt_ticks=30722 us_per_call=92.5365 chk=ok
+READY
+LOOP_BEGIN cfg=Y aes=hw tw=8 secs=30 batch=166 cycles_per_call_est=18047 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=hw tw=8 secs=30 iters=502150 cycles=9000176923 rtt_ticks=30721 us_per_call=59.7454 chk=ok
+READY
+LOOP_BEGIN cfg=D32 aes=sw tw=8 secs=30 batch=74 cycles_per_call_est=40138 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=sw tw=8 secs=30 iters=224368 cycles=9002287150 rtt_ticks=30729 us_per_call=133.7454 chk=ok
+READY
+LOOP_BEGIN cfg=A aes=sw tw=8 secs=30 batch=23 cycles_per_call_est=125565 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=sw tw=8 secs=30 iters=71898 cycles=9001342678 rtt_ticks=30726 us_per_call=417.3277 chk=ok
+READY
+LOOP_BEGIN cfg=A aes=hw tw=8 secs=30 batch=46 cycles_per_call_est=63922 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=A aes=hw tw=8 secs=30 iters=140852 cycles=8999836723 rtt_ticks=30722 us_per_call=212.9896 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=wfi tw=0 secs=30 batch=1 cycles_per_call_est=1 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=wfi tw=0 secs=30 iters=29999 cycles=0 rtt_ticks=30720 us_per_call=na chk=na
+READY
+LOOP_BEGIN cfg=idle aes=spin tw=0 secs=30 batch=199996 cycles_per_call_est=15 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=idle aes=spin tw=0 secs=30 iters=749785004 cycles=9000497312 rtt_ticks=30723 us_per_call=0.0400 chk=na
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=30 batch=133 cycles_per_call_est=22449 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D aes=hw tw=8 secs=30 iters=399798 cycles=9000692567 rtt_ticks=30723 us_per_call=75.0451 chk=ok
+READY
+LOOP_BEGIN cfg=Y aes=sw tw=8 secs=30 batch=59 cycles_per_call_est=50431 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Y aes=sw tw=8 secs=30 iters=180009 cycles=9001368830 rtt_ticks=30726 us_per_call=166.6868 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=sw tw=8 secs=30 batch=83 cycles_per_call_est=35973 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=sw tw=8 secs=30 iters=250162 cycles=8999886746 rtt_ticks=30721 us_per_call=119.9230 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=30 batch=765 cycles_per_call_est=3920 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=30 iters=2290410 cycles=9001339206 rtt_ticks=30726 us_per_call=13.1003 chk=ok
+READY
+LOOP_BEGIN cfg=D32 aes=hw tw=8 secs=30 batch=357 cycles_per_call_est=8389 opt=-O2 src=7f4e08f6930aa3f2
+LOOP_DONE cfg=D32 aes=hw tw=8 secs=30 iters=1074927 cycles=9000154788 rtt_ticks=30721 us_per_call=27.9099 chk=ok
+READY

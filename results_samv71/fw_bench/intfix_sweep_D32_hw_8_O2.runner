@@ -1,0 +1,4 @@
+[pi] 2026-12-11 03:44:33 throttled=0x0 temp=49.4'C start one
+[pi] 2026-12-11 03:44:36 send 'SWEEP D32 hw 8'
+[pi] 2026-12-11 04:21:52 done 'SWEEP D32 hw 8'
+[pi] 2026-12-11 04:21:52 throttled=0x0 temp=48.9'C end one

@@ -1,0 +1,31 @@
+
+[boot] fw_bench 2026-12-10 -O2, reset clock RC 12 MHz
+ENV fw=fw_bench build=2026-12-10 opt=-O2 src=bf634551153db8ad gcc=14.2.1 20241119 gmp=6.3.0
+ENV cidr=0xA1220E01 exid=0x00000002 cpuid=0x411FC271 chip=ATSAMV71Q21B_r1p1 pllar=0x20183F01 mckr=0x00000102 fmr=0x04000600 ccr=0x00070200
+ENV cps=299994370 ref=xtal32k N_warm=100000 N_cold=10000 warmup=10000 gmp_arena_bytes=896 gmp_ws_bits=256 sizeof_D=72 sizeof_D32=60 sizeof_Dbit=52 sizeof_mpsess=56 sizeof_mpws=88 sizeof_aes_sw=176 sizeof_aes_sw256=240
+OVH empty_call_min_cycles=11
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=15 batch=992 cycles_per_call_est=3023 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=15 iters=1507840 cycles=4500883457 rtt_ticks=15364 us_per_call=9.9501 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=sw tw=8 secs=15 batch=85 cycles_per_call_est=35033 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=Dbit aes=sw tw=8 secs=15 iters=128520 cycles=4501033927 rtt_ticks=15364 us_per_call=116.7424 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=15 batch=1675 cycles_per_call_est=1791 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=15 iters=2778825 cycles=4501719932 rtt_ticks=15367 us_per_call=5.4001 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=wfi tw=0 secs=15 batch=1 cycles_per_call_est=1 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=idle aes=wfi tw=0 secs=15 iters=15000 cycles=0 rtt_ticks=15360 us_per_call=na chk=na
+READY
+LOOP_BEGIN cfg=A aes=sw tw=8 secs=15 batch=23 cycles_per_call_est=125985 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=A aes=sw tw=8 secs=15 iters=35788 cycles=4502460299 rtt_ticks=15369 us_per_call=419.3719 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=15 batch=258 cycles_per_call_est=11601 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=D aes=hw tw=8 secs=15 iters=394482 cycles=4501491465 rtt_ticks=15366 us_per_call=38.0379 chk=ok
+READY
+LOOP_BEGIN cfg=ctr aes=sw tw=0 secs=15 batch=107 cycles_per_call_est=27778 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=ctr aes=sw tw=0 secs=15 iters=162319 cycles=4501766597 rtt_ticks=15367 us_per_call=92.4486 chk=ok
+READY
+LOOP_BEGIN cfg=idle aes=spin tw=0 secs=15 batch=249995 cycles_per_call_est=12 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=idle aes=spin tw=0 secs=15 iters=374992500 cycles=4499929528 rtt_ticks=15361 us_per_call=0.0400 chk=na
+READY

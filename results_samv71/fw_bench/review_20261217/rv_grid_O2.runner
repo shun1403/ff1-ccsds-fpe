@@ -1,0 +1,5 @@
+[pi] 2026-12-17 17:30:54 throttled=0x0 temp=47.2'C start campaign
+[pi] 2026-12-17 17:30:54 throttled=0x0 temp=47.8'C before run 6
+[pi] 2026-12-17 17:30:56 send 'GRID 6'
+[pi] 2026-12-17 18:50:36 done 'GRID 6'
+[pi] 2026-12-17 18:50:36 throttled=0x0 temp=47.2'C end campaign

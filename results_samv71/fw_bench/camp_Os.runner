@@ -1,0 +1,92 @@
+[pi] 2026-11-10 15:07:54 throttled=0x20000 temp=49.4'C start campaign
+[pi] 2026-11-10 15:07:54 throttled=0x20000 temp=49.4'C before run 1
+[pi] 2026-11-10 15:07:55 send 'RUN 1'
+[pi] 2026-11-10 15:21:49 done 'RUN 1'
+[pi] 2026-11-10 15:21:49 throttled=0x20000 temp=48.3'C before run 2
+[pi] 2026-11-10 15:21:50 send 'RUN 2'
+[pi] 2026-11-10 15:35:44 done 'RUN 2'
+[pi] 2026-11-10 15:35:44 throttled=0x20000 temp=49.4'C before run 3
+[pi] 2026-11-10 15:35:45 send 'RUN 3'
+[pi] 2026-11-10 15:49:39 done 'RUN 3'
+[pi] 2026-11-10 15:49:39 throttled=0x20000 temp=49.4'C before run 4
+[pi] 2026-11-10 15:49:40 send 'RUN 4'
+[pi] 2026-11-10 16:03:34 done 'RUN 4'
+[pi] 2026-11-10 16:03:34 throttled=0x20000 temp=49.4'C before run 5
+[pi] 2026-11-10 16:03:36 send 'RUN 5'
+[pi] 2026-11-10 16:17:29 done 'RUN 5'
+[pi] 2026-11-10 16:17:29 throttled=0x20000 temp=49.9'C before run 6
+[pi] 2026-11-10 16:17:31 send 'RUN 6'
+[pi] 2026-11-10 16:31:24 done 'RUN 6'
+[pi] 2026-11-10 16:31:24 throttled=0x20000 temp=49.4'C before run 7
+[pi] 2026-11-10 16:31:26 send 'RUN 7'
+[pi] 2026-11-10 16:45:19 done 'RUN 7'
+[pi] 2026-11-10 16:45:19 throttled=0x20000 temp=49.9'C before run 8
+[pi] 2026-11-10 16:45:21 send 'RUN 8'
+[pi] 2026-11-10 16:59:14 done 'RUN 8'
+[pi] 2026-11-10 16:59:15 throttled=0x20000 temp=49.9'C before run 9
+[pi] 2026-11-10 16:59:16 send 'RUN 9'
+[pi] 2026-11-10 17:13:09 done 'RUN 9'
+[pi] 2026-11-10 17:13:10 throttled=0x20000 temp=48.9'C before run 10
+[pi] 2026-11-10 17:13:11 send 'RUN 10'
+[pi] 2026-11-10 17:27:05 done 'RUN 10'
+[pi] 2026-11-10 17:27:05 throttled=0x20000 temp=48.9'C before run 11
+[pi] 2026-11-10 17:27:06 send 'RUN 11'
+[pi] 2026-11-10 17:41:00 done 'RUN 11'
+[pi] 2026-11-10 17:41:00 throttled=0x20000 temp=48.3'C before run 12
+[pi] 2026-11-10 17:41:01 send 'RUN 12'
+[pi] 2026-11-10 17:54:55 done 'RUN 12'
+[pi] 2026-11-10 17:54:55 throttled=0x20000 temp=48.3'C before run 13
+[pi] 2026-11-10 17:54:56 send 'RUN 13'
+[pi] 2026-11-10 18:08:50 done 'RUN 13'
+[pi] 2026-11-10 18:08:50 throttled=0x20000 temp=48.3'C before run 14
+[pi] 2026-11-10 18:08:52 send 'RUN 14'
+[pi] 2026-11-10 18:22:45 done 'RUN 14'
+[pi] 2026-11-10 18:22:45 throttled=0x20000 temp=48.3'C before run 15
+[pi] 2026-11-10 18:22:47 send 'RUN 15'
+[pi] 2026-11-10 18:36:40 done 'RUN 15'
+[pi] 2026-11-10 18:36:40 throttled=0x20000 temp=48.9'C before run 16
+[pi] 2026-11-10 18:36:42 send 'RUN 16'
+[pi] 2026-11-10 18:50:35 done 'RUN 16'
+[pi] 2026-11-10 18:50:35 throttled=0x20000 temp=49.4'C before run 17
+[pi] 2026-11-10 18:50:37 send 'RUN 17'
+[pi] 2026-11-10 19:04:30 done 'RUN 17'
+[pi] 2026-11-10 19:04:30 throttled=0x20000 temp=48.3'C before run 18
+[pi] 2026-11-10 19:04:32 send 'RUN 18'
+[pi] 2026-11-10 19:18:26 done 'RUN 18'
+[pi] 2026-11-10 19:18:26 throttled=0x20000 temp=48.9'C before run 19
+[pi] 2026-11-10 19:18:27 send 'RUN 19'
+[pi] 2026-11-10 19:32:20 done 'RUN 19'
+[pi] 2026-11-10 19:32:20 throttled=0x20000 temp=48.3'C before run 20
+[pi] 2026-11-10 19:32:21 send 'RUN 20'
+[pi] 2026-11-10 19:46:15 done 'RUN 20'
+[pi] 2026-11-10 19:46:15 throttled=0x20000 temp=48.3'C before run 21
+[pi] 2026-11-10 19:46:16 send 'RUN 21'
+[pi] 2026-11-10 20:00:10 done 'RUN 21'
+[pi] 2026-11-10 20:00:10 throttled=0x20000 temp=48.3'C before run 22
+[pi] 2026-11-10 20:00:11 send 'RUN 22'
+[pi] 2026-11-10 20:14:05 done 'RUN 22'
+[pi] 2026-11-10 20:14:05 throttled=0x20000 temp=48.3'C before run 23
+[pi] 2026-11-10 20:14:07 send 'RUN 23'
+[pi] 2026-11-10 20:27:59 done 'RUN 23'
+[pi] 2026-11-10 20:27:59 throttled=0x20000 temp=48.3'C before run 24
+[pi] 2026-11-10 20:28:01 send 'RUN 24'
+[pi] 2026-11-10 20:41:54 done 'RUN 24'
+[pi] 2026-11-10 20:41:54 throttled=0x20000 temp=48.3'C before run 25
+[pi] 2026-11-10 20:41:56 send 'RUN 25'
+[pi] 2026-11-10 20:55:49 done 'RUN 25'
+[pi] 2026-11-10 20:55:50 throttled=0x20000 temp=48.3'C before run 26
+[pi] 2026-11-10 20:55:51 send 'RUN 26'
+[pi] 2026-11-10 21:09:45 done 'RUN 26'
+[pi] 2026-11-10 21:09:45 throttled=0x20000 temp=48.3'C before run 27
+[pi] 2026-11-10 21:09:46 send 'RUN 27'
+[pi] 2026-11-10 21:23:39 done 'RUN 27'
+[pi] 2026-11-10 21:23:39 throttled=0x20000 temp=48.3'C before run 28
+[pi] 2026-11-10 21:23:40 send 'RUN 28'
+[pi] 2026-11-10 21:37:34 done 'RUN 28'
+[pi] 2026-11-10 21:37:34 throttled=0x20000 temp=48.3'C before run 29
+[pi] 2026-11-10 21:37:35 send 'RUN 29'
+[pi] 2026-11-10 21:51:29 done 'RUN 29'
+[pi] 2026-11-10 21:51:29 throttled=0x20000 temp=47.8'C before run 30
+[pi] 2026-11-10 21:51:30 send 'RUN 30'
+[pi] 2026-11-10 22:05:24 done 'RUN 30'
+[pi] 2026-11-10 22:05:24 throttled=0x20000 temp=48.3'C end campaign

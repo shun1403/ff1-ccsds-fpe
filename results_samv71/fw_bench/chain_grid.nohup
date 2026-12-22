@@ -1,0 +1,20 @@
+[chain_grid] 2026-12-15 15:28:54 start
+[chain_grid] 2026-12-15 15:28:54 program grid_O2.elf sha256 bc3d1d15df29e825
+[pi] 2026-12-15 15:29:04 throttled=0x0 temp=45.1'C start campaign
+[pi] 2026-12-15 15:29:04 throttled=0x0 temp=45.6'C before run 1
+[pi] 2026-12-15 15:29:06 send 'GRID 1'
+[pi] 2026-12-15 16:48:46 done 'GRID 1'
+[pi] 2026-12-15 16:48:46 throttled=0x0 temp=47.8'C before run 2
+[pi] 2026-12-15 16:48:48 send 'GRID 2'
+[pi] 2026-12-15 18:08:27 done 'GRID 2'
+[pi] 2026-12-15 18:08:27 throttled=0x0 temp=48.9'C before run 3
+[pi] 2026-12-15 18:08:29 send 'GRID 3'
+[pi] 2026-12-15 19:28:09 done 'GRID 3'
+[pi] 2026-12-15 19:28:09 throttled=0x0 temp=48.9'C before run 4
+[pi] 2026-12-15 19:28:11 send 'GRID 4'
+[pi] 2026-12-15 20:47:50 done 'GRID 4'
+[pi] 2026-12-15 20:47:50 throttled=0x0 temp=48.3'C before run 5
+[pi] 2026-12-15 20:47:52 send 'GRID 5'
+[pi] 2026-12-15 22:07:32 done 'GRID 5'
+[pi] 2026-12-15 22:07:32 throttled=0x0 temp=48.3'C end campaign
+[chain_grid] 2026-12-15 22:07:32 done

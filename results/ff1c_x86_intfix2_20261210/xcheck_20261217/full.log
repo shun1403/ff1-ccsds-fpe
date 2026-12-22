@@ -1,0 +1,2 @@
+full 2^27, tweak empty: D/D32/Dbit mismatches 0 (digest a580db4e087e4665) PASS
+full 2^27, tweak 01..EF: D/D32/Dbit mismatches 0 (digest f4848a5a974489e1) PASS

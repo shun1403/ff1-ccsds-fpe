@@ -1,0 +1,9 @@
+# fw_bench 요약 (SAMV71Q21B, Cortex-M7 r1p1, 300 MHz)
+
+- 로그: intfix_ext_O2.serial
+- RES 줄 660개, 실행 10회, GATE 줄 290개, END 줄 10개
+- 클록 실측(32.768 kHz 기준 1 초 사이클): 299,994,388 – 299,994,526
+- **확인:** 문제 없음 (GATE 모두 PASS, chk 모두 ok, mismatch 0, allocs 0)
+
+## -O2, 캐시 warm
+wrote intfix_20261210/ext_O2/raw_runs.csv, summary.csv, summary.md

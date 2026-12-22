@@ -1,0 +1,2 @@
+full 2^27, tweak empty: Dbit64 vs Dbit mismatches 0        PASS
+full 2^27, tweak 8 B fixed: Dbit64 vs Dbit mismatches 0    PASS

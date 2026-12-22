@@ -1,0 +1,15 @@
+2026-12-12 16:32:18 meter /dev/usbtmc0 Keysight Technologies,34460A,MY********,A.03.02-03.15-03.02-00.52-04-03
+2026-12-12 16:32:18 meter func="VOLT" range=+1.00000000E+01 nplc=+1.00000000E+00 autozero=1 err=+0,"No error"
+2026-12-12 16:32:18 pi throttled=0x0
+2026-12-12 16:32:18 pi temp=49.9'C
+2026-12-12 16:32:19 board ENV fw=fw_bench build=2026-12-10 opt=-O2 src=bf634551153db8ad gcc=14.2.1 20241119 gmp=6.3.0
+2026-12-12 16:32:26 rep 1  1/3 D hw: 읽기 120, us_per_call=38.6272 chk=ok
+2026-12-12 16:32:32 rep 1  2/3 Dbit hw: 읽기 120, us_per_call=9.3597 chk=ok
+2026-12-12 16:32:38 rep 1  3/3 gcm hwgcm: 읽기 120, us_per_call=5.8335 chk=ok
+2026-12-12 16:32:44 rep 2  1/3 D hw: 읽기 120, us_per_call=38.6271 chk=ok
+2026-12-12 16:32:50 rep 2  2/3 Dbit hw: 읽기 120, us_per_call=9.9480 chk=ok
+2026-12-12 16:32:56 rep 2  3/3 gcm hwgcm: 읽기 120, us_per_call=5.8268 chk=ok
+2026-12-12 16:32:56 meter err=+0,"No error"
+2026-12-12 16:32:56 pi throttled=0x0
+2026-12-12 16:32:56 pi temp=49.9'C
+2026-12-12 16:32:56 end

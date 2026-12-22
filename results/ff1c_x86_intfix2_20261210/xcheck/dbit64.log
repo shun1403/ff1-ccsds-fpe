@@ -1,0 +1,45 @@
+dbit64 key=2B7E15 n=20 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=20 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=20 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=41 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=41 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=41 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 refuses n=19 (-1) and n=65 (-1)          PASS
+dbit64 key=000102 n=20 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=20 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=20 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=41 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=41 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=41 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 refuses n=19 (-1) and n=65 (-1)          PASS
+dbit64: 2702160 encryptions compared in total, failures 0

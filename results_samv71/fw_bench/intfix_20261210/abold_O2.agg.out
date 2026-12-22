@@ -1,0 +1,9 @@
+# fw_bench 요약 (SAMV71Q21B, Cortex-M7 r1p1, 300 MHz)
+
+- 로그: abold_O2.serial
+- RES 줄 150개, 실행 3회, GATE 줄 27개, END 줄 3개
+- 클록 실측(32.768 kHz 기준 1 초 사이클): 299,994,418 – 299,994,480
+- **확인:** 문제 없음 (GATE 모두 PASS, chk 모두 ok, mismatch 0, allocs 0)
+
+## -O2, 캐시 warm
+wrote intfix_20261210/abold_O2/raw_runs.csv, summary.csv, summary.md

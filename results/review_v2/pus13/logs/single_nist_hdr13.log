@@ -1,0 +1,913 @@
+$ bench/review_v2/bin/trace_std --useStructured=true --reportExposure=true --useCostModel=false --radix=2 --minlen=27 --packetSize=128 --numApids=5 --maxPackets=200 --enableFf1=true --useProposedFf1=false --ns3::Ff1DelayUdpClient::PusSecHdrLen=13 --ns3::Ff1DelayUdpSink::PusSecHdrLen=13 --tracePrefix=results/review_v2/pus13/traces/single_nist_hdr13
+[FF1-SELFTEST] SKIP (radix!=10)
+[CRYPTO-FF1] 0.000295647 s (identifier block only)
+[NETWORK] 0.006000 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026042 s (identifier block only)
+[NETWORK] 0.006036 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024339 s (identifier block only)
+[NETWORK] 0.006053 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024850 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026601 s (identifier block only)
+[NETWORK] 0.006030 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024972 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00036478 s (identifier block only)
+[NETWORK] 0.005931 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00042866 s (identifier block only)
+[NETWORK] 0.005867 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024990 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00032255 s (identifier block only)
+[NETWORK] 0.005973 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025419 s (identifier block only)
+[NETWORK] 0.006042 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00032739 s (identifier block only)
+[NETWORK] 0.005969 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024707 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025932 s (identifier block only)
+[NETWORK] 0.006037 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024814 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025696 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025718 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024626 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00035110 s (identifier block only)
+[NETWORK] 0.005945 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024646 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026891 s (identifier block only)
+[NETWORK] 0.006027 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024904 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00036345 s (identifier block only)
+[NETWORK] 0.005933 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024977 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025595 s (identifier block only)
+[NETWORK] 0.006040 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025172 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00028727 s (identifier block only)
+[NETWORK] 0.006009 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026067 s (identifier block only)
+[NETWORK] 0.006035 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024723 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026220 s (identifier block only)
+[NETWORK] 0.006034 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024755 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024409 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024598 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024296 s (identifier block only)
+[NETWORK] 0.006053 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025962 s (identifier block only)
+[NETWORK] 0.006036 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024395 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00029325 s (identifier block only)
+[NETWORK] 0.006003 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026806 s (identifier block only)
+[NETWORK] 0.006028 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024955 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025364 s (identifier block only)
+[NETWORK] 0.006042 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025873 s (identifier block only)
+[NETWORK] 0.006037 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024801 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00029547 s (identifier block only)
+[NETWORK] 0.006001 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024644 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024650 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024976 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026535 s (identifier block only)
+[NETWORK] 0.006031 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024663 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00027947 s (identifier block only)
+[NETWORK] 0.006017 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024956 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025586 s (identifier block only)
+[NETWORK] 0.006040 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024451 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024371 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024359 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024249 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024664 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00031560 s (identifier block only)
+[NETWORK] 0.005980 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024040 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024384 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024113 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026869 s (identifier block only)
+[NETWORK] 0.006027 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026202 s (identifier block only)
+[NETWORK] 0.006034 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026757 s (identifier block only)
+[NETWORK] 0.006028 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023977 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025329 s (identifier block only)
+[NETWORK] 0.006043 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023830 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023769 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023760 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024934 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00041168 s (identifier block only)
+[NETWORK] 0.005884 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025198 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00029367 s (identifier block only)
+[NETWORK] 0.006002 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025038 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024979 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025090 s (identifier block only)
+[NETWORK] 0.006045 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024981 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024556 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00036466 s (identifier block only)
+[NETWORK] 0.005931 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024911 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00033994 s (identifier block only)
+[NETWORK] 0.005956 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00030998 s (identifier block only)
+[NETWORK] 0.005986 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024831 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025935 s (identifier block only)
+[NETWORK] 0.006037 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00027561 s (identifier block only)
+[NETWORK] 0.006020 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024868 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023923 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024368 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024396 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024833 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00043617 s (identifier block only)
+[NETWORK] 0.005860 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00032644 s (identifier block only)
+[NETWORK] 0.005970 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024563 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024976 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024926 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00028748 s (identifier block only)
+[NETWORK] 0.006009 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025122 s (identifier block only)
+[NETWORK] 0.006045 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00031728 s (identifier block only)
+[NETWORK] 0.005979 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023844 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024607 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00027484 s (identifier block only)
+[NETWORK] 0.006021 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024767 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023853 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024333 s (identifier block only)
+[NETWORK] 0.006053 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025485 s (identifier block only)
+[NETWORK] 0.006041 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023704 s (identifier block only)
+[NETWORK] 0.006059 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026034 s (identifier block only)
+[NETWORK] 0.006036 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023770 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026773 s (identifier block only)
+[NETWORK] 0.006028 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024942 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023882 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024458 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024124 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024201 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024421 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024094 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024104 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024823 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025155 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024152 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023515 s (identifier block only)
+[NETWORK] 0.006061 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024110 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024413 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024081 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023982 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025169 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025181 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024165 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023783 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024482 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024184 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024492 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024931 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025004 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024299 s (identifier block only)
+[NETWORK] 0.006053 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024095 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00045205 s (identifier block only)
+[NETWORK] 0.005844 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025528 s (identifier block only)
+[NETWORK] 0.006041 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023945 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023776 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026001 s (identifier block only)
+[NETWORK] 0.006036 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025381 s (identifier block only)
+[NETWORK] 0.006042 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025675 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00034576 s (identifier block only)
+[NETWORK] 0.005950 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025732 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024208 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023542 s (identifier block only)
+[NETWORK] 0.006061 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024067 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023759 s (identifier block only)
+[NETWORK] 0.006058 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026857 s (identifier block only)
+[NETWORK] 0.006027 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024104 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025655 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024502 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024499 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024656 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023696 s (identifier block only)
+[NETWORK] 0.006059 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025395 s (identifier block only)
+[NETWORK] 0.006042 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023902 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026475 s (identifier block only)
+[NETWORK] 0.006031 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024661 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024194 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023670 s (identifier block only)
+[NETWORK] 0.006059 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023908 s (identifier block only)
+[NETWORK] 0.006057 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025766 s (identifier block only)
+[NETWORK] 0.006038 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024216 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00032451 s (identifier block only)
+[NETWORK] 0.005971 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023980 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024338 s (identifier block only)
+[NETWORK] 0.006053 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024598 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024121 s (identifier block only)
+[NETWORK] 0.006055 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00032949 s (identifier block only)
+[NETWORK] 0.005967 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024531 s (identifier block only)
+[NETWORK] 0.006051 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024990 s (identifier block only)
+[NETWORK] 0.006046 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026197 s (identifier block only)
+[NETWORK] 0.006034 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024717 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025345 s (identifier block only)
+[NETWORK] 0.006043 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024657 s (identifier block only)
+[NETWORK] 0.006049 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00023978 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00027506 s (identifier block only)
+[NETWORK] 0.006021 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024902 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024162 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026165 s (identifier block only)
+[NETWORK] 0.006034 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024242 s (identifier block only)
+[NETWORK] 0.006054 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026920 s (identifier block only)
+[NETWORK] 0.006027 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024616 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025087 s (identifier block only)
+[NETWORK] 0.006045 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025426 s (identifier block only)
+[NETWORK] 0.006042 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025751 s (identifier block only)
+[NETWORK] 0.006038 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024603 s (identifier block only)
+[NETWORK] 0.006050 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025197 s (identifier block only)
+[NETWORK] 0.006044 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00027801 s (identifier block only)
+[NETWORK] 0.006018 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024777 s (identifier block only)
+[NETWORK] 0.006048 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00026648 s (identifier block only)
+[NETWORK] 0.006030 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024860 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024399 s (identifier block only)
+[NETWORK] 0.006052 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024020 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025482 s (identifier block only)
+[NETWORK] 0.006041 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00025738 s (identifier block only)
+[NETWORK] 0.006039 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024006 s (identifier block only)
+[NETWORK] 0.006056 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00028029 s (identifier block only)
+[NETWORK] 0.006016 s
+[APP] E2E Delay = 0.006296 s
+[CRYPTO-FF1] 0.00024901 s (identifier block only)
+[NETWORK] 0.006047 s
+[APP] E2E Delay = 0.006296 s
+
+========================================
+Server Statistics Summary
+========================================
+Total Packets Received: 200
+
+Network Performance:
+  Avg E2E Delay:     0.006296 s
+  Avg Network Delay: 0.006036 s
+
+Encryption Impact:
+  Encrypted Packets: 200
+  Avg Crypto Time:   0.00026045 s
+  Crypto Overhead:   4.1367 %
+
+SPP Primary Header Exposure:
+  Distinct Primary Header APIDs : 194
+  Primary Header entropy        : 7.5839 bits
+  (High entropy → field is encrypted or structurally diverse)
+  (Low entropy  → APID pattern directly observable by eavesdropper)
+  Observed Primary Header APIDs:
+    APID= 642 : 2 pkts (1.0%)
+    APID= 289 : 2 pkts (1.0%)
+    APID= 109 : 2 pkts (1.0%)
+    APID= 100 : 2 pkts (1.0%)
+    APID= 701 : 2 pkts (1.0%)
+    APID=1933 : 2 pkts (1.0%)
+    APID=1421 : 1 pkts (0.5%)
+    APID=1481 : 1 pkts (0.5%)
+    APID=1418 : 1 pkts (0.5%)
+    APID=1412 : 1 pkts (0.5%)
+
+PUS Secondary Header Exposure:
+  (High entropy → field is encrypted or structurally diverse)
+  (Low entropy  → ST/SST pattern directly observable by eavesdropper)
+  Service Type ID (ST):
+    Distinct ST values : 134
+    ST entropy         : 6.8871 bits
+    ST=  0 : 1 pkts (0.5%)
+    ST=  1 : 2 pkts (1.0%)
+    ST=  2 : 2 pkts (1.0%)
+    ST=  4 : 2 pkts (1.0%)
+    ST=  9 : 1 pkts (0.5%)
+    ST= 12 : 1 pkts (0.5%)
+    ST= 13 : 2 pkts (1.0%)
+    ST= 15 : 2 pkts (1.0%)
+    ST= 17 : 1 pkts (0.5%)
+    ST= 18 : 1 pkts (0.5%)
+    ST= 20 : 1 pkts (0.5%)
+    ST= 22 : 1 pkts (0.5%)
+    ST= 26 : 1 pkts (0.5%)
+    ST= 30 : 1 pkts (0.5%)
+    ST= 31 : 1 pkts (0.5%)
+    ST= 33 : 1 pkts (0.5%)
+    ST= 36 : 1 pkts (0.5%)
+    ST= 37 : 1 pkts (0.5%)
+    ST= 38 : 5 pkts (2.5%)
+    ST= 39 : 2 pkts (1.0%)
+    ST= 41 : 1 pkts (0.5%)
+    ST= 43 : 1 pkts (0.5%)
+    ST= 49 : 2 pkts (1.0%)
+    ST= 51 : 1 pkts (0.5%)
+    ST= 53 : 1 pkts (0.5%)
+    ST= 54 : 1 pkts (0.5%)
+    ST= 56 : 2 pkts (1.0%)
+    ST= 59 : 2 pkts (1.0%)
+    ST= 61 : 2 pkts (1.0%)
+    ST= 65 : 2 pkts (1.0%)
+    ST= 66 : 1 pkts (0.5%)
+    ST= 68 : 1 pkts (0.5%)
+    ST= 69 : 1 pkts (0.5%)
+    ST= 72 : 1 pkts (0.5%)
+    ST= 73 : 1 pkts (0.5%)
+    ST= 74 : 2 pkts (1.0%)
+    ST= 77 : 2 pkts (1.0%)
+    ST= 78 : 1 pkts (0.5%)
+    ST= 79 : 5 pkts (2.5%)
+    ST= 81 : 2 pkts (1.0%)
+    ST= 83 : 1 pkts (0.5%)
+    ST= 84 : 1 pkts (0.5%)
+    ST= 87 : 1 pkts (0.5%)
+    ST= 88 : 1 pkts (0.5%)
+    ST= 91 : 1 pkts (0.5%)
+    ST= 92 : 1 pkts (0.5%)
+    ST= 96 : 1 pkts (0.5%)
+    ST= 97 : 2 pkts (1.0%)
+    ST=101 : 1 pkts (0.5%)
+    ST=103 : 1 pkts (0.5%)
+    ST=105 : 1 pkts (0.5%)
+    ST=106 : 2 pkts (1.0%)
+    ST=110 : 1 pkts (0.5%)
+    ST=114 : 1 pkts (0.5%)
+    ST=115 : 2 pkts (1.0%)
+    ST=117 : 5 pkts (2.5%)
+    ST=119 : 2 pkts (1.0%)
+    ST=120 : 1 pkts (0.5%)
+    ST=121 : 1 pkts (0.5%)
+    ST=123 : 4 pkts (2.0%)
+    ST=124 : 1 pkts (0.5%)
+    ST=125 : 1 pkts (0.5%)
+    ST=126 : 1 pkts (0.5%)
+    ST=127 : 1 pkts (0.5%)
+    ST=129 : 2 pkts (1.0%)
+    ST=130 : 1 pkts (0.5%)
+    ST=133 : 2 pkts (1.0%)
+    ST=136 : 1 pkts (0.5%)
+    ST=139 : 2 pkts (1.0%)
+    ST=141 : 1 pkts (0.5%)
+    ST=142 : 1 pkts (0.5%)
+    ST=147 : 2 pkts (1.0%)
+    ST=151 : 3 pkts (1.5%)
+    ST=152 : 1 pkts (0.5%)
+    ST=153 : 1 pkts (0.5%)
+    ST=154 : 3 pkts (1.5%)
+    ST=155 : 1 pkts (0.5%)
+    ST=159 : 1 pkts (0.5%)
+    ST=160 : 1 pkts (0.5%)
+    ST=161 : 1 pkts (0.5%)
+    ST=162 : 1 pkts (0.5%)
+    ST=163 : 1 pkts (0.5%)
+    ST=164 : 2 pkts (1.0%)
+    ST=165 : 1 pkts (0.5%)
+    ST=166 : 1 pkts (0.5%)
+    ST=169 : 1 pkts (0.5%)
+    ST=172 : 1 pkts (0.5%)
+    ST=173 : 1 pkts (0.5%)
+    ST=174 : 3 pkts (1.5%)
+    ST=175 : 2 pkts (1.0%)
+    ST=176 : 2 pkts (1.0%)
+    ST=179 : 1 pkts (0.5%)
+    ST=181 : 1 pkts (0.5%)
+    ST=183 : 1 pkts (0.5%)
+    ST=184 : 1 pkts (0.5%)
+    ST=185 : 1 pkts (0.5%)
+    ST=188 : 1 pkts (0.5%)
+    ST=192 : 1 pkts (0.5%)
+    ST=198 : 1 pkts (0.5%)
+    ST=199 : 2 pkts (1.0%)
+    ST=200 : 3 pkts (1.5%)
+    ST=201 : 3 pkts (1.5%)
+    ST=204 : 2 pkts (1.0%)
+    ST=205 : 1 pkts (0.5%)
+    ST=206 : 1 pkts (0.5%)
+    ST=209 : 1 pkts (0.5%)
+    ST=210 : 1 pkts (0.5%)
+    ST=212 : 2 pkts (1.0%)
+    ST=213 : 1 pkts (0.5%)
+    ST=215 : 1 pkts (0.5%)
+    ST=219 : 3 pkts (1.5%)
+    ST=220 : 1 pkts (0.5%)
+    ST=223 : 1 pkts (0.5%)
+    ST=224 : 1 pkts (0.5%)
+    ST=225 : 1 pkts (0.5%)
+    ST=226 : 2 pkts (1.0%)
+    ST=227 : 1 pkts (0.5%)
+    ST=229 : 2 pkts (1.0%)
+    ST=231 : 2 pkts (1.0%)
+    ST=232 : 1 pkts (0.5%)
+    ST=236 : 1 pkts (0.5%)
+    ST=238 : 1 pkts (0.5%)
+    ST=239 : 1 pkts (0.5%)
+    ST=240 : 4 pkts (2.0%)
+    ST=242 : 1 pkts (0.5%)
+    ST=243 : 2 pkts (1.0%)
+    ST=244 : 2 pkts (1.0%)
+    ST=247 : 1 pkts (0.5%)
+    ST=248 : 2 pkts (1.0%)
+    ST=249 : 2 pkts (1.0%)
+    ST=250 : 2 pkts (1.0%)
+    ST=251 : 1 pkts (0.5%)
+    ST=254 : 1 pkts (0.5%)
+    ST=255 : 1 pkts (0.5%)
+  Message Subtype ID (SST):
+    Distinct SST values : 135
+    SST entropy         : 6.9061 bits
+    SST=  0 : 1 pkts (0.5%)
+    SST=  1 : 1 pkts (0.5%)
+    SST=  2 : 1 pkts (0.5%)
+    SST=  3 : 1 pkts (0.5%)
+    SST=  6 : 2 pkts (1.0%)
+    SST=  8 : 1 pkts (0.5%)
+    SST=  9 : 2 pkts (1.0%)
+    SST= 13 : 1 pkts (0.5%)
+    SST= 15 : 1 pkts (0.5%)
+    SST= 19 : 1 pkts (0.5%)
+    SST= 20 : 2 pkts (1.0%)
+    SST= 22 : 3 pkts (1.5%)
+    SST= 23 : 3 pkts (1.5%)
+    SST= 26 : 1 pkts (0.5%)
+    SST= 28 : 1 pkts (0.5%)
+    SST= 33 : 1 pkts (0.5%)
+    SST= 34 : 1 pkts (0.5%)
+    SST= 36 : 2 pkts (1.0%)
+    SST= 37 : 1 pkts (0.5%)
+    SST= 38 : 1 pkts (0.5%)
+    SST= 39 : 1 pkts (0.5%)
+    SST= 40 : 1 pkts (0.5%)
+    SST= 43 : 2 pkts (1.0%)
+    SST= 45 : 3 pkts (1.5%)
+    SST= 48 : 2 pkts (1.0%)
+    SST= 50 : 1 pkts (0.5%)
+    SST= 52 : 2 pkts (1.0%)
+    SST= 53 : 1 pkts (0.5%)
+    SST= 56 : 3 pkts (1.5%)
+    SST= 58 : 1 pkts (0.5%)
+    SST= 59 : 4 pkts (2.0%)
+    SST= 61 : 2 pkts (1.0%)
+    SST= 62 : 1 pkts (0.5%)
+    SST= 63 : 1 pkts (0.5%)
+    SST= 64 : 1 pkts (0.5%)
+    SST= 65 : 2 pkts (1.0%)
+    SST= 68 : 1 pkts (0.5%)
+    SST= 69 : 1 pkts (0.5%)
+    SST= 70 : 1 pkts (0.5%)
+    SST= 71 : 1 pkts (0.5%)
+    SST= 73 : 2 pkts (1.0%)
+    SST= 74 : 1 pkts (0.5%)
+    SST= 75 : 2 pkts (1.0%)
+    SST= 76 : 3 pkts (1.5%)
+    SST= 77 : 2 pkts (1.0%)
+    SST= 79 : 1 pkts (0.5%)
+    SST= 81 : 2 pkts (1.0%)
+    SST= 82 : 1 pkts (0.5%)
+    SST= 87 : 1 pkts (0.5%)
+    SST= 88 : 1 pkts (0.5%)
+    SST= 89 : 1 pkts (0.5%)
+    SST= 90 : 1 pkts (0.5%)
+    SST= 95 : 2 pkts (1.0%)
+    SST= 96 : 2 pkts (1.0%)
+    SST= 98 : 2 pkts (1.0%)
+    SST= 99 : 1 pkts (0.5%)
+    SST=100 : 2 pkts (1.0%)
+    SST=101 : 1 pkts (0.5%)
+    SST=102 : 1 pkts (0.5%)
+    SST=105 : 1 pkts (0.5%)
+    SST=107 : 1 pkts (0.5%)
+    SST=110 : 1 pkts (0.5%)
+    SST=112 : 1 pkts (0.5%)
+    SST=113 : 1 pkts (0.5%)
+    SST=114 : 3 pkts (1.5%)
+    SST=117 : 1 pkts (0.5%)
+    SST=118 : 1 pkts (0.5%)
+    SST=119 : 1 pkts (0.5%)
+    SST=120 : 1 pkts (0.5%)
+    SST=121 : 1 pkts (0.5%)
+    SST=123 : 1 pkts (0.5%)
+    SST=126 : 1 pkts (0.5%)
+    SST=127 : 2 pkts (1.0%)
+    SST=128 : 1 pkts (0.5%)
+    SST=132 : 1 pkts (0.5%)
+    SST=137 : 6 pkts (3.0%)
+    SST=140 : 2 pkts (1.0%)
+    SST=141 : 1 pkts (0.5%)
+    SST=143 : 2 pkts (1.0%)
+    SST=145 : 1 pkts (0.5%)
+    SST=146 : 1 pkts (0.5%)
+    SST=149 : 2 pkts (1.0%)
+    SST=151 : 3 pkts (1.5%)
+    SST=152 : 1 pkts (0.5%)
+    SST=154 : 2 pkts (1.0%)
+    SST=155 : 1 pkts (0.5%)
+    SST=156 : 1 pkts (0.5%)
+    SST=157 : 1 pkts (0.5%)
+    SST=159 : 1 pkts (0.5%)
+    SST=163 : 2 pkts (1.0%)
+    SST=165 : 4 pkts (2.0%)
+    SST=169 : 1 pkts (0.5%)
+    SST=171 : 1 pkts (0.5%)
+    SST=175 : 1 pkts (0.5%)
+    SST=176 : 1 pkts (0.5%)
+    SST=177 : 1 pkts (0.5%)
+    SST=178 : 1 pkts (0.5%)
+    SST=182 : 1 pkts (0.5%)
+    SST=183 : 1 pkts (0.5%)
+    SST=184 : 1 pkts (0.5%)
+    SST=185 : 1 pkts (0.5%)
+    SST=186 : 2 pkts (1.0%)
+    SST=187 : 1 pkts (0.5%)
+    SST=188 : 3 pkts (1.5%)
+    SST=189 : 2 pkts (1.0%)
+    SST=190 : 1 pkts (0.5%)
+    SST=191 : 2 pkts (1.0%)
+    SST=196 : 1 pkts (0.5%)
+    SST=197 : 1 pkts (0.5%)
+    SST=198 : 2 pkts (1.0%)
+    SST=203 : 1 pkts (0.5%)
+    SST=205 : 2 pkts (1.0%)
+    SST=208 : 2 pkts (1.0%)
+    SST=209 : 1 pkts (0.5%)
+    SST=211 : 1 pkts (0.5%)
+    SST=212 : 2 pkts (1.0%)
+    SST=213 : 2 pkts (1.0%)
+    SST=214 : 1 pkts (0.5%)
+    SST=217 : 2 pkts (1.0%)
+    SST=219 : 1 pkts (0.5%)
+    SST=223 : 1 pkts (0.5%)
+    SST=228 : 1 pkts (0.5%)
+    SST=229 : 4 pkts (2.0%)
+    SST=230 : 1 pkts (0.5%)
+    SST=236 : 1 pkts (0.5%)
+    SST=238 : 1 pkts (0.5%)
+    SST=239 : 1 pkts (0.5%)
+    SST=240 : 2 pkts (1.0%)
+    SST=245 : 1 pkts (0.5%)
+    SST=246 : 2 pkts (1.0%)
+    SST=248 : 1 pkts (0.5%)
+    SST=250 : 1 pkts (0.5%)
+    SST=251 : 2 pkts (1.0%)
+    SST=254 : 1 pkts (0.5%)
+    SST=255 : 1 pkts (0.5%)
+========================================

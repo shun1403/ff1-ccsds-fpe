@@ -1,0 +1,56 @@
+AES-CMAC RFC 4493 example 4 (len 64)                       PASS
+AES-CMAC-128 == OpenSSL EVP_MAC (len 0..300, 4 keys each)  PASS
+AES-CMAC-128 payload(k,128) 128 B·120 B == OpenSSL (k<1000) PASS
+kat exit=0
+random 100000, tweak empty: B 100000 D 100000 D32 100000 Dbit 100000 PASS
+random 100000, tweak 8 B: A 100000 C 100000 Y 100000 (GMP), allocs in packet path 0 PASS
+random 100000, tweak 8 B: B 100000 D 100000 D32 100000 Dbit 100000 PASS
+dbit64 key=2B7E15 n=20 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=20 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=20 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=27 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=32 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=2B7E15 n=41 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=41 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=41 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=48 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=57 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 n=64 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=2B7E15 refuses n=19 (-1) and n=65 (-1)          PASS
+dbit64 key=000102 n=20 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=20 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=20 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=27 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=32 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit 10008 PASS
+dbit64 key=000102 n=41 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=41 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=41 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=48 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=57 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=0: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=4: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 n=64 tw=8: 10008 inputs, ==NIST 10008, ==A 10008, ==D 10008, ==Dbit - PASS
+dbit64 key=000102 refuses n=19 (-1) and n=65 (-1)          PASS
+dbit64: 2702160 encryptions compared in total, failures 0
+
+real	2m15.571s
+user	2m15.545s
+sys	0m0.010s

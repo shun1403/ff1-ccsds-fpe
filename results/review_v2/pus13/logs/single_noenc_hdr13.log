@@ -1,0 +1,656 @@
+$ bench/review_v2/bin/trace_std --useStructured=true --reportExposure=true --useCostModel=false --radix=2 --minlen=27 --packetSize=128 --numApids=5 --maxPackets=200 --enableFf1=false --ns3::Ff1DelayUdpClient::PusSecHdrLen=13 --ns3::Ff1DelayUdpSink::PusSecHdrLen=13 --tracePrefix=results/review_v2/pus13/traces/single_noenc_hdr13
+[FF1-SELFTEST] SKIP (radix!=10)
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+[NETWORK] 0.006296 s
+[APP] E2E Delay = 0.006296 s
+
+========================================
+Server Statistics Summary
+========================================
+Total Packets Received: 200
+
+Network Performance:
+  Avg E2E Delay:     0.006296 s
+  Avg Network Delay: 0.006296 s
+
+Encryption: Not used
+
+SPP Primary Header Exposure:
+  Distinct Primary Header APIDs : 5
+  Primary Header entropy        : 2.3219 bits
+  (High entropy → field is encrypted or structurally diverse)
+  (Low entropy  → APID pattern directly observable by eavesdropper)
+  Observed Primary Header APIDs:
+    APID= 100 : 40 pkts (20.0%)
+    APID= 200 : 40 pkts (20.0%)
+    APID= 300 : 40 pkts (20.0%)
+    APID= 400 : 40 pkts (20.0%)
+    APID= 500 : 40 pkts (20.0%)
+
+PUS Secondary Header Exposure:
+  (High entropy → field is encrypted or structurally diverse)
+  (Low entropy  → ST/SST pattern directly observable by eavesdropper)
+  Service Type ID (ST):
+    Distinct ST values : 20
+    ST entropy         : 4.3219 bits
+    ST=  1 : 10 pkts (5.0%)
+    ST=  2 : 10 pkts (5.0%)
+    ST=  3 : 10 pkts (5.0%)
+    ST=  4 : 10 pkts (5.0%)
+    ST=  5 : 10 pkts (5.0%)
+    ST=  6 : 10 pkts (5.0%)
+    ST=  7 : 10 pkts (5.0%)
+    ST=  8 : 10 pkts (5.0%)
+    ST=  9 : 10 pkts (5.0%)
+    ST= 10 : 10 pkts (5.0%)
+    ST= 11 : 10 pkts (5.0%)
+    ST= 12 : 10 pkts (5.0%)
+    ST= 13 : 10 pkts (5.0%)
+    ST= 14 : 10 pkts (5.0%)
+    ST= 15 : 10 pkts (5.0%)
+    ST= 16 : 10 pkts (5.0%)
+    ST= 17 : 10 pkts (5.0%)
+    ST= 18 : 10 pkts (5.0%)
+    ST= 19 : 10 pkts (5.0%)
+    ST= 20 : 10 pkts (5.0%)
+  Message Subtype ID (SST):
+    Distinct SST values : 200
+    SST entropy         : 7.6439 bits
+    SST=  1 : 1 pkts (0.5%)
+    SST=  2 : 1 pkts (0.5%)
+    SST=  3 : 1 pkts (0.5%)
+    SST=  4 : 1 pkts (0.5%)
+    SST=  5 : 1 pkts (0.5%)
+    SST=  6 : 1 pkts (0.5%)
+    SST=  7 : 1 pkts (0.5%)
+    SST=  8 : 1 pkts (0.5%)
+    SST=  9 : 1 pkts (0.5%)
+    SST= 10 : 1 pkts (0.5%)
+    SST= 11 : 1 pkts (0.5%)
+    SST= 12 : 1 pkts (0.5%)
+    SST= 13 : 1 pkts (0.5%)
+    SST= 14 : 1 pkts (0.5%)
+    SST= 15 : 1 pkts (0.5%)
+    SST= 16 : 1 pkts (0.5%)
+    SST= 17 : 1 pkts (0.5%)
+    SST= 18 : 1 pkts (0.5%)
+    SST= 19 : 1 pkts (0.5%)
+    SST= 20 : 1 pkts (0.5%)
+    SST= 21 : 1 pkts (0.5%)
+    SST= 22 : 1 pkts (0.5%)
+    SST= 23 : 1 pkts (0.5%)
+    SST= 24 : 1 pkts (0.5%)
+    SST= 25 : 1 pkts (0.5%)
+    SST= 26 : 1 pkts (0.5%)
+    SST= 27 : 1 pkts (0.5%)
+    SST= 28 : 1 pkts (0.5%)
+    SST= 29 : 1 pkts (0.5%)
+    SST= 30 : 1 pkts (0.5%)
+    SST= 31 : 1 pkts (0.5%)
+    SST= 32 : 1 pkts (0.5%)
+    SST= 33 : 1 pkts (0.5%)
+    SST= 34 : 1 pkts (0.5%)
+    SST= 35 : 1 pkts (0.5%)
+    SST= 36 : 1 pkts (0.5%)
+    SST= 37 : 1 pkts (0.5%)
+    SST= 38 : 1 pkts (0.5%)
+    SST= 39 : 1 pkts (0.5%)
+    SST= 40 : 1 pkts (0.5%)
+    SST= 41 : 1 pkts (0.5%)
+    SST= 42 : 1 pkts (0.5%)
+    SST= 43 : 1 pkts (0.5%)
+    SST= 44 : 1 pkts (0.5%)
+    SST= 45 : 1 pkts (0.5%)
+    SST= 46 : 1 pkts (0.5%)
+    SST= 47 : 1 pkts (0.5%)
+    SST= 48 : 1 pkts (0.5%)
+    SST= 49 : 1 pkts (0.5%)
+    SST= 50 : 1 pkts (0.5%)
+    SST= 51 : 1 pkts (0.5%)
+    SST= 52 : 1 pkts (0.5%)
+    SST= 53 : 1 pkts (0.5%)
+    SST= 54 : 1 pkts (0.5%)
+    SST= 55 : 1 pkts (0.5%)
+    SST= 56 : 1 pkts (0.5%)
+    SST= 57 : 1 pkts (0.5%)
+    SST= 58 : 1 pkts (0.5%)
+    SST= 59 : 1 pkts (0.5%)
+    SST= 60 : 1 pkts (0.5%)
+    SST= 61 : 1 pkts (0.5%)
+    SST= 62 : 1 pkts (0.5%)
+    SST= 63 : 1 pkts (0.5%)
+    SST= 64 : 1 pkts (0.5%)
+    SST= 65 : 1 pkts (0.5%)
+    SST= 66 : 1 pkts (0.5%)
+    SST= 67 : 1 pkts (0.5%)
+    SST= 68 : 1 pkts (0.5%)
+    SST= 69 : 1 pkts (0.5%)
+    SST= 70 : 1 pkts (0.5%)
+    SST= 71 : 1 pkts (0.5%)
+    SST= 72 : 1 pkts (0.5%)
+    SST= 73 : 1 pkts (0.5%)
+    SST= 74 : 1 pkts (0.5%)
+    SST= 75 : 1 pkts (0.5%)
+    SST= 76 : 1 pkts (0.5%)
+    SST= 77 : 1 pkts (0.5%)
+    SST= 78 : 1 pkts (0.5%)
+    SST= 79 : 1 pkts (0.5%)
+    SST= 80 : 1 pkts (0.5%)
+    SST= 81 : 1 pkts (0.5%)
+    SST= 82 : 1 pkts (0.5%)
+    SST= 83 : 1 pkts (0.5%)
+    SST= 84 : 1 pkts (0.5%)
+    SST= 85 : 1 pkts (0.5%)
+    SST= 86 : 1 pkts (0.5%)
+    SST= 87 : 1 pkts (0.5%)
+    SST= 88 : 1 pkts (0.5%)
+    SST= 89 : 1 pkts (0.5%)
+    SST= 90 : 1 pkts (0.5%)
+    SST= 91 : 1 pkts (0.5%)
+    SST= 92 : 1 pkts (0.5%)
+    SST= 93 : 1 pkts (0.5%)
+    SST= 94 : 1 pkts (0.5%)
+    SST= 95 : 1 pkts (0.5%)
+    SST= 96 : 1 pkts (0.5%)
+    SST= 97 : 1 pkts (0.5%)
+    SST= 98 : 1 pkts (0.5%)
+    SST= 99 : 1 pkts (0.5%)
+    SST=100 : 1 pkts (0.5%)
+    SST=101 : 1 pkts (0.5%)
+    SST=102 : 1 pkts (0.5%)
+    SST=103 : 1 pkts (0.5%)
+    SST=104 : 1 pkts (0.5%)
+    SST=105 : 1 pkts (0.5%)
+    SST=106 : 1 pkts (0.5%)
+    SST=107 : 1 pkts (0.5%)
+    SST=108 : 1 pkts (0.5%)
+    SST=109 : 1 pkts (0.5%)
+    SST=110 : 1 pkts (0.5%)
+    SST=111 : 1 pkts (0.5%)
+    SST=112 : 1 pkts (0.5%)
+    SST=113 : 1 pkts (0.5%)
+    SST=114 : 1 pkts (0.5%)
+    SST=115 : 1 pkts (0.5%)
+    SST=116 : 1 pkts (0.5%)
+    SST=117 : 1 pkts (0.5%)
+    SST=118 : 1 pkts (0.5%)
+    SST=119 : 1 pkts (0.5%)
+    SST=120 : 1 pkts (0.5%)
+    SST=121 : 1 pkts (0.5%)
+    SST=122 : 1 pkts (0.5%)
+    SST=123 : 1 pkts (0.5%)
+    SST=124 : 1 pkts (0.5%)
+    SST=125 : 1 pkts (0.5%)
+    SST=126 : 1 pkts (0.5%)
+    SST=127 : 1 pkts (0.5%)
+    SST=128 : 1 pkts (0.5%)
+    SST=129 : 1 pkts (0.5%)
+    SST=130 : 1 pkts (0.5%)
+    SST=131 : 1 pkts (0.5%)
+    SST=132 : 1 pkts (0.5%)
+    SST=133 : 1 pkts (0.5%)
+    SST=134 : 1 pkts (0.5%)
+    SST=135 : 1 pkts (0.5%)
+    SST=136 : 1 pkts (0.5%)
+    SST=137 : 1 pkts (0.5%)
+    SST=138 : 1 pkts (0.5%)
+    SST=139 : 1 pkts (0.5%)
+    SST=140 : 1 pkts (0.5%)
+    SST=141 : 1 pkts (0.5%)
+    SST=142 : 1 pkts (0.5%)
+    SST=143 : 1 pkts (0.5%)
+    SST=144 : 1 pkts (0.5%)
+    SST=145 : 1 pkts (0.5%)
+    SST=146 : 1 pkts (0.5%)
+    SST=147 : 1 pkts (0.5%)
+    SST=148 : 1 pkts (0.5%)
+    SST=149 : 1 pkts (0.5%)
+    SST=150 : 1 pkts (0.5%)
+    SST=151 : 1 pkts (0.5%)
+    SST=152 : 1 pkts (0.5%)
+    SST=153 : 1 pkts (0.5%)
+    SST=154 : 1 pkts (0.5%)
+    SST=155 : 1 pkts (0.5%)
+    SST=156 : 1 pkts (0.5%)
+    SST=157 : 1 pkts (0.5%)
+    SST=158 : 1 pkts (0.5%)
+    SST=159 : 1 pkts (0.5%)
+    SST=160 : 1 pkts (0.5%)
+    SST=161 : 1 pkts (0.5%)
+    SST=162 : 1 pkts (0.5%)
+    SST=163 : 1 pkts (0.5%)
+    SST=164 : 1 pkts (0.5%)
+    SST=165 : 1 pkts (0.5%)
+    SST=166 : 1 pkts (0.5%)
+    SST=167 : 1 pkts (0.5%)
+    SST=168 : 1 pkts (0.5%)
+    SST=169 : 1 pkts (0.5%)
+    SST=170 : 1 pkts (0.5%)
+    SST=171 : 1 pkts (0.5%)
+    SST=172 : 1 pkts (0.5%)
+    SST=173 : 1 pkts (0.5%)
+    SST=174 : 1 pkts (0.5%)
+    SST=175 : 1 pkts (0.5%)
+    SST=176 : 1 pkts (0.5%)
+    SST=177 : 1 pkts (0.5%)
+    SST=178 : 1 pkts (0.5%)
+    SST=179 : 1 pkts (0.5%)
+    SST=180 : 1 pkts (0.5%)
+    SST=181 : 1 pkts (0.5%)
+    SST=182 : 1 pkts (0.5%)
+    SST=183 : 1 pkts (0.5%)
+    SST=184 : 1 pkts (0.5%)
+    SST=185 : 1 pkts (0.5%)
+    SST=186 : 1 pkts (0.5%)
+    SST=187 : 1 pkts (0.5%)
+    SST=188 : 1 pkts (0.5%)
+    SST=189 : 1 pkts (0.5%)
+    SST=190 : 1 pkts (0.5%)
+    SST=191 : 1 pkts (0.5%)
+    SST=192 : 1 pkts (0.5%)
+    SST=193 : 1 pkts (0.5%)
+    SST=194 : 1 pkts (0.5%)
+    SST=195 : 1 pkts (0.5%)
+    SST=196 : 1 pkts (0.5%)
+    SST=197 : 1 pkts (0.5%)
+    SST=198 : 1 pkts (0.5%)
+    SST=199 : 1 pkts (0.5%)
+    SST=200 : 1 pkts (0.5%)
+========================================

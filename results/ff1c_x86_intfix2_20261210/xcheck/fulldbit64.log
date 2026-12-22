@@ -1,0 +1,7 @@
+Sun Dec 13 14:38:45 KST 2026
+full 2^27, tweak empty: Dbit64 vs Dbit mismatches 0        PASS
+full 2^27, tweak 8 B fixed: Dbit64 vs Dbit mismatches 0    PASS
+
+real	2m3.982s
+user	32m50.724s
+sys	0m0.310s

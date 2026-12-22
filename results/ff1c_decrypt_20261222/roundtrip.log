@@ -1,0 +1,55 @@
+# 2026-12-22T11:24:53+09:00 roundtrip runs (build/dec_20261222/roundtrip, gcc -O2, x86, 20 threads; correctness only, no timing)
+full27 key=2B7E151628AED2A6ABF7158809CF4F3C tweak=- (t=0) kmax=4
+  raw FF1 Decrypt(Encrypt(x)) != x : 0 / 134217728
+  admissible inputs                : 134086656 (expected 134086656)
+  cw encrypt errors                : 0
+  cw outputs with excluded APID    : 0
+  cw distinct outputs              : 134086656 (duplicates 0)
+  cw Decrypt(Encrypt(x)) != x      : 0
+  decrypt walk length != encrypt   : 0
+  calls histogram 1..6,7+          : 133955699 130842 115 0 0 0 0
+  inputs needing > kmax calls      : 0 ; dropped with cap kmax : 0
+  digest (sum splitmix(x<<32|y))   : 11ce7acbb1ee71cd
+  RESULT: PASS
+full27 key=2B7E151628AED2A6ABF7158809CF4F3C tweak=0123456789ABCDEF (t=8) kmax=4
+  raw FF1 Decrypt(Encrypt(x)) != x : 0 / 134217728
+  admissible inputs                : 134086656 (expected 134086656)
+  cw encrypt errors                : 0
+  cw outputs with excluded APID    : 0
+  cw distinct outputs              : 134086656 (duplicates 0)
+  cw Decrypt(Encrypt(x)) != x      : 0
+  decrypt walk length != encrypt   : 0
+  calls histogram 1..6,7+          : 133955717 130806 133 0 0 0 0
+  inputs needing > kmax calls      : 0 ; dropped with cap kmax : 0
+  digest (sum splitmix(x<<32|y))   : 0667707dfcaabb0d
+  RESULT: PASS
+full27 key=C3F0A1B27D4E95186B2F0E3D9A7C5B41 tweak=0123456789ABCDEF (t=8) kmax=4
+  raw FF1 Decrypt(Encrypt(x)) != x : 0 / 134217728
+  admissible inputs                : 134086656 (expected 134086656)
+  cw encrypt errors                : 0
+  cw outputs with excluded APID    : 0
+  cw distinct outputs              : 134086656 (duplicates 0)
+  cw Decrypt(Encrypt(x)) != x      : 0
+  decrypt walk length != encrypt   : 0
+  calls histogram 1..6,7+          : 133955712 130816 128 0 0 0 0
+  inputs needing > kmax calls      : 0 ; dropped with cap kmax : 0
+  digest (sum splitmix(x<<32|y))   : 5d7b372384d6a12c
+  RESULT: PASS
+full27 key=C3F0A1B27D4E95186B2F0E3D9A7C5B41 tweak=- (t=0) kmax=4
+  raw FF1 Decrypt(Encrypt(x)) != x : 0 / 134217728
+  admissible inputs                : 134086656 (expected 134086656)
+  cw encrypt errors                : 0
+  cw outputs with excluded APID    : 0
+  cw distinct outputs              : 134086656 (duplicates 0)
+  cw Decrypt(Encrypt(x)) != x      : 0
+  decrypt walk length != encrypt   : 0
+  calls histogram 1..6,7+          : 133955703 130834 119 0 0 0 0
+  inputs needing > kmax calls      : 0 ; dropped with cap kmax : 0
+  digest (sum splitmix(x<<32|y))   : 67308bc08ac07889
+  RESULT: PASS
+sample K=100000 (random inputs, empty and 8-byte per-input tweaks, NIST sample key)
+  D/D32 grid points usable: D 56, D32 22 ; round trips 15600000, mismatches 0
+  Dbit (n<=32) + Dbit64 (n=20..64) round trips 11600000, mismatches 0
+  Dbit64 n=41,57 cycle-walking round trips 399544, mismatches 0, dropped at kmax=4 0
+  RESULT: PASS
+# end 2026-12-22T11:42:23+09:00

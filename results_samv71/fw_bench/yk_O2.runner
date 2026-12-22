@@ -1,0 +1,11 @@
+[pi] 2026-12-18 10:22:37 throttled=0x0 temp=47.8'C start campaign
+[pi] 2026-12-18 10:22:37 throttled=0x0 temp=47.8'C before run 1
+[pi] 2026-12-18 10:22:40 send 'YK 1'
+[pi] 2026-12-18 11:52:49 done 'YK 1'
+[pi] 2026-12-18 11:52:49 throttled=0x0 temp=48.3'C before run 2
+[pi] 2026-12-18 11:52:52 send 'YK 2'
+[pi] 2026-12-18 13:23:02 done 'YK 2'
+[pi] 2026-12-18 13:23:02 throttled=0x0 temp=48.3'C before run 3
+[pi] 2026-12-18 13:23:04 send 'YK 3'
+[pi] 2026-12-18 14:53:14 done 'YK 3'
+[pi] 2026-12-18 14:53:14 throttled=0x0 temp=48.9'C end campaign

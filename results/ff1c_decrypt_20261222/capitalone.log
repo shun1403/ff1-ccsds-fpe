@@ -1,0 +1,14 @@
+# 2026-12-22T11:45:20+09:00 capitalone/fpe v1.2.1 (Go go1.27.5) vs C bit-packed path (bench/ff1c, Dbit n=27), full 2^27 domain; harness bench/review_v3/fulldomain_go_tweak
+key=2B7E151628AED2A6ABF7158809CF4F3C tweak=0123456789ABCDEF (t=8) goroutines=20 domain=2^27=134217728 elapsed=46.0s
+capitalone/fpe v1.2.1 vs C bit-packed path: mismatches 0 / 134217728
+capitalone output permutation: duplicates 0, distinct 134217728 / 134217728
+RESULT: PASS
+key=C3F0A1B27D4E95186B2F0E3D9A7C5B41 tweak=0123456789ABCDEF (t=8) goroutines=20 domain=2^27=134217728 elapsed=45.1s
+capitalone/fpe v1.2.1 vs C bit-packed path: mismatches 0 / 134217728
+capitalone output permutation: duplicates 0, distinct 134217728 / 134217728
+RESULT: PASS
+key=C3F0A1B27D4E95186B2F0E3D9A7C5B41 tweak=- (t=0) goroutines=20 domain=2^27=134217728 elapsed=46.4s
+capitalone/fpe v1.2.1 vs C bit-packed path: mismatches 0 / 134217728
+capitalone output permutation: duplicates 0, distinct 134217728 / 134217728
+RESULT: PASS
+# end 2026-12-22T11:47:38+09:00

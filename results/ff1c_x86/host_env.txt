@@ -1,0 +1,16 @@
+# host_env — C 이식판 x86 캠페인 (2026-11-10 09:00:16 KST)
+Linux <x86-host> 5.15.167.4-microsoft-standard-WSL2 #1 SMP Tue Nov 5 00:21:55 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               20
+Model name:                           12th Gen Intel(R) Core(TM) i7-12700F
+Thread(s) per core:                   2
+L1d cache:                            480 KiB (10 instances)
+L2 cache:                             12.5 MiB (10 instances)
+L3 cache:                             25 MiB (1 instance)
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+GMP: #define __GNU_MP_VERSION            6 (local build ~/opt/gmp-6.3.0-x86_64, CFLAGS -O2 -march=alderlake, sha256 tarball a3c2b802…8898, GPG Niels Möller 343C…7298)
+flags: gcc -O2|-Os -std=c99 (host_bench, ff1c)
+47bc90cf9a49b5bc39151f383be5b89c5f2a905d508d834f63672aab183bcf96  bench/ff1c/build/x86-O2/host_bench
+ee30398a40260c8274fcd6d40ebb44e707731260fc67dcfea8ae62d941b56dd3  bench/ff1c/build/x86-Os/host_bench
+src sha256: 6e053a66fd9ec0f4
+pinned CPU 19 (taskset), WSL2
+(process list from `ps aux` removed for publication)

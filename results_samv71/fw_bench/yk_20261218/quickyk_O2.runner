@@ -1,0 +1,4 @@
+[pi] 2026-12-18 10:18:32 throttled=0x0 temp=48.3'C start one
+[pi] 2026-12-18 10:18:34 send 'QUICKYK 0'
+[pi] 2026-12-18 10:20:58 done 'QUICKYK 0'
+[pi] 2026-12-18 10:20:58 throttled=0x0 temp=47.2'C end one

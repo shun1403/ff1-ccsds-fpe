@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "A Fixed-Width Implementation of NIST FF1 for Low Earth Orbit Satellite Packet Identifiers on Embedded Processors — code and data"
+type: software
+authors:
+  - family-names: Baek
+    given-names: Seung-Hun
+    affiliation: Soonchunhyang University
+  - family-names: Kim
+    given-names: Su-Hyun
+    affiliation: Soonchunhyang University
+license: MIT
+keywords:
+  - format-preserving encryption
+  - FF1
+  - CCSDS
+  - PUS-C
+  - LEO satellite
+  - embedded systems

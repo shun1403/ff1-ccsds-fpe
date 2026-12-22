@@ -1,0 +1,33 @@
+# host_env — x86 재측정 (결정 19 + 별칭·Q 고침), 시작 2026-12-10 08:48:59 KST
+Linux <x86-host> 5.15.167.4-microsoft-standard-WSL2 #1 SMP Tue Nov 5 00:21:55 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               20
+Model name:                           12th Gen Intel(R) Core(TM) i7-12700F
+Thread(s) per core:                   2
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+GMP ~/opt/gmp-6.3.0-x86_64 (static)
+ 08:48:59 up 8 days, 15 min,  1 user,  load average: 2.09, 6.35, 4.47
+src sha256:
+d7300275698770c54afefb0bfba50859504103084e27918a2f2cb7fc8d8d6225  aes_sw.c
+de7fa162b1fa0c65d50764e34a4491b2be536f1757a9963d7169213602040338  ff1c_common.c
+85c1a09400f33f919f272ba4403d0779dc6f014001dd9b44abef5d2a712fa80d  ff1c_mp_common.c
+5f688815c462d3e193e65fd53ae4d6c0624ae37f0daced76b6b385db0d8f149a  ff1c_mp_sw.c
+47413a43d685ef685557afc04d7cfd69c3d2a0db1d5373de5b98d4b588ce3c00  ff1c_mp_sw256.c
+992787b960b6d88e246adc19fb0257ca87bdf39ab8a6787d0595b7dc28e88fda  ff1c_sw.c
+665541761e5cee61dd7288ca66cfff54c1bfd5073d563c5600c6ea0093571f8d  ff1c_sw256.c
+72676f3bfae770b802d8a55a423483d729f3594d48bfc5465f1d829d99051c4a  aes_sw.h
+4478d55ed94de6534bd25027abee984630063c117288a53d7ca0dc3eeaf0acf6  ff1c.h
+d2e723ed5ebbf41edde79468c73f527d106b79aeb0ad3800248d18875df3812a  ff1c_mp.h
+fff693f21882961e03169e492a65249cb0224b5671cf043db932342cdf57dec0  ff1c_mp_util.h
+767052b3ba22669d5dba1129ddb5c3ca75cdee9f1748f716dcaeaf7fb3cc170a  ff1c_util.h
+4c04025c77fe7443186128865d38fd4d7ef115d4dd65a9c23f581fdd2debb8fc  aead.inc
+ed7c9e2530697086596edbc8f1ed23180a4965d4214d149c4afd9127381a01a9  ff1_fast.inc
+2816885df3736751c3708deaff1fb6978eb77a8ef1de492d16deef987df0271f  ff1_mp.inc
+09928ecfd2b46b929aa1b72b749b48b55aa73b89b52745a025fdd618a2124262  host/host_bench.c
+1cf5af7b9d9e501bdd2fcf842481c38f5a61a0110d8fc3dabe04bf8cf3b0442d  host/run_host_campaign.sh
+16275a835cd4a689ace6c04377c28c7ee4264370e8847eea0a234c7a31b05e5f  host/run_sweep_campaign.sh
+a74efabd7e2441ef3d3769d20c0d716b9282b8bf3a785ac5ca1a1238f7f4ef25  host/run_dbit64_campaign.sh
+c6edd2fb63f0e01f93f74746bc5d367bbb892568c73330d48fd95dd94a825a3c  host/sweep_grid.txt
+bin sha256:
+c0a6b9b55fb4b56aee06099f94fd4c23fa37cafce9b73c3b8eccbb626e1f4a7e  results/ff1c_x86_intfix2_20261210/../../bench/ff1c/build/intfix_20261209/x86-O2/host_bench
+50c329b3ba491ac37d90d246813b5d071e98710dcdb7f86ec8b2cf9b4052b9bd  results/ff1c_x86_intfix2_20261210/../../bench/ff1c/build/intfix2_20261210/x86-O2/host_bench
+8fa71c7670c9b87204d035f115ab45c78ecd467cbb2a45f591445da14e6806c8  results/ff1c_x86_intfix2_20261210/../../bench/ff1c/build/intfix2_20261210/x86-Os/host_bench

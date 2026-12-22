@@ -1,0 +1,8 @@
+rep=1 order=0 LOOP_DONE cfg=D aes=hw tw=8 secs=15 iters=200032 cycles=4501361294 rtt_ticks=15365 us_per_call=75.0121 chk=ok
+rep=1 order=1 LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=15 iters=2598816 cycles=4501173912 rtt_ticks=15364 us_per_call=5.7735 chk=ok
+rep=1 order=2 LOOP_DONE cfg=idle aes=spin tw=0 secs=15 iters=374991750 cycles=4499923845 rtt_ticks=15360 us_per_call=0.0400 chk=na
+rep=1 order=3 LOOP_DONE cfg=Dbit aes=hw tw=8 secs=15 iters=1144544 cycles=4500648744 rtt_ticks=15362 us_per_call=13.1078 chk=ok
+rep=1 order=4 LOOP_DONE cfg=ctr aes=sw tw=0 secs=15 iters=161998 cycles=4500901330 rtt_ticks=15364 us_per_call=92.6140 chk=ok
+rep=1 order=5 LOOP_DONE cfg=idle aes=wfi tw=0 secs=15 iters=15000 cycles=0 rtt_ticks=15360 us_per_call=na chk=na
+rep=1 order=6 LOOP_DONE cfg=Dbit aes=sw tw=8 secs=15 iters=125164 cycles=4501389625 rtt_ticks=15365 us_per_call=119.8820 chk=ok
+rep=1 order=7 LOOP_DONE cfg=A aes=sw tw=8 secs=15 iters=35949 cycles=4501333735 rtt_ticks=15365 us_per_call=417.3892 chk=ok

@@ -1,0 +1,28 @@
+AES-128 FIPS-197 C.1                                       PASS
+FF1 sample #1 (radix 10, t=0) B                            PASS
+FF1 sample #1 (radix 10, t=0) D                            PASS
+FF1 sample #1 (radix 10, t=0) D32                          PASS
+FF1 sample #1 (radix 10, t=0) A (GMP)                      PASS
+FF1 sample #1 (radix 10, t=0) C (GMP)                      PASS
+FF1 sample #1 (radix 10, t=0) Y (GMP)                      PASS
+FF1 sample #2 (radix 10, t=10) B                           PASS
+FF1 sample #2 (radix 10, t=10) D                           PASS
+FF1 sample #2 (radix 10, t=10) D32                         PASS
+FF1 sample #2 (radix 10, t=10) A (GMP)                     PASS
+FF1 sample #2 (radix 10, t=10) C (GMP)                     PASS
+FF1 sample #2 (radix 10, t=10) Y (GMP)                     PASS
+FF1 sample #3 (radix 36, t=11) B                           PASS
+FF1 sample #3 (radix 36, t=11) D                           PASS
+FF1 sample #3 D32 refuses M = 36^10 > 2^24                 PASS
+FF1 sample #3 (radix 36, t=11) A (GMP)                     PASS
+FF1 sample #3 (radix 36, t=11) C (GMP)                     PASS
+FF1 sample #3 (radix 36, t=11) Y (GMP)                     PASS
+AES-128-CTR == aesctr::CryptCtr (P 1..1024, 4 seq)         PASS
+AES-128-GCM == aesgcm::EncryptGcm (P 1..1024, 4 seq)       PASS
+AES-CMAC RFC 4493 subkeys K1 K2                            PASS
+AES-CMAC RFC 4493 example 1 (len 0)                        PASS
+AES-CMAC RFC 4493 example 2 (len 16)                       PASS
+AES-CMAC RFC 4493 example 3 (len 40)                       PASS
+AES-CMAC RFC 4493 example 4 (len 64)                       PASS
+AES-CMAC-128 == OpenSSL EVP_MAC (len 0..300, 4 keys each)  PASS
+AES-CMAC-128 payload(k,128) 128 B·120 B == OpenSSL (k<1000) PASS

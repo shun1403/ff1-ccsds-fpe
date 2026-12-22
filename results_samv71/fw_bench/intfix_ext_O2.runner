@@ -1,0 +1,32 @@
+[pi] 2026-12-10 18:29:21 throttled=0x0 temp=48.3'C start campaign
+[pi] 2026-12-10 18:29:21 throttled=0x0 temp=48.3'C before run 1
+[pi] 2026-12-10 18:29:23 send 'EXT 1'
+[pi] 2026-12-10 18:44:34 done 'EXT 1'
+[pi] 2026-12-10 18:44:34 throttled=0x0 temp=49.4'C before run 2
+[pi] 2026-12-10 18:44:36 send 'EXT 2'
+[pi] 2026-12-10 18:59:48 done 'EXT 2'
+[pi] 2026-12-10 18:59:48 throttled=0x0 temp=49.4'C before run 3
+[pi] 2026-12-10 18:59:50 send 'EXT 3'
+[pi] 2026-12-10 19:15:01 done 'EXT 3'
+[pi] 2026-12-10 19:15:01 throttled=0x0 temp=49.4'C before run 4
+[pi] 2026-12-10 19:15:04 send 'EXT 4'
+[pi] 2026-12-10 19:30:15 done 'EXT 4'
+[pi] 2026-12-10 19:30:15 throttled=0x0 temp=49.4'C before run 5
+[pi] 2026-12-10 19:30:17 send 'EXT 5'
+[pi] 2026-12-10 19:45:28 done 'EXT 5'
+[pi] 2026-12-10 19:45:28 throttled=0x0 temp=49.4'C before run 6
+[pi] 2026-12-10 19:45:31 send 'EXT 6'
+[pi] 2026-12-10 20:00:42 done 'EXT 6'
+[pi] 2026-12-10 20:00:42 throttled=0x0 temp=49.9'C before run 7
+[pi] 2026-12-10 20:00:44 send 'EXT 7'
+[pi] 2026-12-10 20:15:55 done 'EXT 7'
+[pi] 2026-12-10 20:15:55 throttled=0x0 temp=49.4'C before run 8
+[pi] 2026-12-10 20:15:58 send 'EXT 8'
+[pi] 2026-12-10 20:31:09 done 'EXT 8'
+[pi] 2026-12-10 20:31:09 throttled=0x0 temp=46.7'C before run 9
+[pi] 2026-12-10 20:31:11 send 'EXT 9'
+[pi] 2026-12-10 20:46:22 done 'EXT 9'
+[pi] 2026-12-10 20:46:23 throttled=0x0 temp=46.7'C before run 10
+[pi] 2026-12-10 20:46:25 send 'EXT 10'
+[pi] 2026-12-10 21:01:36 done 'EXT 10'
+[pi] 2026-12-10 21:01:36 throttled=0x0 temp=46.2'C end campaign

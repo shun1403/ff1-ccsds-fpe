@@ -1,0 +1,5 @@
+[pi] 2026-12-17 17:08:25 throttled=0x0 temp=47.2'C start campaign
+[pi] 2026-12-17 17:08:25 throttled=0x0 temp=47.2'C before run 31
+[pi] 2026-12-17 17:08:27 send 'EXT 31'
+[pi] 2026-12-17 17:23:38 done 'EXT 31'
+[pi] 2026-12-17 17:23:38 throttled=0x0 temp=47.2'C end campaign

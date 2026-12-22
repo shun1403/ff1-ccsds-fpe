@@ -1,0 +1,5 @@
+[chain] 2026-11-10 09:12:58 start
+[chain] 2026-11-10 09:12:58 program fw_bench_O2.elf sha256 a21c7564f671a99c
+[chain] 2026-11-10 15:07:47 program fw_bench_Os.elf sha256 a5b1c3926e027a68
+[chain] 2026-11-10 22:05:24 program fw_bench_O2.elf sha256 a21c7564f671a99c
+[chain] 2026-11-11 05:52:59 done

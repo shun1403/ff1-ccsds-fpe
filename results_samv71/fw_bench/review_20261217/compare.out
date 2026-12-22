@@ -1,0 +1,34 @@
+== rv_run_O2.serial: 50 cfgs, matched 50, missing 0, chk {'ok': 42, 'later': 8}, allocs!=0 0, lost 0
+   |diff| max 0.73%  median 0.01%  >1%: 0  >2%: 0
+   +0.73%  ('Dbit', 'hw', '8', 'warm')  new 10.133  ref 10.060 (sd 0.159)
+   +0.49%  ('ctr', 'hw', '0', 'cold')  new 7.019  ref 6.984 (sd 0.130)
+   +0.35%  ('D32', 'hw', '8', 'warm')  new 16.151  ref 16.095 (sd 0.055)
+   -0.21%  ('Y', 'hw', '8', 'warm')  new 59.592  ref 59.715 (sd 0.042)
+   +0.20%  ('D', 'hw', '0', 'warm')  new 36.497  ref 36.422 (sd 0.234)
+   -0.19%  ('Y', 'hw', '0', 'warm')  new 56.054  ref 56.158 (sd 0.057)
+== rv_ext_O2.serial: 66 cfgs, matched 66, missing 0, chk {'ok': 52, 'later': 14}, allocs!=0 0, lost 0
+   |diff| max 0.96%  median 0.01%  >1%: 0  >2%: 0
+   +0.96%  ('Dbit', 'hw', '8', 'cold')  new 12.365  ref 12.247 (sd 0.250)
+   +0.76%  ('cmac', 'hw', '0', 'warm')  new 4.549  ref 4.515 (sd 0.021)
+   -0.64%  ('Dbit', 'hw256', '8', 'warm')  new 9.946  ref 10.010 (sd 0.101)
+   -0.57%  ('Y', 'hw256', '8', 'warm')  new 57.477  ref 57.805 (sd 0.063)
+   -0.31%  ('D32', 'hw', '8', 'warm')  new 16.057  ref 16.107 (sd 0.076)
+   +0.08%  ('A', 'hw256', '8', 'warm')  new 200.170  ref 200.011 (sd 0.019)
+== rv_wide_O2.serial: 30 cfgs, matched 30, missing 0, chk {'ok': 30}, allocs!=0 0, lost 0
+   |diff| max 0.47%  median 0.02%  >1%: 0  >2%: 0
+   -0.47%  ('Dbit64_n41', 'hw', '4', 'warm')  new 9.813  ref 9.859 (sd 0.037)
+   +0.45%  ('Dbit', 'hw', '8', 'warm')  new 10.108  ref 10.063 (sd 0.145)
+   +0.34%  ('Dbit64_n57', 'hw', '4', 'warm')  new 9.950  ref 9.917 (sd 0.030)
+   -0.28%  ('Dbit64_n57', 'hw', '8', 'warm')  new 10.164  ref 10.193 (sd 0.075)
+   -0.28%  ('A_n57', 'sw', '8', 'warm')  new 581.528  ref 583.152 (sd 0.820)
+   +0.12%  ('Dbit64_n41', 'hw', '8', 'cold')  new 12.776  ref 12.761 (sd 0.009)
+== rv_grid_O2.serial: 338 cfgs, matched 338, missing 0, chk {'ok': 338}, allocs!=0 0, lost 0
+   |diff| max 1.05%  median 0.03%  >1%: 1  >2%: 0
+   -1.05%  ('Y_r2n41', 'hw', '8', 'warm')  new 61.546  ref 62.197 (sd 0.370)
+   +0.58%  ('Y_r8n12', 'hw', '8', 'warm')  new 58.788  ref 58.447 (sd 0.386)
+   -0.42%  ('Y_r2n20', 'hw', '8', 'warm')  new 58.964  ref 59.210 (sd 0.168)
+   +0.41%  ('Y_r64n8', 'hw', '8', 'warm')  new 58.022  ref 57.786 (sd 0.296)
+   -0.41%  ('Y_r256n3', 'hw', '8', 'warm')  new 55.858  ref 56.086 (sd 0.262)
+   +0.37%  ('Y_r10n28', 'hw', '8', 'warm')  new 73.964  ref 73.692 (sd 0.055)
+hw points 68 fastest differ: []  Y/D new min 1.065 max 1.917, D<Y at 58/58
+sw points 68 fastest differ: []  Y/D new min 1.028 max 1.212, D<Y at 58/58

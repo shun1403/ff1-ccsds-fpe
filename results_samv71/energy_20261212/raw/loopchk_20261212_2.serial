@@ -1,0 +1,25 @@
+
+[boot] fw_bench 2026-12-10 -O2, reset clock RC 12 MHz
+ENV fw=fw_bench build=2026-12-10 opt=-O2 src=bf634551153db8ad gcc=14.2.1 20241119 gmp=6.3.0
+ENV cidr=0xA1220E01 exid=0x00000002 cpuid=0x411FC271 chip=ATSAMV71Q21B_r1p1 pllar=0x20183F01 mckr=0x00000102 fmr=0x04000600 ccr=0x00070200
+ENV cps=299994396 ref=xtal32k N_warm=100000 N_cold=10000 warmup=10000 gmp_arena_bytes=896 gmp_ws_bits=256 sizeof_D=72 sizeof_D32=60 sizeof_Dbit=52 sizeof_mpsess=56 sizeof_mpws=88 sizeof_aes_sw=176 sizeof_aes_sw256=240
+OVH empty_call_min_cycles=11
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=6 batch=258 cycles_per_call_est=11590 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=D aes=hw tw=8 secs=6 iters=155316 cycles=1799793220 rtt_ticks=6144 us_per_call=38.6272 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=6 batch=999 cycles_per_call_est=3002 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=6 iters=641358 cycles=1800846117 rtt_ticks=6148 us_per_call=9.3597 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=6 batch=1687 cycles_per_call_est=1778 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=6 iters=1029070 cycles=1800881834 rtt_ticks=6147 us_per_call=5.8335 chk=ok
+READY
+LOOP_BEGIN cfg=D aes=hw tw=8 secs=6 batch=259 cycles_per_call_est=11575 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=D aes=hw tw=8 secs=6 iters=155400 cycles=1800759868 rtt_ticks=6147 us_per_call=38.6271 chk=ok
+READY
+LOOP_BEGIN cfg=Dbit aes=hw tw=8 secs=6 batch=995 cycles_per_call_est=3012 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=Dbit aes=hw tw=8 secs=6 iters=603965 cycles=1802432350 rtt_ticks=6153 us_per_call=9.9480 chk=ok
+READY
+LOOP_BEGIN cfg=gcm aes=hwgcm tw=0 secs=6 batch=1685 cycles_per_call_est=1780 opt=-O2 src=bf634551153db8ad
+LOOP_DONE cfg=gcm aes=hwgcm tw=0 secs=6 iters=1031220 cycles=1802594677 rtt_ticks=6153 us_per_call=5.8268 chk=ok
+READY

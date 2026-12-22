@@ -1,0 +1,92 @@
+[pi] 2026-12-10 14:56:20 throttled=0x0 temp=50.5'C start campaign
+[pi] 2026-12-10 14:56:20 throttled=0x0 temp=50.5'C before run 1
+[pi] 2026-12-10 14:56:22 send 'WIDE 1'
+[pi] 2026-12-10 15:03:25 done 'WIDE 1'
+[pi] 2026-12-10 15:03:25 throttled=0x0 temp=51.0'C before run 2
+[pi] 2026-12-10 15:03:28 send 'WIDE 2'
+[pi] 2026-12-10 15:10:31 done 'WIDE 2'
+[pi] 2026-12-10 15:10:31 throttled=0x0 temp=50.5'C before run 3
+[pi] 2026-12-10 15:10:34 send 'WIDE 3'
+[pi] 2026-12-10 15:17:37 done 'WIDE 3'
+[pi] 2026-12-10 15:17:37 throttled=0x0 temp=50.5'C before run 4
+[pi] 2026-12-10 15:17:39 send 'WIDE 4'
+[pi] 2026-12-10 15:24:43 done 'WIDE 4'
+[pi] 2026-12-10 15:24:43 throttled=0x0 temp=51.0'C before run 5
+[pi] 2026-12-10 15:24:45 send 'WIDE 5'
+[pi] 2026-12-10 15:31:48 done 'WIDE 5'
+[pi] 2026-12-10 15:31:48 throttled=0x0 temp=51.5'C before run 6
+[pi] 2026-12-10 15:31:51 send 'WIDE 6'
+[pi] 2026-12-10 15:38:54 done 'WIDE 6'
+[pi] 2026-12-10 15:38:54 throttled=0x0 temp=49.9'C before run 7
+[pi] 2026-12-10 15:38:56 send 'WIDE 7'
+[pi] 2026-12-10 15:46:00 done 'WIDE 7'
+[pi] 2026-12-10 15:46:00 throttled=0x0 temp=50.5'C before run 8
+[pi] 2026-12-10 15:46:02 send 'WIDE 8'
+[pi] 2026-12-10 15:53:05 done 'WIDE 8'
+[pi] 2026-12-10 15:53:05 throttled=0x0 temp=50.5'C before run 9
+[pi] 2026-12-10 15:53:08 send 'WIDE 9'
+[pi] 2026-12-10 16:00:11 done 'WIDE 9'
+[pi] 2026-12-10 16:00:11 throttled=0x0 temp=50.5'C before run 10
+[pi] 2026-12-10 16:00:13 send 'WIDE 10'
+[pi] 2026-12-10 16:07:17 done 'WIDE 10'
+[pi] 2026-12-10 16:07:17 throttled=0x0 temp=50.5'C before run 11
+[pi] 2026-12-10 16:07:19 send 'WIDE 11'
+[pi] 2026-12-10 16:14:22 done 'WIDE 11'
+[pi] 2026-12-10 16:14:22 throttled=0x0 temp=51.0'C before run 12
+[pi] 2026-12-10 16:14:25 send 'WIDE 12'
+[pi] 2026-12-10 16:21:28 done 'WIDE 12'
+[pi] 2026-12-10 16:21:28 throttled=0x0 temp=50.5'C before run 13
+[pi] 2026-12-10 16:21:31 send 'WIDE 13'
+[pi] 2026-12-10 16:28:34 done 'WIDE 13'
+[pi] 2026-12-10 16:28:34 throttled=0x0 temp=50.5'C before run 14
+[pi] 2026-12-10 16:28:36 send 'WIDE 14'
+[pi] 2026-12-10 16:35:39 done 'WIDE 14'
+[pi] 2026-12-10 16:35:39 throttled=0x0 temp=51.0'C before run 15
+[pi] 2026-12-10 16:35:42 send 'WIDE 15'
+[pi] 2026-12-10 16:42:45 done 'WIDE 15'
+[pi] 2026-12-10 16:42:45 throttled=0x0 temp=51.0'C before run 16
+[pi] 2026-12-10 16:42:48 send 'WIDE 16'
+[pi] 2026-12-10 16:49:51 done 'WIDE 16'
+[pi] 2026-12-10 16:49:51 throttled=0x0 temp=51.5'C before run 17
+[pi] 2026-12-10 16:49:53 send 'WIDE 17'
+[pi] 2026-12-10 16:56:57 done 'WIDE 17'
+[pi] 2026-12-10 16:56:57 throttled=0x0 temp=51.0'C before run 18
+[pi] 2026-12-10 16:56:59 send 'WIDE 18'
+[pi] 2026-12-10 17:04:02 done 'WIDE 18'
+[pi] 2026-12-10 17:04:02 throttled=0x0 temp=50.5'C before run 19
+[pi] 2026-12-10 17:04:05 send 'WIDE 19'
+[pi] 2026-12-10 17:11:08 done 'WIDE 19'
+[pi] 2026-12-10 17:11:08 throttled=0x0 temp=50.5'C before run 20
+[pi] 2026-12-10 17:11:10 send 'WIDE 20'
+[pi] 2026-12-10 17:18:14 done 'WIDE 20'
+[pi] 2026-12-10 17:18:14 throttled=0x0 temp=50.5'C before run 21
+[pi] 2026-12-10 17:18:16 send 'WIDE 21'
+[pi] 2026-12-10 17:25:19 done 'WIDE 21'
+[pi] 2026-12-10 17:25:19 throttled=0x0 temp=50.5'C before run 22
+[pi] 2026-12-10 17:25:22 send 'WIDE 22'
+[pi] 2026-12-10 17:32:25 done 'WIDE 22'
+[pi] 2026-12-10 17:32:25 throttled=0x0 temp=50.5'C before run 23
+[pi] 2026-12-10 17:32:27 send 'WIDE 23'
+[pi] 2026-12-10 17:39:31 done 'WIDE 23'
+[pi] 2026-12-10 17:39:31 throttled=0x0 temp=49.4'C before run 24
+[pi] 2026-12-10 17:39:33 send 'WIDE 24'
+[pi] 2026-12-10 17:46:36 done 'WIDE 24'
+[pi] 2026-12-10 17:46:36 throttled=0x0 temp=49.4'C before run 25
+[pi] 2026-12-10 17:46:39 send 'WIDE 25'
+[pi] 2026-12-10 17:53:42 done 'WIDE 25'
+[pi] 2026-12-10 17:53:42 throttled=0x0 temp=48.9'C before run 26
+[pi] 2026-12-10 17:53:45 send 'WIDE 26'
+[pi] 2026-12-10 18:00:48 done 'WIDE 26'
+[pi] 2026-12-10 18:00:48 throttled=0x0 temp=48.9'C before run 27
+[pi] 2026-12-10 18:00:50 send 'WIDE 27'
+[pi] 2026-12-10 18:07:53 done 'WIDE 27'
+[pi] 2026-12-10 18:07:54 throttled=0x0 temp=48.3'C before run 28
+[pi] 2026-12-10 18:07:56 send 'WIDE 28'
+[pi] 2026-12-10 18:14:59 done 'WIDE 28'
+[pi] 2026-12-10 18:14:59 throttled=0x0 temp=48.9'C before run 29
+[pi] 2026-12-10 18:15:02 send 'WIDE 29'
+[pi] 2026-12-10 18:22:05 done 'WIDE 29'
+[pi] 2026-12-10 18:22:05 throttled=0x0 temp=48.3'C before run 30
+[pi] 2026-12-10 18:22:07 send 'WIDE 30'
+[pi] 2026-12-10 18:29:11 done 'WIDE 30'
+[pi] 2026-12-10 18:29:11 throttled=0x0 temp=48.3'C end campaign

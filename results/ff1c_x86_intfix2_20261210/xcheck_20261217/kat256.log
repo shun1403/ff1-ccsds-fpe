@@ -1,0 +1,31 @@
+AES-256 FIPS-197 C.3                                       PASS
+AES-256 random 1000 blocks == aesx::AES256                 PASS
+FF1-AES256 sample #7 B                                     PASS
+FF1-AES256 sample #7 D                                     PASS
+FF1-AES256 sample #7 D32                                   PASS
+FF1-AES256 sample #7 A (GMP)                               PASS
+FF1-AES256 sample #7 C (GMP)                               PASS
+FF1-AES256 sample #7 Y (GMP)                               PASS
+FF1-AES256 sample #8 B                                     PASS
+FF1-AES256 sample #8 D                                     PASS
+FF1-AES256 sample #8 D32                                   PASS
+FF1-AES256 sample #8 A (GMP)                               PASS
+FF1-AES256 sample #8 C (GMP)                               PASS
+FF1-AES256 sample #8 Y (GMP)                               PASS
+FF1-AES256 sample #9 B                                     PASS
+FF1-AES256 sample #9 D                                     PASS
+FF1-AES256 sample #9 D32 refuses M = 36^10 > 2^24          PASS
+FF1-AES256 sample #9 A (GMP)                               PASS
+FF1-AES256 sample #9 C (GMP)                               PASS
+FF1-AES256 sample #9 Y (GMP)                               PASS
+GCM test case 1 (AES-128, P empty)                         PASS
+GCM test case 2 (AES-128, P = 0^128)                       PASS
+GCM test case 13 (AES-256, P empty)                        PASS
+GCM test case 14 (AES-256, P = 0^128)                      PASS
+AES-256-CTR == aesx::AES256 counter mode (P 1..1024, 4 seq) PASS
+AES-CMAC-256 SP 800-38B subkeys K1 K2                      PASS
+AES-CMAC-256 SP 800-38B D.3 (len 0)                        PASS
+AES-CMAC-256 SP 800-38B D.3 (len 16)                       PASS
+AES-CMAC-256 SP 800-38B D.3 (len 40)                       PASS
+AES-CMAC-256 SP 800-38B D.3 (len 64)                       PASS
+AES-CMAC-256 == OpenSSL EVP_MAC (len 0..300, 4 keys each)  PASS
